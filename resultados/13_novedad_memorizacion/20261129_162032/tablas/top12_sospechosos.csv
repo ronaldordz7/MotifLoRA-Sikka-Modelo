@@ -1,0 +1,13 @@
+id,clase,semilla,detector_pct_max,pct_max,detectores_que_marcan
+medeng_talin_s1005,medeng_talin,1005,hog,82.10526315789474,0
+ruha_s1009,ruha,1009,phash,80.0,0
+manu_ata_bian_s1009,manu_ata_bian,1009,dhash,78.94736842105263,0
+medeng_talin_s1007,medeng_talin,1007,dhash,78.94736842105263,0
+medeng_turan_rua_s1007,medeng_turan_rua,1007,dhash,78.94736842105263,0
+manu_ata_bian_s1001,manu_ata_bian,1001,hog,77.89473684210526,0
+medeng_laa_waler_s1005,medeng_laa_waler,1005,dhash,76.84210526315789,0
+medeng_turan_rua_s1009,medeng_turan_rua,1009,dhash,76.84210526315789,0
+manu_ata_bian_s1008,manu_ata_bian,1008,hog,69.47368421052632,0
+medeng_turan_rua_s1005,medeng_turan_rua,1005,dhash,67.36842105263158,0
+manu_ata_bian_s1006,manu_ata_bian,1006,hog,67.36842105263158,0
+ruha_s1002,ruha,1002,dhash,67.36842105263158,0

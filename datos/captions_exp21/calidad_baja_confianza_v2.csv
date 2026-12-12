@@ -1,0 +1,30 @@
+﻿id_corto;pieza_id;clasificacion_claude;exclusion_recomendada_claude;justificacion
+21717d;PZ0089;reconocible;no;"medallones romboidales visibles a mayor tamaño; tono oscuro"
+68b890;PZ0089;reconocible;no;"medallones romboidales visibles a mayor tamaño; tono oscuro"
+ff492f;PZ0089;reconocible;no;"medallones romboidales visibles a mayor tamaño; tono oscuro"
+16e6f4;PZ0094;parcialmente reconocible;no;"ornamentos y columnas visibles; medallón no definido"
+62ac15;PZ0094;parcialmente reconocible;no;"ornamentos y columnas visibles; medallón no definido"
+ad1a04;PZ0094;parcialmente reconocible;no;"ornamentos y columnas visibles; medallón no definido"
+25b8da;PZ0120;reconocible;no;"patrón nítido; el subtipo es dudoso (caption generalizado)"
+6c5d12;PZ0120;reconocible;no;"patrón nítido; el subtipo es dudoso (caption generalizado)"
+802c16;PZ0120;reconocible;no;"patrón nítido; el subtipo es dudoso (caption generalizado)"
+4928cd;PZ0121;parcialmente reconocible;no;óvalos con ornamento visibles pero muy oscuros
+d2550b;PZ0121;parcialmente reconocible;no;óvalos con ornamento visibles pero muy oscuros
+f302af;PZ0121;parcialmente reconocible;no;óvalos con ornamento visibles pero muy oscuros
+ef50b5;PZ0122;parcialmente reconocible;no;óvalos visibles con bajo contraste
+f8f91a;PZ0122;parcialmente reconocible;no;óvalos visibles con bajo contraste
+f99612;PZ0122;parcialmente reconocible;no;óvalos visibles con bajo contraste
+5e4052;PZ0161;parcialmente reconocible;no;"roseta en marco romboidal intuible; muy oscura"
+d52bf0;PZ0161;parcialmente reconocible;no;"roseta en marco romboidal intuible; muy oscura"
+be3c26;PZ0174;reconocible;no;rombo central con ornamento visible
+e840de;PZ0182;reconocible;no;varios rombos claros
+cb1db8;PZ0183;no identificable;si;"desenfoque de movimiento fuerte: la estructura no se lee; la pieza tiene otras fotos nítidas"
+6d703d;PZ0187;parcialmente reconocible;no;"rombo visible; detalles desvaídos"
+b9e965;PZ0187;parcialmente reconocible;no;"rombo visible; detalles desvaídos"
+a255f2;PZ0192;parcialmente reconocible;no;contorno del rombo apenas intuible
+8bba56;PZ0192;no identificable;si;casi negra: no se identifica el motivo
+7b9888;PZ0268;reconocible;no;foto oblicua pero figura en aspa, lentes y bandas visibles
+b3b051;PZ0268;reconocible;no;foto oblicua pero figura en aspa, lentes y bandas visibles
+db2ba9;PZ0268;reconocible;no;foto oblicua pero figura en aspa, lentes y bandas visibles
+2b475d;PZ0285;no identificable;si;borrosa con aspecto de relieve: la figura no es legible (es la pieza entera)
+e912f8;PZ0285;no identificable;si;borrosa con aspecto de relieve: la figura no es legible (es la pieza entera)

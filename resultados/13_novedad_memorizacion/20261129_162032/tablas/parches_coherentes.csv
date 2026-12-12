@@ -1,0 +1,8 @@
+conjunto,mediana,máximo
+GENERADAS C,0.0,0.0
+neg: val independiente,0.0,0.020408163
+neg: train misma clase otra fuente,0.0,1.0
+pos: identidad,1.0,1.0
+pos: recorte_80,0.0,0.020408163
+pos: tf_train,0.0,0.10204082
+pos: tf_train+vae,0.0,0.10204082

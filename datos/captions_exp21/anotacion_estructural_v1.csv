@@ -1,0 +1,158 @@
+﻿clase;pieza_id;ambito;id_corto;subtipo;modificadores;confianza;observacion
+medeng_laa_waler;PZ0083;pieza;;LW_OVALOS;RECORTE|BORDE_INF;alta;Dos óvalos grandes redondeados con ornamento floral simétrico. cortados por los bordes. banda inferior.
+medeng_laa_waler;PZ0084;pieza;;LW_COLUMNAS;EJE_HORIZONTAL;media;Columnas de ornamentos especulares con una línea horizontal central. en la parte superior, figuras pequeñas no identificables.
+medeng_laa_waler;PZ0085;pieza;;LW_COLUMNAS;;media;Columnas densas de ornamentos alargados. una foto más oscura.
+medeng_laa_waler;PZ0087;pieza;;LW_COLUMNAS;CON_ROMBO_CENTRAL|BANDAS_VERT;media;Columnas de medallones apilados con un rombo pequeño central, separadas por bandas verticales.
+medeng_laa_waler;PZ0088;pieza;;LW_COLUMNAS;CON_ROMBO_CENTRAL|BORDE_INF;alta;Columna central de rombos con estrella y columnas laterales de ornamentos pareados. banda inferior. pliegue vertical.
+medeng_laa_waler;PZ0089;pieza;;LW_ROMBOS_GRANDES;BAJO_CONTRASTE;baja;Contornos romboidales grandes apenas visibles. contraste muy bajo.
+medeng_laa_waler;PZ0091;pieza;;LW_COLUMNAS;CON_ROMBO_CENTRAL|BORDE_INF;media;Medallones apilados con un rombo o cruz central. contorno de ganchos.
+medeng_laa_waler;PZ0092;pieza;;LW_COLUMNAS;CON_ESTRELLA;media;Medallones hexagonales u ovalados encadenados en vertical, con una flor estrellada central.
+medeng_laa_waler;PZ0094;pieza;;LW_COLUMNAS;BAJO_CONTRASTE;baja;Oscura y densa. no se distingue un medallón claro.
+medeng_laa_waler;PZ0095;pieza;;LW_COLUMNAS;;media;Columnas de ornamentos especulares.
+medeng_laa_waler;PZ0095;imagen;9b04cc;LW_MEDALLON_CERCA;;media;Primer plano de un único ornamento: no se ven las columnas.
+medeng_laa_waler;PZ0097;pieza;;LW_OVALOS;RECORTE|BORDES_SUP_INF;alta;Óvalos verticales claros, uno al lado del otro, con relleno ornamental.
+medeng_laa_waler;PZ0098;pieza;;LW_COLUMNAS;EJE_HORIZONTAL;media;Ornamentos especulares con eje horizontal. fotos algo borrosas.
+medeng_laa_waler;PZ0099;pieza;;LW_OVALO_CERCA;RECORTE|BORDE_INF;media;Un medallón redondeado grande y denso, cortado por los bordes.
+medeng_laa_waler;PZ0100;pieza;;LW_COLUMNAS;CONTORNO_GANCHOS;alta;Columnas de ornamentos alargados con contornos de ganchos, muy contrastados.
+medeng_laa_waler;PZ0102;pieza;;LW_COLUMNAS;BORDE_SUP;media;Medallones romboidales en disposición vertical. banda estampada superior.
+medeng_laa_waler;PZ0103;pieza;;LW_COLUMNAS;CON_ROMBO_CENTRAL;media;Medallones apilados con un rombo central (foto 139ec9).
+medeng_laa_waler;PZ0103;imagen;299052;LW_VISTA_LEJANA;;media;Vista lejana de la tela completa: bandas horizontales de motivos pequeños. estructura distinta de la otra foto.
+medeng_laa_waler;PZ0106;pieza;;LW_COLUMNAS;CON_ROMBO_CENTRAL|BORDE_INF;alta;Columnas de ornamentos apilados con rombos centrales. banda inferior.
+medeng_laa_waler;PZ0107;pieza;;LW_COLUMNAS;CON_ROMBO_CENTRAL|BORDES_SUP_INF;media;Rombos alargados apilados. bandas superior e inferior.
+medeng_laa_waler;PZ0108;pieza;;LW_OVALOS;CONTORNO_FINO|CON_ESTRELLA|BAJO_CONTRASTE;media;Óvalos dibujados con líneas finas y una estrella central. bajo contraste.
+medeng_laa_waler;PZ0109;pieza;;LW_OVALO_CERCA;CON_ESTRELLA|BORDE_SUP;media;Medallón ovalado o hexagonal central con una estrella de ocho puntas. banda superior.
+medeng_laa_waler;PZ0111;pieza;;LW_OVALOS;RECORTE;alta;Óvalos verticales grandes con relleno reticulado, uno al lado del otro.
+medeng_laa_waler;PZ0112;pieza;;LW_COLUMNAS;EJE_HORIZONTAL;media;Mismo tipo que PZ0084 y PZ0119: ornamentos especulares con eje horizontal.
+medeng_laa_waler;PZ0113;pieza;;LW_COLUMNAS;;media;Columnas densas de ornamentos en forma de flecha o rombo.
+medeng_laa_waler;PZ0114;pieza;;LW_COLUMNAS;CON_ROMBO_CENTRAL;media;Ornamentos apilados con un rectángulo o rombo central.
+medeng_laa_waler;PZ0115;pieza;;LW_COLUMNAS;CON_ROMBO_CENTRAL;media;Columnas densas con triángulos y rombos.
+medeng_laa_waler;PZ0116;pieza;;LW_OVALOS;CONTORNO_FINO|CON_ESTRELLA|BAJO_CONTRASTE;media;Contornos ovalados o romboidales finos con una estrella central. bajo contraste.
+medeng_laa_waler;PZ0117;pieza;;LW_OVALOS;BORDES_SUP_INF;alta;Óvalos redondeados con relleno ornamental. bandas superior e inferior.
+medeng_laa_waler;PZ0117;imagen;e10262;LW_OVALO_CERCA;BORDES_SUP_INF;alta;Primer plano de un solo óvalo.
+medeng_laa_waler;PZ0117;imagen;ef81cd;LW_OVALO_CERCA;BORDES_SUP_INF;alta;Primer plano de un solo óvalo.
+medeng_laa_waler;PZ0119;pieza;;LW_COLUMNAS;EJE_HORIZONTAL;alta;Ornamentos especulares con eje horizontal y rombos pequeños.
+medeng_laa_waler;PZ0120;pieza;;LW_COLUMNAS;;baja;Ornamentos pequeños y densos en columnas. no se ve un medallón claro.
+medeng_laa_waler;PZ0121;pieza;;LW_OVALOS;BAJO_CONTRASTE;baja;Muy oscura. contornos ovalados apenas visibles.
+medeng_laa_waler;PZ0122;pieza;;LW_OVALOS;BAJO_CONTRASTE;baja;Oscura. contornos ovalados apenas visibles.
+medeng_laa_waler;PZ0123;pieza;;LW_OVALOS;RECORTE|DESENFOCADO;media;Óvalos grandes uno al lado del otro. fotos borrosas.
+medeng_laa_waler;PZ0125;pieza;;LW_COLUMNAS;;media;Columnas de ornamentos apilados. oscura.
+medeng_laa_waler;PZ0126;pieza;;LW_ROMBOS_GRANDES;BORDES_SUP_INF;media;Medallones romboidales o hexagonales de línea fina con ornamento central. bandas superior e inferior.
+medeng_laa_waler;PZ0127;pieza;;LW_COLUMNAS;CON_ROMBO_CENTRAL;alta;Ornamentos apilados especulares con un rectángulo o rombo central.
+medeng_laa_waler;PZ0129;pieza;;LW_COLUMNAS;EJE_HORIZONTAL;media;Ornamentos especulares con eje horizontal.
+medeng_laa_waler;PZ0130;pieza;;LW_COLUMNAS;CON_ROMBO_CENTRAL;media;Rombos apilados densos.
+medeng_talin;PZ0132;pieza;;TL_FILAS_PEQUENAS;;alta;Motivos pequeños (flores, coronas) en filas alternadas que cubren toda la tela.
+medeng_talin;PZ0133;pieza;;TL_RETICULA;;alta;Retícula diagonal de líneas finas con flores cruciformes en los cruces. 26 fotos: pieza dominante de la clase.
+medeng_talin;PZ0133;imagen;b9cb7f;TL_RETICULA;VISTA_AMPLIA;media;Encuadre más amplio: los motivos se ven a menor escala.
+medeng_talin;PZ0133;imagen;e28098;TL_RETICULA;VISTA_AMPLIA;media;Encuadre más amplio: los motivos se ven a menor escala.
+medeng_talin;PZ0134;pieza;;TL_RETICULA_ROSETAS;;alta;Retícula de líneas finas con rosetas estrelladas.
+medeng_talin;PZ0136;pieza;;TL_ROSETA_CERCA;;alta;Primer plano de una roseta grande dentro de un marco romboidal.
+medeng_talin;PZ0137;pieza;;TL_FILAS_PEQUENAS;;media;Motivos pequeños en filas.
+medeng_talin;PZ0137;imagen;3084db;TL_FILAS_PEQUENAS;VISTA_AMPLIA;media;Vista amplia con motivos diminutos.
+medeng_talin;PZ0138;pieza;;TL_ROSETA_CERCA;;alta;Primer plano de una roseta grande dentro de un marco romboidal.
+medeng_talin;PZ0139;pieza;;TL_RETICULA;;alta;Retícula diagonal con flores cruciformes (similar a PZ0133).
+medeng_talin;PZ0140;pieza;;TL_RETICULA_ROSETAS;;media;Retícula con flores estrelladas. pliegues.
+medeng_talin;PZ0141;pieza;;TL_FILAS_PEQUENAS;;alta;Flores, coronas y lentes pequeñas en filas, unidas por líneas finas onduladas.
+medeng_talin;PZ0142;pieza;;TL_FILAS_PEQUENAS;;alta;Igual que PZ0141.
+medeng_talin;PZ0143;pieza;;TL_FILAS_PEQUENAS;;alta;Igual que PZ0141. una foto oscura.
+medeng_talin;PZ0144;pieza;;TL_RETICULA_ROSETAS;;alta;Rosetas grandes de ocho pétalos en una retícula de líneas finas.
+medeng_talin;PZ0146;pieza;;TL_RETICULA_ROSETAS;;media;Mezcla de encuadres: los amplios muestran la retícula con rosetas.
+medeng_talin;PZ0146;imagen;28f35f;TL_ROSETA_CERCA;;alta;Primer plano de una roseta en un rombo.
+medeng_talin;PZ0146;imagen;84ab41;TL_ROSETA_CERCA;;alta;Primer plano de una roseta en un rombo.
+medeng_talin;PZ0146;imagen;98e105;TL_ROSETA_CERCA;;alta;Primer plano de una roseta en un rombo.
+medeng_talin;PZ0146;imagen;b32eeb;TL_ROSETA_CERCA;;alta;Primer plano de una roseta en un rombo.
+medeng_talin;PZ0148;pieza;;TL_RETICULA_ROSETAS;BORDE_INF;media;Rosetas en una retícula. banda inferior.
+medeng_talin;PZ0149;pieza;;TL_FLORES_DENSAS;;media;Flores estrelladas densas en filas alternadas. sin líneas visibles.
+medeng_talin;PZ0151;pieza;;TL_FILAS_PEQUENAS;;alta;Igual que PZ0141 (coronas, lentes, flores). 11 fotos.
+medeng_talin;PZ0152;pieza;;TL_RETICULA_ROSETAS;;media;Rosetas dentro de marcos de líneas finas. oscura.
+medeng_talin;PZ0153;pieza;;TL_FILAS_PEQUENAS;;media;Lentes y coronas en filas.
+medeng_talin;PZ0154;pieza;;TL_RETICULA;;media;Flores cruciformes y rombos pequeños con líneas finas.
+medeng_talin;PZ0155;pieza;;TL_FLORES_DENSAS;;media;Flores estrelladas en filas alternadas con rombos pequeños (foto 1df95c).
+medeng_talin;PZ0155;imagen;3347d0;TL_FILAS_PEQUENAS;VISTA_AMPLIA;media;Vista amplia: motivos diminutos en filas.
+medeng_talin;PZ0155;imagen;be6030;TL_FILAS_PEQUENAS;VISTA_AMPLIA;media;Vista amplia: motivos diminutos en filas.
+medeng_talin;PZ0158;pieza;;TL_RETICULA_ROSETAS;;alta;Rosetas estrelladas grandes en una retícula de líneas finas.
+medeng_talin;PZ0160;pieza;;TL_FILAS_PEQUENAS;;media;Motivos pequeños en filas con líneas.
+medeng_talin;PZ0161;pieza;;TL_ROSETA_CERCA;BAJO_CONTRASTE;baja;Muy oscura. roseta en un marco romboidal apenas visible.
+medeng_talin;PZ0162;pieza;;TL_RETICULA_ROSETAS;;media;Rosetas en una retícula de líneas finas.
+medeng_turan_rua;PZ0163;pieza;;TR_ROMBO_CENTRAL;BORDE_INF;alta;Gran rombo central escalonado relleno de motivos pequeños, con una lente u ojo central. banda inferior. 11 fotos.
+medeng_turan_rua;PZ0164;pieza;;TR_ROMBO_CENTRAL;;alta;Rombo central formado por motivos pequeños alrededor de una roseta.
+medeng_turan_rua;PZ0166;pieza;;TR_ROMBO_CENTRAL;BORDE_SUP;media;Rombo o hexágono central denso. banda superior.
+medeng_turan_rua;PZ0167;pieza;;TR_ROMBO_CENTRAL;;alta;Rombo central denso con una roseta. algunas fotos muestran un borde lateral.
+medeng_turan_rua;PZ0168;pieza;;TR_ROMBO_CENTRAL;;alta;Rombo central con una roseta cruciforme y ganchos alrededor.
+medeng_turan_rua;PZ0171;pieza;;TR_ROMBO_CENTRAL;BORDES_SUP_INF;media;Rombo o hexágono central con una estrella. bandas superior e inferior.
+medeng_turan_rua;PZ0174;pieza;;TR_ROMBO_CENTRAL;BAJO_CONTRASTE;baja;Una foto oscura. rombo central parcial.
+medeng_turan_rua;PZ0175;pieza;;TR_ROMBO_CENTRAL;RECORTE;media;Rombo escalonado cortado por los bordes.
+medeng_turan_rua;PZ0176;pieza;;TR_ROMBO_CENTRAL;BORDE_SUP;media;Rombo central con una roseta. banda superior.
+medeng_turan_rua;PZ0177;pieza;;TR_ROMBO_CENTRAL;;alta;Rombo central de motivos pequeños alrededor de una estrella.
+medeng_turan_rua;PZ0177;imagen;341920;TR_DOS_ROMBOS;;media;Encuadre más amplio: dos rombos, uno al lado del otro.
+medeng_turan_rua;PZ0177;imagen;28552f;TR_ROMBO_CENTRAL;BORDE_LATERAL;media;Borde lateral en zigzag visible.
+medeng_turan_rua;PZ0178;pieza;;TR_ROMBO_CENTRAL;;media;Medallón central estrellado o romboidal.
+medeng_turan_rua;PZ0179;pieza;;TR_ROMBO_CENTRAL;PRIMER_PLANO;media;Primer plano del rombo con una roseta de ocho pétalos.
+medeng_turan_rua;PZ0180;pieza;;TR_ROMBO_CENTRAL;;media;Rombo escalonado. pliegue y sombra verticales.
+medeng_turan_rua;PZ0181;pieza;;TR_ROMBO_CENTRAL;;media;Medallón central (foto b688f7).
+medeng_turan_rua;PZ0181;imagen;3eaca6;TR_DOS_ROMBOS;;media;Encuadre amplio con dos rombos.
+medeng_turan_rua;PZ0181;imagen;76cbc8;TR_DOS_ROMBOS;;media;Encuadre amplio con dos rombos.
+medeng_turan_rua;PZ0182;pieza;;TR_ROMBO_CENTRAL;PRIMER_PLANO;media;Primer plano de una roseta central dentro de un rombo.
+medeng_turan_rua;PZ0182;imagen;e840de;TR_VARIOS_ROMBOS;;baja;Encuadre más amplio con varios rombos. poco nítida.
+medeng_turan_rua;PZ0183;pieza;;TR_ROMBO_CENTRAL;;media;Rombo central con un eje vertical ornamental.
+medeng_turan_rua;PZ0183;imagen;cb1db8;TR_ROMBO_CENTRAL;DESENFOCADO;baja;Desenfoque de movimiento fuerte: valorar si se excluye.
+medeng_turan_rua;PZ0186;pieza;;TR_ROMBO_CENTRAL;;media;Rombo con una roseta central.
+medeng_turan_rua;PZ0186;imagen;103478;TR_VARIOS_ROMBOS;;media;Vista amplia con varios rombos.
+medeng_turan_rua;PZ0187;pieza;;TR_ROMBO_CENTRAL;BAJO_CONTRASTE;baja;Desvaída. rombo de motivos pequeños apenas visible.
+medeng_turan_rua;PZ0188;pieza;;TR_ROMBO_CENTRAL;;alta;Gran rombo central de líneas finas con una roseta.
+medeng_turan_rua;PZ0189;pieza;;TR_ROMBO_CENTRAL;;alta;Gran rombo central muy claro, contorneado de ganchos, con una roseta.
+medeng_turan_rua;PZ0192;pieza;;TR_ROMBO_CENTRAL;BAJO_CONTRASTE;baja;Casi negra: estructura ilegible. se usa el subtipo de la clase sin detalles.
+medeng_turan_rua;PZ0193;pieza;;TR_ROMBO_CENTRAL;;media;Rombo central marcado.
+medeng_turan_rua;PZ0193;imagen;69abe3;TR_VARIOS_ROMBOS;;media;Vista amplia con varios rombos.
+medeng_turan_rua;PZ0194;pieza;;TR_ROMBO_CENTRAL;PRIMER_PLANO;media;Primer plano denso del rombo con una roseta.
+medeng_turan_rua;PZ0197;pieza;;TR_ROMBO_CENTRAL;;media;Rombo central con un eje vertical ornamental. una foto con borde lateral.
+medeng_turan_rua;PZ0198;pieza;;TR_ROMBO_CENTRAL;;alta;Rombo central con una roseta.
+medeng_turan_rua;PZ0198;imagen;df461f;TR_DOS_ROMBOS;;media;Encuadre amplio con dos rombos.
+medeng_turan_rua;PZ0199;pieza;;TR_ROMBO_CENTRAL;BORDES_SUP_INF;alta;Rombo escalonado con una roseta. bandas superior e inferior.
+medeng_turan_rua;PZ0200;pieza;;TR_ROMBO_CENTRAL;PRIMER_PLANO;media;Primer plano del rombo con un centro en lente.
+medeng_turan_rua;PZ0201;pieza;;TR_ROMBO_CENTRAL;;media;Rombo contorneado de ganchos, con medios rombos laterales.
+sese_weor;PZ0247;pieza;;SW_FIGURA_RADIAL;BORDE_SUP;alta;Figura en aspa con brazos ramificados, de línea punteada. banda superior.
+sese_weor;PZ0248;pieza;;SW_FIGURA_RADIAL;;media;Figura estrellada de centro hexagonal (foto 1261cf).
+sese_weor;PZ0248;imagen;15f011;SW_DOS_FIGURAS;;media;Dos figuras con un eje vertical.
+sese_weor;PZ0249;pieza;;SW_FIGURA_RADIAL;TRIANG_ESCALON|BORDE_SUP;alta;Figura radial con triángulos escalonados. banda superior.
+sese_weor;PZ0250;pieza;;SW_MARCO_ESCALONADO;;alta;Marco rectangular con un rombo y triángulos escalonados a los lados.
+sese_weor;PZ0251;pieza;;SW_FIGURA_RADIAL;;alta;Figura radial densa con brazos terminados en ramas o ganchos.
+sese_weor;PZ0254;pieza;;SW_FIGURA_RADIAL;GANCHOS_S;alta;Figura radial con un hexágono central y ganchos en S visibles.
+sese_weor;PZ0255;pieza;;SW_MARCO_ESCALONADO;;media;Marco con un rombo y triángulos escalonados.
+sese_weor;PZ0255;imagen;e00456;SW_FIGURAS_PEQUENAS;VISTA_AMPLIA;media;Vista amplia con varias figuras pequeñas.
+sese_weor;PZ0256;pieza;;SW_FIGURA_RADIAL;BAJO_CONTRASTE;media;Figuras radiales. oscura.
+sese_weor;PZ0258;pieza;;SW_FIGURA_RADIAL;LENTES|BORDES_TRIANGULOS;alta;Aspa radial con lentes y cruces pequeñas. bandas con triángulos.
+sese_weor;PZ0260;pieza;;SW_FIGURA_RADIAL;;media;Aspa con un rombo central. oscura.
+sese_weor;PZ0261;pieza;;SW_DOS_FIGURAS;BORDES_TRIANGULOS;alta;Dos figuras radiales. bandas con triángulos.
+sese_weor;PZ0262;pieza;;SW_FIGURA_RADIAL;;media;Estrella de muchos brazos ramificados.
+sese_weor;PZ0265;pieza;;SW_FIGURA_RADIAL;GANCHOS_S|BORDES_TRIANGULOS;alta;Gran figura radial con ganchos en S y lentes. 7 fotos.
+sese_weor;PZ0265;imagen;46d99b;SW_DOS_FIGURAS;BORDES_TRIANGULOS;media;Encuadre amplio con dos figuras.
+sese_weor;PZ0266;pieza;;SW_FIGURA_RADIAL;GANCHOS_S|DESENFOCADO;media;Figura radial con ganchos en S. borrosa.
+sese_weor;PZ0267;pieza;;SW_FIGURA_RADIAL;;media;Figura radial con ganchos.
+sese_weor;PZ0267;imagen;26ecc8;SW_DOS_FIGURAS;BORDES_TRIANGULOS;media;Encuadre amplio con dos figuras y bandas.
+sese_weor;PZ0268;pieza;;SW_FIGURAS_PEQUENAS;LENTES|BORDES_TRIANGULOS;baja;Vista oblicua con figuras pequeñas de lentes y rombos. difícil de leer.
+sese_weor;PZ0269;pieza;;SW_FIGURA_RADIAL;LENTES|BORDE_SUP;media;Figura radial con lentes. foto oblicua.
+sese_weor;PZ0270;pieza;;SW_FIGURA_RADIAL;GANCHOS_S|BORDE_SUP;media;Figura radial con ganchos en S.
+sese_weor;PZ0272;pieza;;SW_DOS_FIGURAS;BORDES_TRIANGULOS;media;Dos o tres figuras en columnas. bandas con triángulos.
+sese_weor;PZ0273;pieza;;SW_DOS_FIGURAS;BORDES_TRIANGULOS;media;Dos figuras. bandas con triángulos.
+sese_weor;PZ0273;imagen;ae4d6b;SW_FIGURA_RADIAL;PRIMER_PLANO|RECORTE;media;Primer plano parcial de una figura con ganchos.
+sese_weor;PZ0274;pieza;;SW_MARCO_ESCALONADO;;alta;Marco con un rombo y triángulos escalonados.
+sese_weor;PZ0275;pieza;;SW_MARCO_ESCALONADO;;media;Marco con triángulos escalonados.
+sese_weor;PZ0276;pieza;;SW_FIGURA_RADIAL;LENTES|GANCHOS_S|BORDE_INF;media;Figura radial con lentes y ganchos en S.
+sese_weor;PZ0277;pieza;;SW_DOS_FIGURAS;BORDES_TRIANGULOS;media;Varias figuras, una al lado de otra. bandas con triángulos.
+sese_weor;PZ0278;pieza;;SW_DOS_FIGURAS;LENTES;media;Figura de columna de lentes junto a una figura estrellada.
+sese_weor;PZ0279;pieza;;SW_MARCO_ESCALONADO;;alta;Marco con un rombo y triángulos escalonados.
+sese_weor;PZ0280;pieza;;SW_FIGURA_RADIAL;TRIANG_ESCALON;media;Predominan los triángulos escalonados. líneas radiales.
+sese_weor;PZ0281;pieza;;SW_FIGURA_RADIAL;LENTES;media;Aspa radial con lentes y cruces pequeñas.
+sese_weor;PZ0282;pieza;;SW_FIGURA_RADIAL;;media;Figura radial con ganchos. oscura.
+sese_weor;PZ0283;pieza;;SW_FIGURA_RADIAL;GANCHOS_S;alta;Figura radial con una columna central de lentes y ganchos en S muy claros. 6 fotos.
+sese_weor;PZ0283;imagen;aa3225;SW_FIGURA_RADIAL;GANCHOS_S|BORDE_LATERAL;alta;Borde lateral en zigzag visible.
+sese_weor;PZ0284;pieza;;SW_FIGURA_RADIAL;GANCHOS_S;alta;Figura radial con ganchos en S, trazo grueso.
+sese_weor;PZ0285;pieza;;SW_FIGURA_RADIAL;DESENFOCADO;baja;Imagen borrosa con aspecto de relieve: valorar si se excluye.
+sese_weor;PZ0286;pieza;;SW_FIGURA_RADIAL;BAJO_CONTRASTE;media;Figura radial con brazos ramificados. muy oscura.
+sese_weor;PZ0287;pieza;;SW_FIGURA_RADIAL;BORDES_TRIANGULOS;alta;Estrella radial con brazos ramificados. bandas con triángulos.
+sese_weor;PZ0288;pieza;;SW_DOS_FIGURAS;LENTES;media;Figura radial junto a una columna de lentes. el hilo se ve lila (relevante para el estudio de color).
+sese_weor;PZ0291;pieza;;SW_FIGURA_RADIAL;;media;Estrella radial. oscura.
+sese_weor;PZ0292;pieza;;SW_DOS_FIGURAS;BORDES_TRIANGULOS;media;Figuras radiales. bandas.
+sese_weor;PZ0293;pieza;;SW_FIGURA_RADIAL;LENTES|BORDE_INF;media;Figura radial con lentes.
+sese_weor;PZ0294;pieza;;SW_DOS_FIGURAS;;media;Dos figuras, una al lado de la otra.
+sese_weor;PZ0295;pieza;;SW_DOS_FIGURAS;BORDES_TRIANGULOS;alta;Dos figuras radiales. bandas con triángulos.

@@ -1,0 +1,31 @@
+{
+  "estado": "completado",
+  "motivo": null,
+  "checkpoints": [
+    "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_155938/checkpoint-000100",
+    "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_155938/checkpoint-000200",
+    "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_155938/checkpoint-000300",
+    "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_155938/checkpoint-000400",
+    "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_155938/checkpoint-000500",
+    "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_155938/checkpoint-000600",
+    "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_155938/checkpoint-000700",
+    "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_155938/checkpoint-000800",
+    "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_155938/checkpoint-000900",
+    "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_155938/checkpoint-001000",
+    "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_155938/checkpoint-001100",
+    "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_155938/checkpoint-001200"
+  ],
+  "paso_inicial": 0,
+  "micro_pasos_verificados": 4800,
+  "tiempo_s": 4073.1,
+  "paso_final": 1200,
+  "estado_final": {
+    "paso": 1200,
+    "epoca": 5,
+    "mejor_val": 0.1644791215658188,
+    "mejor_paso": 1200,
+    "mejor_sens": 60.000646645903586,
+    "mejor_sens_paso": 1200,
+    "val_upstream": 0.16945725679397583
+  }
+}

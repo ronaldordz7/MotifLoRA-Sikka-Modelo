@@ -1,0 +1,25 @@
+{
+  "estado": "completado",
+  "motivo": null,
+  "checkpoints": [
+    "/home/ronaldo/modelos/generativos/lora/exp22_muestreo_pieza/20261208_212933/checkpoint-000100",
+    "/home/ronaldo/modelos/generativos/lora/exp22_muestreo_pieza/20261208_212933/checkpoint-000200",
+    "/home/ronaldo/modelos/generativos/lora/exp22_muestreo_pieza/20261208_212933/checkpoint-000300",
+    "/home/ronaldo/modelos/generativos/lora/exp22_muestreo_pieza/20261208_212933/checkpoint-000400",
+    "/home/ronaldo/modelos/generativos/lora/exp22_muestreo_pieza/20261208_212933/checkpoint-000500",
+    "/home/ronaldo/modelos/generativos/lora/exp22_muestreo_pieza/20261208_212933/checkpoint-000600"
+  ],
+  "paso_inicial": 0,
+  "micro_pasos_verificados": 2400,
+  "tiempo_s": 2071.7,
+  "paso_final": 600,
+  "estado_final": {
+    "paso": 600,
+    "epoca": 2,
+    "mejor_val": 0.1651344746351242,
+    "mejor_paso": 600,
+    "mejor_sens": 46.66706746921936,
+    "mejor_sens_paso": 600,
+    "val_upstream": 0.16945725679397583
+  }
+}

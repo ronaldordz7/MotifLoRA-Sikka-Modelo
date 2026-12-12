@@ -1,0 +1,21 @@
+# Entorno
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+
+# Datos e imágenes del dataset (no se publican)
+Motif-Sikka_v2/
+datos/imagenes/
+
+# Artefactos pesados de entrenamiento
+checkpoints/
+*.ckpt
+*.pt
+*.npz
+lora_peft.safetensors
+
+# Salidas locales
+notebooks_ejecutados/
+salidas/

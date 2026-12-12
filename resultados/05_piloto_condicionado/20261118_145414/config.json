@@ -1,0 +1,140 @@
+{
+  "config": {
+    "experimento": "piloto LoRA condicionado por clase (línea base, sin embeddings aprendibles)",
+    "modo": "piloto",
+    "unet_repo": "mhdang/dpo-sd1.5-text2image-v1",
+    "unet_revision": "66867e753736784565604ee38829e5039c8b85e7",
+    "base_repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "base_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "manifiesto": "/home/ronaldo/proyectos/ModelosGenerativos/resultados_seleccion_augmentation/20261118_134028/manifiesto_piloto_v2.csv",
+    "resolucion": 512,
+    "lora_rank": 8,
+    "lora_alpha": 8,
+    "lora_init": "gaussian",
+    "lora_target_modules": [
+      "to_q",
+      "to_k",
+      "to_v",
+      "to_out.0"
+    ],
+    "batch_size": 1,
+    "gradient_accumulation": 4,
+    "actualizaciones_optimizador": 300,
+    "learning_rate": 0.0001,
+    "lr_schedule": "constante",
+    "adam_weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "precision": "fp16 mixta: U-Net base fp16 congelada, LoRA fp32, autocast + GradScaler",
+    "gradient_checkpointing": true,
+    "vae": "fp16 congelado; train: latent_dist.sample() en línea sobre imágenes aumentadas; val: latent_dist.mean",
+    "clip": "fp16 congelado; embeddings de los prompts precalculados y CLIP liberado",
+    "num_workers": 0,
+    "cache_ram": false,
+    "eval_cada": 50,
+    "checkpoint_cada": 100,
+    "val_timesteps": [
+      100,
+      300,
+      500,
+      700,
+      900
+    ],
+    "val_max_por_clase": null,
+    "val_batch": 10,
+    "muestras_semillas": [
+      1000,
+      1001,
+      1002
+    ],
+    "muestras_pasos": 30,
+    "muestras_cfg": 7.5,
+    "muestras_scheduler": "DPMSolverMultistepScheduler (config de SD 1.5)",
+    "muestras_intermedias": true,
+    "ram_min_carga_gib": 1.5,
+    "ram_min_entrenamiento_gib": 0.8,
+    "max_overflow_consecutivos": 10,
+    "seed": 42
+  },
+  "entorno": {
+    "python": "3.12.3",
+    "torch": "2.10.0+cu128",
+    "cuda": "12.8",
+    "diffusers": "0.43.0",
+    "transformers": "5.23.0",
+    "peft": "0.21.3",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "vram_total_gib": 7.96,
+    "ram_total_gib": 7.62
+  },
+  "parametros": {
+    "unet_total": 861115332,
+    "lora_entrenables": 1594368,
+    "tensores_lora": 256,
+    "porcentaje_entrenable": 0.1852
+  },
+  "seleccion": [
+    "burung",
+    "manu_ata_bian",
+    "medeng_laa_waler",
+    "medeng_talin",
+    "medeng_turan_rua",
+    "ruha",
+    "sese_weor"
+  ],
+  "idx_piloto": {
+    "burung": 0,
+    "manu_ata_bian": 1,
+    "medeng_laa_waler": 2,
+    "medeng_talin": 3,
+    "medeng_turan_rua": 4,
+    "ruha": 5,
+    "sese_weor": 6
+  },
+  "prompts": {
+    "burung": "a traditional Sikka ikat textile motif, burung pattern, flat graphic design",
+    "manu_ata_bian": "a traditional Sikka ikat textile motif, manu ata bian pattern, flat graphic design",
+    "medeng_laa_waler": "a traditional Sikka ikat textile motif, medeng laa waler pattern, flat graphic design",
+    "medeng_talin": "a traditional Sikka ikat textile motif, medeng talin pattern, flat graphic design",
+    "medeng_turan_rua": "a traditional Sikka ikat textile motif, medeng turan rua pattern, flat graphic design",
+    "ruha": "a traditional Sikka ikat textile motif, ruha pattern, flat graphic design",
+    "sese_weor": "a traditional Sikka ikat textile motif, sese weor pattern, flat graphic design"
+  },
+  "augmentation": {
+    "rotacion_max_grados": 5.0,
+    "crop_scale": [
+      0.8,
+      1.0
+    ],
+    "crop_ratio": [
+      0.95,
+      1.05
+    ],
+    "brillo": 0.15,
+    "contraste": 0.15,
+    "saturacion": 0.05,
+    "tono": 0.0,
+    "p_color": 0.8,
+    "p_flip_h": 0.5,
+    "resolucion": 512,
+    "umbral_simetria": 0.5,
+    "flip_por_clase": {
+      "burung": false,
+      "manu_ata_bian": false,
+      "medeng_laa_waler": false,
+      "medeng_talin": false,
+      "medeng_turan_rua": false,
+      "ruha": false,
+      "sese_weor": false
+    }
+  },
+  "tamanos": {
+    "train": 874,
+    "val": 95
+  },
+  "sha256_manifiesto": "6bcb3588253bb95327fa9a9f5528c15faaf8f4b11794151b391f54218766908f",
+  "rutas": {
+    "unet_dpo": "/home/ronaldo/modelos/generativos/huggingface/hub/models--mhdang--dpo-sd1.5-text2image-v1/snapshots/66867e753736784565604ee38829e5039c8b85e7",
+    "base": "/home/ronaldo/modelos/generativos/huggingface/hub/models--stable-diffusion-v1-5--stable-diffusion-v1-5/snapshots/451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "lora": "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_145414"
+  }
+}

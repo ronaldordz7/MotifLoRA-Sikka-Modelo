@@ -1,0 +1,363 @@
+{
+  "config": {
+    "experimento": "Tokens aprendibles por categoría (Textual Inversion) sobre el LoRA descriptivo C congelado",
+    "modo": "entrenamiento",
+    "unet_repo": "mhdang/dpo-sd1.5-text2image-v1",
+    "unet_revision": "66867e753736784565604ee38829e5039c8b85e7",
+    "base_repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "base_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "lora_C": "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_144344/mejor",
+    "lora_rank": 8,
+    "lora_alpha": 8,
+    "lora_target_modules": [
+      "to_q",
+      "to_k",
+      "to_v",
+      "to_out.0"
+    ],
+    "plantilla_descriptiva": "a traditional Sikka ikat textile motif, {descripcion}, flat graphic design",
+    "plantilla_token": "a traditional Sikka ikat textile motif in {token} style, {descripcion}, flat graphic design",
+    "tokens": {
+      "burung": "<sikka-burung>",
+      "manu_ata_bian": "<sikka-manu-ata-bian>",
+      "medeng_laa_waler": "<sikka-medeng-laa-waler>",
+      "medeng_talin": "<sikka-medeng-talin>",
+      "medeng_turan_rua": "<sikka-medeng-turan-rua>",
+      "ruha": "<sikka-ruha>",
+      "sese_weor": "<sikka-sese-weor>"
+    },
+    "palabras_iniciales": {
+      "burung": [
+        "bird",
+        "tail"
+      ],
+      "manu_ata_bian": [
+        "human",
+        "figure"
+      ],
+      "medeng_laa_waler": [
+        "oval",
+        "medallion"
+      ],
+      "medeng_talin": [
+        "lattice",
+        "cross",
+        "flower"
+      ],
+      "medeng_turan_rua": [
+        "diamond",
+        "hook"
+      ],
+      "ruha": [
+        "deer",
+        "antlers"
+      ],
+      "sese_weor": [
+        "angular",
+        "star",
+        "spiral"
+      ]
+    },
+    "inicializacion": "media de filas de token_embedding (entrada) de las palabras, reescalada a la norma media de esas filas",
+    "resolucion": 512,
+    "batch_size": 1,
+    "gradient_accumulation": 4,
+    "actualizaciones_optimizador": 300,
+    "learning_rate": 0.0005,
+    "lr_schedule": "constante",
+    "adam_weight_decay": 0.0,
+    "adam_betas": [
+      0.9,
+      0.999
+    ],
+    "max_grad_norm": 1.0,
+    "entrenable": "solo 7 vectores 768-d (5 376 parámetros); U-Net, LoRA C y CLIP congelados",
+    "precision": "U-Net fp16 + LoRA fp32 congelados, CLIP fp16 congelado, vectores fp32; autocast + GradScaler",
+    "gradient_checkpointing": true,
+    "num_workers": 0,
+    "cache_ram": false,
+    "eval_cada": 50,
+    "checkpoint_cada": 50,
+    "sens_ligera_cada": 100,
+    "norma_max_factor": 3.0,
+    "val_timesteps": [
+      100,
+      300,
+      500,
+      700,
+      900
+    ],
+    "val_batch": 10,
+    "train_det_n": 95,
+    "sens_timesteps": [
+      200,
+      400,
+      600,
+      800
+    ],
+    "sens_ruidos_por_timestep": 2,
+    "sens_semilla_ruido": 142,
+    "sens_max_por_clase": null,
+    "muestras_semillas": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004
+    ],
+    "muestras_pasos": 30,
+    "muestras_cfg": 7.5,
+    "muestras_scheduler": "DPMSolverMultistepScheduler (config de SD 1.5)",
+    "semilla_tira": 1000,
+    "ram_min_carga_gib": 1.5,
+    "ram_min_entrenamiento_gib": 0.8,
+    "max_overflow_consecutivos": 10,
+    "knn_k": 5,
+    "seed": 42
+  },
+  "entorno": {
+    "python": "3.12.3",
+    "torch": "2.10.0+cu128",
+    "cuda": "12.8",
+    "diffusers": "0.43.0",
+    "transformers": "5.23.0",
+    "peft": "0.21.3",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "vram_total_gib": 7.96,
+    "ram_total_gib": 7.62
+  },
+  "parametros": {
+    "unet_total": 861115332,
+    "clip_total": 123065856,
+    "entrenables": 5376,
+    "unet_entrenables": 0
+  },
+  "orden": [
+    "burung",
+    "manu_ata_bian",
+    "medeng_laa_waler",
+    "medeng_talin",
+    "medeng_turan_rua",
+    "ruha",
+    "sese_weor"
+  ],
+  "idx_piloto": {
+    "burung": 0,
+    "manu_ata_bian": 1,
+    "medeng_laa_waler": 2,
+    "medeng_talin": 3,
+    "medeng_turan_rua": 4,
+    "ruha": 5,
+    "sese_weor": 6
+  },
+  "prompts_C": {
+    "burung": "a traditional Sikka ikat textile motif, large stylized birds with long tails perched among leafy branches and flowers, flat graphic design",
+    "manu_ata_bian": "a traditional Sikka ikat textile motif, rows of tall standing stylized human figures with raised arms, flat graphic design",
+    "medeng_laa_waler": "a traditional Sikka ikat textile motif, vertical columns of large oval medallions filled with small geometric ornaments, flat graphic design",
+    "medeng_talin": "a traditional Sikka ikat textile motif, dense diamond lattice of thin lines enclosing small cross-shaped flowers, flat graphic design",
+    "medeng_turan_rua": "a traditional Sikka ikat textile motif, one large central diamond medallion filled with hooked floral ornaments, symmetric, flat graphic design",
+    "ruha": "a traditional Sikka ikat textile motif, stylized deer with branching antlers standing among flowers and leafy branches, flat graphic design",
+    "sese_weor": "a traditional Sikka ikat textile motif, large angular figures with radiating star shapes, hooks and S-shaped spirals, flat graphic design"
+  },
+  "prompts_D": {
+    "burung": "a traditional Sikka ikat textile motif in <sikka-burung> style, large stylized birds with long tails perched among leafy branches and flowers, flat graphic design",
+    "manu_ata_bian": "a traditional Sikka ikat textile motif in <sikka-manu-ata-bian> style, rows of tall standing stylized human figures with raised arms, flat graphic design",
+    "medeng_laa_waler": "a traditional Sikka ikat textile motif in <sikka-medeng-laa-waler> style, vertical columns of large oval medallions filled with small geometric ornaments, flat graphic design",
+    "medeng_talin": "a traditional Sikka ikat textile motif in <sikka-medeng-talin> style, dense diamond lattice of thin lines enclosing small cross-shaped flowers, flat graphic design",
+    "medeng_turan_rua": "a traditional Sikka ikat textile motif in <sikka-medeng-turan-rua> style, one large central diamond medallion filled with hooked floral ornaments, symmetric, flat graphic design",
+    "ruha": "a traditional Sikka ikat textile motif in <sikka-ruha> style, stylized deer with branching antlers standing among flowers and leafy branches, flat graphic design",
+    "sese_weor": "a traditional Sikka ikat textile motif in <sikka-sese-weor> style, large angular figures with radiating star shapes, hooks and S-shaped spirals, flat graphic design"
+  },
+  "verificacion_tokens": {
+    "vocab_original": 49408,
+    "dim": 768,
+    "token_ids": {
+      "burung": 49408,
+      "manu_ata_bian": 49409,
+      "medeng_laa_waler": 49410,
+      "medeng_talin": 49411,
+      "medeng_turan_rua": 49412,
+      "ruha": 49413,
+      "sese_weor": 49414
+    },
+    "posicion_token": {
+      "burung": 10,
+      "manu_ata_bian": 10,
+      "medeng_laa_waler": 10,
+      "medeng_talin": 10,
+      "medeng_turan_rua": 10,
+      "ruha": 10,
+      "sese_weor": 10
+    },
+    "longitud_tokens": {
+      "burung": 31,
+      "manu_ata_bian": 29,
+      "medeng_laa_waler": 30,
+      "medeng_talin": 32,
+      "medeng_turan_rua": 31,
+      "ruha": 31,
+      "sese_weor": 34
+    },
+    "normas_vocabulario": {
+      "norma_media": 0.38538864254951477,
+      "p1": 0.30495622754096985,
+      "p99": 0.4153479337692261,
+      "p5": 0.3637405037879944,
+      "p95": 0.40715453028678894
+    },
+    "norma_media_salida_contextual": 27.768638610839844,
+    "inicializacion": {
+      "burung": {
+        "palabras": [
+          "bird",
+          "tail"
+        ],
+        "ids": [
+          3329,
+          4132
+        ],
+        "norma_media_palabras": 0.3758786916732788,
+        "norma_media_sin_reescalar": 0.27918606996536255,
+        "norma_inicial": 0.3758786916732788,
+        "coseno_con_palabras": [
+          0.742,
+          0.744
+        ]
+      },
+      "manu_ata_bian": {
+        "palabras": [
+          "human",
+          "figure"
+        ],
+        "ids": [
+          2751,
+          5274
+        ],
+        "norma_media_palabras": 0.3859497904777527,
+        "norma_media_sin_reescalar": 0.28259944915771484,
+        "norma_inicial": 0.3859498202800751,
+        "coseno_con_palabras": [
+          0.727,
+          0.737
+        ]
+      },
+      "medeng_laa_waler": {
+        "palabras": [
+          "oval",
+          "medallion"
+        ],
+        "ids": [
+          15039,
+          43469
+        ],
+        "norma_media_palabras": 0.39423131942749023,
+        "norma_media_sin_reescalar": 0.28504666686058044,
+        "norma_inicial": 0.3942313492298126,
+        "coseno_con_palabras": [
+          0.741,
+          0.704
+        ]
+      },
+      "medeng_talin": {
+        "palabras": [
+          "lattice",
+          "cross",
+          "flower"
+        ],
+        "ids": [
+          33561,
+          733,
+          3417,
+          4055
+        ],
+        "norma_media_palabras": 0.38631975650787354,
+        "norma_media_sin_reescalar": 0.19771906733512878,
+        "norma_inicial": 0.3863197863101959,
+        "coseno_con_palabras": [
+          0.421,
+          0.518,
+          0.559,
+          0.548
+        ]
+      },
+      "medeng_turan_rua": {
+        "palabras": [
+          "diamond",
+          "hook"
+        ],
+        "ids": [
+          6235,
+          10395
+        ],
+        "norma_media_palabras": 0.3992789685726166,
+        "norma_media_sin_reescalar": 0.2884508967399597,
+        "norma_inicial": 0.3992789387702942,
+        "coseno_con_palabras": [
+          0.733,
+          0.711
+        ]
+      },
+      "ruha": {
+        "palabras": [
+          "deer",
+          "antlers"
+        ],
+        "ids": [
+          8700,
+          47720
+        ],
+        "norma_media_palabras": 0.3775126039981842,
+        "norma_media_sin_reescalar": 0.2827807068824768,
+        "norma_inicial": 0.3775126039981842,
+        "coseno_con_palabras": [
+          0.757,
+          0.741
+        ]
+      },
+      "sese_weor": {
+        "palabras": [
+          "angular",
+          "star",
+          "spiral"
+        ],
+        "ids": [
+          24981,
+          1565,
+          19873
+        ],
+        "norma_media_palabras": 0.3869686722755432,
+        "norma_media_sin_reescalar": 0.23534995317459106,
+        "norma_inicial": 0.3869686722755432,
+        "coseno_con_palabras": [
+          0.625,
+          0.55,
+          0.644
+        ]
+      }
+    },
+    "entrenables_clip": [
+      "embeddings.token_embedding.vectores"
+    ],
+    "coseno_iniciales_medio": 0.055842310190200806,
+    "prompts_sin_token_identicos_al_07": true
+  },
+  "tamanos": {
+    "train": 874,
+    "val": 95,
+    "train_det": 95
+  },
+  "sha256_manifiesto": "6bcb3588253bb95327fa9a9f5528c15faaf8f4b11794151b391f54218766908f",
+  "sha256_adaptadores_referencia": {
+    "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_144344/mejor/lora_peft.safetensors": "be3feb345ff91c5dd7b838d65aa0d2b2c267b06adbaf18873004dfe4b23b4c50",
+    "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_144344/mejor/pytorch_lora_weights.safetensors": "59e524c3350879bd38cb0a73fcd06831f95625b3a9133ea2a525f56190983f1c",
+    "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_145414/mejor/lora_peft.safetensors": "c8eec5226c943d64aae19c3b5fa6785e4ad000c1f17a31cbf8f8ebeedddf9afb",
+    "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_145414/mejor/pytorch_lora_weights.safetensors": "6d27a2aa09139c3098499fa93e8fd6ee0d6fd7dbbb6f3990dfc17b9bb0c4d7a6"
+  },
+  "rutas": {
+    "unet_dpo": "/home/ronaldo/modelos/generativos/huggingface/hub/models--mhdang--dpo-sd1.5-text2image-v1/snapshots/66867e753736784565604ee38829e5039c8b85e7",
+    "base": "/home/ronaldo/modelos/generativos/huggingface/hub/models--stable-diffusion-v1-5--stable-diffusion-v1-5/snapshots/451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "lora_C": "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_144344/mejor",
+    "lora_B": "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_145414/mejor",
+    "embeddings": "/home/ronaldo/modelos/generativos/embeddings/motiflora_tokens_clase/20261127_185636"
+  }
+}

@@ -1,0 +1,10 @@
+indicador,A_DPO,C_v3,A_SDXL,E26,resultado
+"A1 reducción de ε-MSE frente a su base, % (orientativo)",,2.586157471225148,,2.1447935928611606,no comparable en valor absoluto
+A2 kNN-HOG geométricas %,22.5,25.0,27.5,27.5,"sobre la banda: sese_weor · bajo la banda: laa_waler, talin"
+A3 kNN-HOG figurativas %,23.333333333333332,46.666666666666664,23.333333333333332,36.666666666666664,caída E26 frente a C_v3 +10.0 pp → ok
+A4 colapso en celosía: corr. geo-geo (menor = mejor),0.3792885767916838,0.5820012723406156,0.3029082141816616,0.4277903194228808,Δ E26 − C_v3 -0.154 · banda 0.001 → baja más que el ruido
+A5 diversidad HOG media (mayor = más variedad),0.7445457066808429,0.6459298644747052,0.6742272632462638,0.592711899961744,
+A6 memorización: muestras sobre p95 (gris) / sobre τ SSCD,0.0,0.0,0.0,0.0,E26 sobre τ_SSCD: 0 · ok
+A7 % púrpura global,17.725830078125,29.3017578125,3.7933349609375,72.79052734375,real train ≈ 4.4 %
+A8 χ² color H-S frente a train (menor = mejor),0.5705906729636919,0.6217546038153055,0.49698381023035526,0.841793839057923,
+A9 acierto de sensibilidad por imagen %,34.66666666666667,58.666666666666664,26.666666666666668,80.0,

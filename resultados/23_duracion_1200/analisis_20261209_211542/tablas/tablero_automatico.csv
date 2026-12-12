@@ -1,0 +1,9 @@
+indicador,C_v3,E23_600,E23_1200,resultado
+A1 ε-MSE val (orientativo),0.16507482528686523,0.16507481038570404,0.1644791215658188,"dif. principal IC [-0.00069, -0.00050] · ruido IC [-0.00000, +0.00000]"
+A2 kNN-HOG geométricas: clases que superan la banda (≥ 3 de 4),25.0,22.5,42.5,"2 de 4: talin, turan_rua"
+A3 kNN-HOG figurativas (no caer más que la banda),46.666666666666664,46.666666666666664,63.333333333333336,caída -16.7 pp · banda 0.0 pp → ok
+A4 colapso en celosía: corr. geo-geo (menor = mejor),0.5820012723406156,0.5813930680354437,0.49616392453511554,Δ principal -0.086 · banda 0.001 → baja más que el ruido
+A5 misma dirección @1200−@600 y @1200−C_v3,,,,kNN geo: True · corr. geo-geo: True
+A6 memorización (corr. gris > p95 val; SSCD ≥ τ),0.0,0.0,0.0,E23_1200 sobre τ_SSCD: 0 · ok
+A7 % púrpura global (real train ≈ 6 %),29.3017578125,29.208461216517858,20.932181222098215,
+A8 acierto de sensibilidad por imagen %,58.666666666666664,58.666666666666664,69.33333333333334,

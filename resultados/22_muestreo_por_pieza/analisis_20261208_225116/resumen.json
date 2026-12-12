@@ -1,0 +1,113 @@
+{
+  "run_id": "20261208_225116",
+  "estado": "completado",
+  "e22_run": "20261208_212933",
+  "c_v3_run": "20261129_201632",
+  "veredicto_preliminar": "mejora parcial (preliminar)",
+  "metricas_principales": {
+    "val_paso_600_C_v3": 0.16507,
+    "val_paso_600_E22": 0.16513,
+    "val_dif_rel_%": 0.036,
+    "knn_hog_objetivo_C_v3": 25.0,
+    "knn_hog_objetivo_E22": 35.0,
+    "knn_hog_control_C_v3": 38.0,
+    "knn_hog_control_E22": 30.0,
+    "corr_geo_geo_C_v3": 0.582,
+    "corr_geo_geo_E22": 0.527,
+    "diversidad_hog_geo_C_v3": 0.583,
+    "diversidad_hog_geo_E22": 0.624,
+    "acierto_por_imagen_C_v3": 58.7,
+    "acierto_por_imagen_E22": 60.0,
+    "sscd_mediana_C_v3": 0.504,
+    "sscd_mediana_E22": 0.47,
+    "criterios_cumplidos": {
+      "K1 ε-MSE val (orientativo)": true,
+      "K2 kNN-HOG talin+turan_rua": true,
+      "K3 % acierto por imagen": true,
+      "K4 diversidad HOG geo y cuota de pieza dominante": false,
+      "K5 SSCD (originalidad)": true,
+      "K6 kNN-HOG clases de control": true
+    },
+    "reproducibilidad_generacion_identicas_%": 100.0,
+    "evaluacion_humana": "pendiente (plantillas vacías)"
+  },
+  "equivalencia_e22": {
+    "modo": "entrenamiento",
+    "calendario": "E22_a05",
+    "micro_pasos_registrados": 2400,
+    "reproduccion_aug_fiel": true,
+    "color_aplicado_%": 80.2,
+    "rng_vs_equivalencia_cv3": {
+      "referencia": "equivalencia_cv3",
+      "micro_pasos_comparados": 220,
+      "estados_rng_identicos": 220,
+      "parametros_aug_identicos": true,
+      "micro_pasos_con_la_misma_foto": 3,
+      "diferencias_por_columna": {
+        "angulo": 0,
+        "lado_tras_giro": 0,
+        "crop_i": 0,
+        "crop_j": 0,
+        "crop_h": 0,
+        "crop_w": 0,
+        "color_aplicado": 0,
+        "orden_color": 0,
+        "brillo": 0,
+        "contraste": 0,
+        "saturacion": 0,
+        "rng_antes_sha": 0
+      },
+      "cumple": true
+    },
+    "rng_vs_equivalencia_e22": {
+      "referencia": "equivalencia_e22",
+      "micro_pasos_comparados": 220,
+      "estados_rng_identicos": 220,
+      "parametros_aug_identicos": true,
+      "micro_pasos_con_la_misma_foto": 220,
+      "diferencias_por_columna": {
+        "angulo": 0,
+        "lado_tras_giro": 0,
+        "crop_i": 0,
+        "crop_j": 0,
+        "crop_h": 0,
+        "crop_w": 0,
+        "color_aplicado": 0,
+        "orden_color": 0,
+        "brillo": 0,
+        "contraste": 0,
+        "saturacion": 0,
+        "rng_antes_sha": 0
+      },
+      "cumple": true
+    },
+    "perdidas_vs_equivalencia_e22": {
+      "referencia": "equivalencia_e22",
+      "micro_pasos": 220,
+      "max_abs_act1": 0.0,
+      "max_rel_resto_%": 0.03288391976322588,
+      "mediana_rel_resto_%": 0.0013110841758012528,
+      "cumple": true
+    },
+    "cumple_todo": true
+  },
+  "tablas": [
+    "chi2_por_clase.csv",
+    "color_por_imagen.csv",
+    "dependencia_de_pieza.csv",
+    "evolucion_val.csv",
+    "knn_emparejado_por_semilla.csv",
+    "memorizacion.csv",
+    "metricas_por_clase.csv",
+    "purpura_por_clase.csv",
+    "reproducibilidad_generacion.csv",
+    "sensibilidad_global.csv",
+    "sensibilidad_por_clase.csv",
+    "similitud_entre_categorias.csv",
+    "sscd_por_muestra.csv",
+    "sscd_resumen.csv",
+    "subtipos_vecinos.csv",
+    "tablero_criterios.csv",
+    "val_por_clase.csv"
+  ]
+}

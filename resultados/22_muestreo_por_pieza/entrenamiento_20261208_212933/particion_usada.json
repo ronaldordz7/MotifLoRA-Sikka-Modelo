@@ -1,0 +1,81 @@
+{
+  "manifiesto": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_1/20261129_195108/manifiesto_piloto_v3_1.csv",
+  "sha256": "1f17e02aef78e74dea8af22a3a0f991965fc822092c0766634558d2dc66db9d6",
+  "congelacion": {
+    "manifiesto": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_1/20261129_195108/manifiesto_piloto_v3_1.csv",
+    "sha256": "1f17e02aef78e74dea8af22a3a0f991965fc822092c0766634558d2dc66db9d6",
+    "congelada": "2026-11-29T19:55:27-05:00",
+    "train": 804,
+    "val": 75,
+    "regla": "Partición congelada para los experimentos comparativos de MotifLoRA-Sikka v2 (línea base C_v3 y mejoras). No reasignar piezas sin una versión nueva explícita.",
+    "test_historico": "reservado; no usar para selección ni evaluación"
+  },
+  "train": 804,
+  "val": 75,
+  "conteos": [
+    {
+      "clase": "burung",
+      "train": "120",
+      "train_piezas": "41",
+      "val": "5",
+      "val_piezas": "2",
+      "idx_piloto": "0"
+    },
+    {
+      "clase": "manu_ata_bian",
+      "train": "110",
+      "train_piezas": "25",
+      "val": "13",
+      "val_piezas": "3",
+      "idx_piloto": "1"
+    },
+    {
+      "clase": "medeng_laa_waler",
+      "train": "112",
+      "train_piezas": "37",
+      "val": "16",
+      "val_piezas": "5",
+      "idx_piloto": "2"
+    },
+    {
+      "clase": "medeng_talin",
+      "train": "129",
+      "train_piezas": "24",
+      "val": "8",
+      "val_piezas": "1",
+      "idx_piloto": "3"
+    },
+    {
+      "clase": "medeng_turan_rua",
+      "train": "99",
+      "train_piezas": "28",
+      "val": "13",
+      "val_piezas": "4",
+      "idx_piloto": "4"
+    },
+    {
+      "clase": "ruha",
+      "train": "118",
+      "train_piezas": "35",
+      "val": "8",
+      "val_piezas": "3",
+      "idx_piloto": "5"
+    },
+    {
+      "clase": "sese_weor",
+      "train": "116",
+      "train_piezas": "40",
+      "val": "12",
+      "val_piezas": "4",
+      "idx_piloto": "6"
+    },
+    {
+      "clase": "TOTAL",
+      "train": "804",
+      "train_piezas": "230",
+      "val": "75",
+      "val_piezas": "22",
+      "idx_piloto": "21"
+    }
+  ]
+}

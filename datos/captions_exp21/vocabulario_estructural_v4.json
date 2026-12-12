@@ -1,0 +1,633 @@
+{
+  "version": "v4-provisional",
+  "fecha": "2026-12-02",
+  "autor": "v3 + criterios K1–K5 del usuario (K1 regla; K2, K3 y K5 aplicados por Claude tras revisión visual). NO verificado por una persona.",
+  "uso": "El caption de cada imagen es la plantilla con {descripcion} = texto del subtipo + textos de los modificadores, en el orden de la anotación y separados por comas. Sin colores: el sesgo púrpura se estudia aparte.",
+  "plantilla": "a traditional Sikka ikat textile motif, {descripcion}, flat graphic design",
+  "subtipos": {
+    "LW_COLUMNAS": {
+      "clase": "medeng_laa_waler",
+      "texto": "vertical columns of stacked elongated medallions, mirror symmetric along vertical axes",
+      "aspectos": {
+        "motivo_principal": "medallones alargados apilados",
+        "forma_dominante": "medallón alargado (óvalo/rombo alargado)",
+        "cantidad_tamano": "varios, medianos",
+        "distribucion": "columnas verticales",
+        "simetria": "especular respecto a ejes verticales"
+      }
+    },
+    "LW_OVALOS": {
+      "clase": "medeng_laa_waler",
+      "texto": "large oval medallions placed side by side, each outlined and filled with a symmetric ornament",
+      "aspectos": {
+        "motivo_principal": "medallones ovalados grandes",
+        "forma_dominante": "óvalo",
+        "cantidad_tamano": "2-3 grandes",
+        "distribucion": "uno al lado del otro",
+        "simetria": "cada óvalo simétrico"
+      }
+    },
+    "LW_OVALO_CERCA": {
+      "clase": "medeng_laa_waler",
+      "texto": "a close-up of one large oval medallion filled with a symmetric ornament",
+      "aspectos": {
+        "motivo_principal": "un medallón ovalado",
+        "forma_dominante": "óvalo",
+        "cantidad_tamano": "uno, muy grande",
+        "distribucion": "centrado (primer plano)",
+        "simetria": "simétrico"
+      }
+    },
+    "LW_MEDALLON_CERCA": {
+      "clase": "medeng_laa_waler",
+      "texto": "a close-up of one large symmetric medallion with hooked outlines",
+      "aspectos": {
+        "motivo_principal": "un medallón ornamental",
+        "forma_dominante": "medallón con contorno de ganchos",
+        "cantidad_tamano": "uno, muy grande",
+        "distribucion": "centrado (primer plano)",
+        "simetria": "simétrico"
+      }
+    },
+    "LW_ROMBOS_GRANDES": {
+      "clase": "medeng_laa_waler",
+      "texto": "large lozenge-shaped medallions outlined by thin lines, placed side by side",
+      "aspectos": {
+        "motivo_principal": "medallones romboidales grandes",
+        "forma_dominante": "rombo alargado",
+        "cantidad_tamano": "2-3 grandes",
+        "distribucion": "uno al lado del otro",
+        "simetria": "cada medallón simétrico"
+      }
+    },
+    "LW_VISTA_LEJANA": {
+      "clase": "medeng_laa_waler",
+      "texto": "a distant view of the whole cloth with many horizontal bands of small motifs",
+      "aspectos": {
+        "motivo_principal": "tela completa",
+        "forma_dominante": "bandas horizontales",
+        "cantidad_tamano": "muchos motivos pequeños",
+        "distribucion": "bandas horizontales",
+        "simetria": "—"
+      }
+    },
+    "TL_RETICULA": {
+      "clase": "medeng_talin",
+      "texto": "a diamond lattice of thin lines with cross-shaped flowers at the crossings",
+      "aspectos": {
+        "motivo_principal": "flores cruciformes",
+        "forma_dominante": "retícula de rombos de líneas finas",
+        "cantidad_tamano": "muchas, pequeñas-medianas",
+        "distribucion": "flores en los cruces de la retícula",
+        "simetria": "repetición regular"
+      }
+    },
+    "TL_RETICULA_ROSETAS": {
+      "clase": "medeng_talin",
+      "texto": "a diamond lattice of thin lines enclosing star-shaped rosettes",
+      "aspectos": {
+        "motivo_principal": "rosetas estrelladas",
+        "forma_dominante": "retícula de rombos de líneas finas",
+        "cantidad_tamano": "varias, medianas",
+        "distribucion": "una roseta dentro de cada rombo",
+        "simetria": "repetición regular"
+      }
+    },
+    "TL_ROSETA_CERCA": {
+      "clase": "medeng_talin",
+      "texto": "a close-up of one large star-shaped rosette inside a diamond frame of thin lines",
+      "aspectos": {
+        "motivo_principal": "una roseta de ocho pétalos",
+        "forma_dominante": "roseta dentro de un rombo",
+        "cantidad_tamano": "una, muy grande",
+        "distribucion": "centrada (primer plano)",
+        "simetria": "radial"
+      }
+    },
+    "TL_FILAS_PEQUENAS": {
+      "clase": "medeng_talin",
+      "texto": "an all-over pattern of small crown shapes and cross-shaped flowers in staggered rows, linked by thin lines",
+      "aspectos": {
+        "motivo_principal": "motivos pequeños (flores, coronas, lentes)",
+        "forma_dominante": "motivos pequeños separados",
+        "cantidad_tamano": "muchos, pequeños",
+        "distribucion": "filas alternadas que cubren toda la tela",
+        "simetria": "repetición regular"
+      }
+    },
+    "TL_FLORES_DENSAS": {
+      "clase": "medeng_talin",
+      "texto": "a dense all-over grid of star-shaped flowers in staggered rows",
+      "aspectos": {
+        "motivo_principal": "flores estrelladas",
+        "forma_dominante": "flor estrellada",
+        "cantidad_tamano": "muchas, medianas",
+        "distribucion": "filas alternadas densas",
+        "simetria": "repetición regular"
+      }
+    },
+    "TR_ROMBO_CENTRAL": {
+      "clase": "medeng_turan_rua",
+      "texto": "one large central diamond medallion with a stepped outline and a rosette at its center, surrounded by small ornaments",
+      "aspectos": {
+        "motivo_principal": "gran rombo central",
+        "forma_dominante": "rombo escalonado",
+        "cantidad_tamano": "uno, dominante",
+        "distribucion": "centrado, rodeado de ornamentos pequeños",
+        "simetria": "especular en ambos ejes"
+      }
+    },
+    "TR_DOS_ROMBOS": {
+      "clase": "medeng_turan_rua",
+      "texto": "two large diamond medallions side by side, each with a rosette at its center",
+      "aspectos": {
+        "motivo_principal": "dos rombos grandes",
+        "forma_dominante": "rombo escalonado",
+        "cantidad_tamano": "dos, grandes",
+        "distribucion": "uno al lado del otro (encuadre más amplio)",
+        "simetria": "especular"
+      }
+    },
+    "TR_VARIOS_ROMBOS": {
+      "clase": "medeng_turan_rua",
+      "texto": "several diamond medallions in a row, each with a rosette at its center",
+      "aspectos": {
+        "motivo_principal": "varios rombos",
+        "forma_dominante": "rombo",
+        "cantidad_tamano": "varios, medianos",
+        "distribucion": "en fila (vista amplia)",
+        "simetria": "repetición"
+      }
+    },
+    "SW_FIGURA_RADIAL": {
+      "clase": "sese_weor",
+      "texto": "one large angular figure with radiating arms ending in hooks, drawn with thin dotted lines on a plain ground",
+      "aspectos": {
+        "motivo_principal": "figura angular radial",
+        "forma_dominante": "estrella/aspa de brazos ramificados",
+        "cantidad_tamano": "una, grande",
+        "distribucion": "aislada sobre fondo liso",
+        "simetria": "aproximadamente radial/especular"
+      }
+    },
+    "SW_DOS_FIGURAS": {
+      "clase": "sese_weor",
+      "texto": "two large angular figures side by side with radiating arms ending in hooks, drawn with thin dotted lines on a plain ground",
+      "aspectos": {
+        "motivo_principal": "figuras angulares radiales",
+        "forma_dominante": "estrella/aspa de brazos ramificados",
+        "cantidad_tamano": "dos, grandes",
+        "distribucion": "una al lado de la otra sobre fondo liso",
+        "simetria": "cada figura especular"
+      }
+    },
+    "SW_MARCO_ESCALONADO": {
+      "clase": "sese_weor",
+      "texto": "a rectangular frame enclosing a diamond, flanked by stepped triangles, drawn with thin dotted lines on a plain ground",
+      "aspectos": {
+        "motivo_principal": "marco rectangular con rombo",
+        "forma_dominante": "rectángulo + triángulos escalonados",
+        "cantidad_tamano": "uno, grande",
+        "distribucion": "centrado con triángulos a los lados",
+        "simetria": "especular horizontal"
+      }
+    },
+    "SW_FIGURAS_PEQUENAS": {
+      "clase": "sese_weor",
+      "texto": "several small angular star figures scattered over a plain ground, drawn with thin dotted lines",
+      "aspectos": {
+        "motivo_principal": "figuras estrelladas pequeñas",
+        "forma_dominante": "estrella angular",
+        "cantidad_tamano": "varias, pequeñas",
+        "distribucion": "dispersas",
+        "simetria": "—"
+      }
+    },
+    "LW_GENERAL": {
+      "clase": "medeng_laa_waler",
+      "texto": "mirror symmetric ornaments arranged in vertical columns",
+      "aspectos": {
+        "motivo_principal": "ornamentos especulares (sin medallón definido)",
+        "forma_dominante": "no identificable con seguridad",
+        "cantidad_tamano": "varios",
+        "distribucion": "columnas verticales",
+        "simetria": "especular"
+      },
+      "uso": "descripción general cuando el medallón no se identifica con seguridad"
+    },
+    "LW_DETALLE_CERCA": {
+      "clase": "medeng_laa_waler",
+      "texto": "a close-up of one symmetric ornament",
+      "aspectos": {
+        "motivo_principal": "un ornamento",
+        "forma_dominante": "no identificable con seguridad",
+        "cantidad_tamano": "uno, grande",
+        "distribucion": "primer plano",
+        "simetria": "simétrico"
+      },
+      "uso": "primer plano de una zona que no muestra la disposición en columnas"
+    },
+    "TR_GENERAL": {
+      "clase": "medeng_turan_rua",
+      "texto": "one large central diamond medallion",
+      "aspectos": {
+        "motivo_principal": "rombo central",
+        "forma_dominante": "rombo",
+        "cantidad_tamano": "uno, grande",
+        "distribucion": "centrado",
+        "simetria": "no evaluable"
+      },
+      "uso": "descripción general cuando el relleno y el contorno no son legibles"
+    },
+    "SW_GENERAL": {
+      "clase": "sese_weor",
+      "texto": "large angular figures drawn with thin dotted lines on a plain ground",
+      "aspectos": {
+        "motivo_principal": "figuras angulares",
+        "forma_dominante": "no identificable con seguridad",
+        "cantidad_tamano": "no evaluable",
+        "distribucion": "no evaluable",
+        "simetria": "no evaluable"
+      },
+      "uso": "descripción general cuando la figura no es legible"
+    },
+    "TR_ROMBO_CENTRO_FLORAL": {
+      "clase": "medeng_turan_rua",
+      "texto": "one large central diamond-shaped medallion with a floral center and smaller geometric ornaments around it",
+      "id_revision": "R018",
+      "origen": "propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d); pendiente de confirmación humana",
+      "verificado_humano": "no"
+    },
+    "SW_ASPAS_REPETIDAS": {
+      "clase": "sese_weor",
+      "texto": "repeating large angular X-shaped figures with elongated geometric ornaments between them and narrow patterned border bands",
+      "id_revision": "R025|R026|R027",
+      "origen": "propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d); pendiente de confirmación humana",
+      "verificado_humano": "no"
+    },
+    "TR_ROMBOS_ESCALONADOS_REPETIDOS": {
+      "clase": "medeng_turan_rua",
+      "texto": "repeating large diamond-shaped medallions with stepped outlines and small geometric ornaments at their centers",
+      "id_revision": "R048|R049",
+      "origen": "propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d); pendiente de confirmación humana",
+      "verificado_humano": "no"
+    },
+    "SW_FIGURA_ANGULAR_ADORNOS": {
+      "clase": "sese_weor",
+      "texto": "one large angular geometric figure with radiating arms and smaller surrounding ornaments",
+      "id_revision": "R060",
+      "origen": "propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d); pendiente de confirmación humana",
+      "verificado_humano": "no"
+    },
+    "SW_FIGURA_ANGULAR_ADORNOS_B": {
+      "clase": "sese_weor",
+      "texto": "a large angular geometric figure with radiating arms and surrounding small ornaments",
+      "id_revision": "R061",
+      "origen": "propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d); pendiente de confirmación humana",
+      "verificado_humano": "no",
+      "nota_v4": "sin uso en v4 (K3: bdee6d vuelve a su caption v2)"
+    },
+    "LW_ORNAMENTOS_GANCHOS_CERCA": {
+      "clase": "medeng_laa_waler",
+      "texto": "a close-up of symmetric geometric ornaments with hooked curves and small diamond shapes",
+      "id_revision": "R067",
+      "origen": "propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d); pendiente de confirmación humana",
+      "verificado_humano": "no"
+    },
+    "TR_ROMBO_CON_VECINOS": {
+      "clase": "medeng_turan_rua",
+      "texto": "one large central diamond-shaped medallion with partial neighboring diamond motifs at the image edges",
+      "id_revision": "R087",
+      "origen": "propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d); pendiente de confirmación humana",
+      "verificado_humano": "no"
+    },
+    "SW_PATRON_DENSO": {
+      "clase": "sese_weor",
+      "texto": "a dense repeating pattern of small angular and cross-shaped geometric motifs on a plain ground",
+      "id_revision": "R089",
+      "origen": "propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d); pendiente de confirmación humana",
+      "verificado_humano": "no"
+    },
+    "TR_ROMBO_SIMETRICO_FLORAL": {
+      "clase": "medeng_turan_rua",
+      "texto": "one large symmetrical diamond-shaped medallion with a central floral-geometric ornament and smaller surrounding motifs",
+      "id_revision": "R100",
+      "origen": "propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d); pendiente de confirmación humana",
+      "verificado_humano": "no"
+    },
+    "TR_NO_LEGIBLE": {
+      "clase": "medeng_turan_rua",
+      "texto": "a geometric pattern",
+      "id_revision": "R020|R023",
+      "origen": "regla acordada (decisión 2: imágenes no identificables sin estructura no visible) + caso dudoso de la propuesta IA",
+      "verificado_humano": "no"
+    },
+    "SW_NO_LEGIBLE": {
+      "clase": "sese_weor",
+      "texto": "a geometric pattern",
+      "id_revision": "R028|R029",
+      "origen": "regla acordada (decisión 2: imágenes no identificables sin estructura no visible) + caso dudoso de la propuesta IA",
+      "verificado_humano": "no"
+    },
+    "SW_FIGURA_RADIAL_SG": {
+      "clase": "sese_weor",
+      "texto": "one large angular figure with radiating arms, drawn with thin dotted lines on a plain ground",
+      "variante_de": "SW_FIGURA_RADIAL",
+      "uso": "ganchos no reconocibles",
+      "origen": "decisión de Claude K2 (revisión visual de las 116 fotos de sese_weor)",
+      "id_revision": "K2",
+      "verificado_humano": "no"
+    },
+    "SW_FIGURA_RADIAL_SP": {
+      "clase": "sese_weor",
+      "texto": "one large angular figure with radiating arms ending in hooks, drawn with thin lines on a plain ground",
+      "variante_de": "SW_FIGURA_RADIAL",
+      "uso": "líneas punteadas no reconocibles",
+      "origen": "decisión de Claude K2 (revisión visual de las 116 fotos de sese_weor)",
+      "id_revision": "K2",
+      "verificado_humano": "no"
+    },
+    "SW_FIGURA_RADIAL_SGP": {
+      "clase": "sese_weor",
+      "texto": "one large angular figure with radiating arms, drawn with thin lines on a plain ground",
+      "variante_de": "SW_FIGURA_RADIAL",
+      "uso": "ni ganchos ni líneas punteadas reconocibles",
+      "origen": "decisión de Claude K2 (revisión visual de las 116 fotos de sese_weor)",
+      "id_revision": "K2",
+      "verificado_humano": "no"
+    },
+    "SW_DOS_FIGURAS_SG": {
+      "clase": "sese_weor",
+      "texto": "two large angular figures side by side with radiating arms, drawn with thin dotted lines on a plain ground",
+      "variante_de": "SW_DOS_FIGURAS",
+      "uso": "ganchos no reconocibles",
+      "origen": "decisión de Claude K2 (revisión visual de las 116 fotos de sese_weor)",
+      "id_revision": "K2",
+      "verificado_humano": "no"
+    },
+    "SW_DOS_FIGURAS_SP": {
+      "clase": "sese_weor",
+      "texto": "two large angular figures side by side with radiating arms ending in hooks, drawn with thin lines on a plain ground",
+      "variante_de": "SW_DOS_FIGURAS",
+      "uso": "líneas punteadas no reconocibles",
+      "origen": "decisión de Claude K2 (revisión visual de las 116 fotos de sese_weor)",
+      "id_revision": "K2",
+      "verificado_humano": "no"
+    },
+    "SW_DOS_FIGURAS_SGP": {
+      "clase": "sese_weor",
+      "texto": "two large angular figures side by side with radiating arms, drawn with thin lines on a plain ground",
+      "variante_de": "SW_DOS_FIGURAS",
+      "uso": "ni ganchos ni líneas punteadas reconocibles",
+      "origen": "decisión de Claude K2 (revisión visual de las 116 fotos de sese_weor)",
+      "id_revision": "K2",
+      "verificado_humano": "no"
+    },
+    "SW_MARCO_ESCALONADO_SP": {
+      "clase": "sese_weor",
+      "texto": "a rectangular frame enclosing a diamond, flanked by stepped triangles, drawn with thin lines on a plain ground",
+      "variante_de": "SW_MARCO_ESCALONADO",
+      "uso": "líneas punteadas no reconocibles",
+      "origen": "decisión de Claude K2 (revisión visual de las 116 fotos de sese_weor)",
+      "id_revision": "K2",
+      "verificado_humano": "no"
+    }
+  },
+  "modificadores": {
+    "CON_ROMBO_CENTRAL": {
+      "texto": "with small diamonds at their centers",
+      "grupo": "centro",
+      "aspecto": "ornamentos secundarios"
+    },
+    "CON_ESTRELLA": {
+      "texto": "with an eight-pointed star at the center",
+      "grupo": "centro",
+      "aspecto": "ornamentos secundarios"
+    },
+    "EJE_HORIZONTAL": {
+      "texto": "with a horizontal axis line through the middle",
+      "grupo": "eje",
+      "aspecto": "simetría"
+    },
+    "BANDAS_VERT": {
+      "texto": "separated by narrow vertical bands",
+      "grupo": "separacion",
+      "aspecto": "distribución"
+    },
+    "CONTORNO_FINO": {
+      "texto": "outlined by thin lines",
+      "grupo": "contorno",
+      "aspecto": "forma"
+    },
+    "CONTORNO_GANCHOS": {
+      "texto": "with hooked outlines",
+      "grupo": "contorno",
+      "aspecto": "forma"
+    },
+    "GANCHOS_S": {
+      "texto": "with S-shaped hooks",
+      "grupo": "ganchos",
+      "aspecto": "ornamentos secundarios"
+    },
+    "LENTES": {
+      "texto": "with lens-shaped ornaments",
+      "grupo": "lentes",
+      "aspecto": "ornamentos secundarios"
+    },
+    "TRIANG_ESCALON": {
+      "texto": "with stepped triangles",
+      "grupo": "triangulos",
+      "aspecto": "ornamentos secundarios"
+    },
+    "BORDE_SUP": {
+      "texto": "a narrow patterned border band at the top",
+      "grupo": "borde",
+      "aspecto": "bordes"
+    },
+    "BORDE_INF": {
+      "texto": "a narrow patterned border band at the bottom",
+      "grupo": "borde",
+      "aspecto": "bordes"
+    },
+    "BORDES_SUP_INF": {
+      "texto": "narrow patterned border bands at the top and bottom",
+      "grupo": "borde",
+      "aspecto": "bordes"
+    },
+    "BORDES_TRIANGULOS": {
+      "texto": "narrow border bands with small triangles at the top and bottom",
+      "grupo": "borde",
+      "aspecto": "bordes"
+    },
+    "BORDE_LATERAL": {
+      "texto": "a zigzag border band along one side",
+      "grupo": "borde_lateral",
+      "aspecto": "bordes"
+    },
+    "RECORTE": {
+      "texto": "motifs cut by the image edges",
+      "grupo": "recorte",
+      "aspecto": "recortes"
+    },
+    "MUCHAS_REPETICIONES": {
+      "texto": "with many small repeats",
+      "grupo": "repeticion",
+      "aspecto": "cantidad y tamaño",
+      "origen": "regla acordada K1 (usuario): sin expresiones de encuadre; se conserva la cantidad y el tamaño",
+      "sustituye_a": "VISTA_AMPLIA"
+    }
+  },
+  "incompatibles": [
+    [
+      "MUCHAS_REPETICIONES",
+      "LW_ORNAMENTOS_GANCHOS_CERCA"
+    ],
+    [
+      "MUCHAS_REPETICIONES",
+      "SW_MARCO_ESCALONADO"
+    ],
+    [
+      "MUCHAS_REPETICIONES",
+      "LW_OVALO_CERCA"
+    ],
+    [
+      "CON_ROMBO_CENTRAL",
+      "CON_ESTRELLA"
+    ],
+    [
+      "MUCHAS_REPETICIONES",
+      "SW_FIGURA_RADIAL_SP"
+    ],
+    [
+      "MUCHAS_REPETICIONES",
+      "LW_MEDALLON_CERCA"
+    ],
+    [
+      "MUCHAS_REPETICIONES",
+      "SW_FIGURA_RADIAL_SGP"
+    ],
+    [
+      "MUCHAS_REPETICIONES",
+      "SW_FIGURA_RADIAL"
+    ],
+    [
+      "CON_ROMBO_CENTRAL",
+      "LW_GENERAL"
+    ],
+    [
+      "MUCHAS_REPETICIONES",
+      "TR_ROMBO_CENTRAL"
+    ],
+    [
+      "MUCHAS_REPETICIONES",
+      "SW_FIGURA_RADIAL_SG"
+    ],
+    [
+      "MUCHAS_REPETICIONES",
+      "LW_DETALLE_CERCA"
+    ],
+    [
+      "MUCHAS_REPETICIONES",
+      "TL_ROSETA_CERCA"
+    ],
+    [
+      "MUCHAS_REPETICIONES",
+      "SW_MARCO_ESCALONADO_SP"
+    ],
+    [
+      "EJE_HORIZONTAL",
+      "LW_OVALOS"
+    ]
+  ],
+  "figurativas": "burung, manu_ata_bian y ruha conservan la descripción de C_v3 (lora/linea_base_c_v3/20261129_201632/mejor/prompts.json) en todas sus imágenes.",
+  "propuesta_ia_sha256": "eec345347c7b5b0caaf369d028a534ef971fe28a532df63a8515c10109353bc7",
+  "modificadores_retirados": {
+    "BAJO_CONTRASTE": {
+      "texto": "faint low contrast weave",
+      "grupo": "foto",
+      "aspecto": "detalle de la fotografía",
+      "motivo": "decisión 3 del usuario: los captions no describen defectos de la foto"
+    },
+    "DESENFOCADO": {
+      "texto": "slightly blurred",
+      "grupo": "foto",
+      "aspecto": "detalle de la fotografía",
+      "motivo": "decisión 3 del usuario: los captions no describen defectos de la foto"
+    },
+    "VISTA_AMPLIA": {
+      "texto": "wide view with many small repeats",
+      "grupo": "encuadre",
+      "aspecto": "recortes",
+      "motivo": "K1: describe solo el encuadre fotográfico"
+    },
+    "PRIMER_PLANO": {
+      "texto": "close-up view",
+      "grupo": "encuadre",
+      "aspecto": "recortes",
+      "motivo": "K1: describe solo el encuadre fotográfico"
+    }
+  },
+  "nota_no_legible": "TR_NO_LEGIBLE y SW_NO_LEGIBLE comparten el texto «a geometric pattern» (4 imágenes de 2 clases): es la descripción más conservadora sin estructura no visible. Alternativa pendiente de decisión del usuario: TR_GENERAL / «large angular figures».",
+  "cambios_respecto_v3": [
+    {
+      "clave": "MUCHAS_REPETICIONES",
+      "antes": "",
+      "despues": "with many small repeats",
+      "origen": "regla acordada K1 (usuario): sin expresiones de encuadre; se conserva la cantidad y el tamaño"
+    },
+    {
+      "clave": "VISTA_AMPLIA",
+      "antes": "wide view with many small repeats",
+      "despues": "(retirado)",
+      "origen": "regla acordada K1 (usuario): sin expresiones de encuadre; se conserva la cantidad y el tamaño"
+    },
+    {
+      "clave": "PRIMER_PLANO",
+      "antes": "close-up view",
+      "despues": "(retirado)",
+      "origen": "regla acordada K1 (usuario): sin expresiones de encuadre; se conserva la cantidad y el tamaño"
+    },
+    {
+      "clave": "SW_FIGURA_RADIAL_SG",
+      "antes": "one large angular figure with radiating arms ending in hooks, drawn with thin dotted lines on a plain ground",
+      "despues": "one large angular figure with radiating arms, drawn with thin dotted lines on a plain ground",
+      "origen": "decisión de Claude K2 (revisión visual de las 116 fotos de sese_weor)"
+    },
+    {
+      "clave": "SW_FIGURA_RADIAL_SP",
+      "antes": "one large angular figure with radiating arms ending in hooks, drawn with thin dotted lines on a plain ground",
+      "despues": "one large angular figure with radiating arms ending in hooks, drawn with thin lines on a plain ground",
+      "origen": "decisión de Claude K2 (revisión visual de las 116 fotos de sese_weor)"
+    },
+    {
+      "clave": "SW_FIGURA_RADIAL_SGP",
+      "antes": "one large angular figure with radiating arms ending in hooks, drawn with thin dotted lines on a plain ground",
+      "despues": "one large angular figure with radiating arms, drawn with thin lines on a plain ground",
+      "origen": "decisión de Claude K2 (revisión visual de las 116 fotos de sese_weor)"
+    },
+    {
+      "clave": "SW_DOS_FIGURAS_SG",
+      "antes": "two large angular figures side by side with radiating arms ending in hooks, drawn with thin dotted lines on a plain ground",
+      "despues": "two large angular figures side by side with radiating arms, drawn with thin dotted lines on a plain ground",
+      "origen": "decisión de Claude K2 (revisión visual de las 116 fotos de sese_weor)"
+    },
+    {
+      "clave": "SW_DOS_FIGURAS_SP",
+      "antes": "two large angular figures side by side with radiating arms ending in hooks, drawn with thin dotted lines on a plain ground",
+      "despues": "two large angular figures side by side with radiating arms ending in hooks, drawn with thin lines on a plain ground",
+      "origen": "decisión de Claude K2 (revisión visual de las 116 fotos de sese_weor)"
+    },
+    {
+      "clave": "SW_DOS_FIGURAS_SGP",
+      "antes": "two large angular figures side by side with radiating arms ending in hooks, drawn with thin dotted lines on a plain ground",
+      "despues": "two large angular figures side by side with radiating arms, drawn with thin lines on a plain ground",
+      "origen": "decisión de Claude K2 (revisión visual de las 116 fotos de sese_weor)"
+    },
+    {
+      "clave": "SW_MARCO_ESCALONADO_SP",
+      "antes": "a rectangular frame enclosing a diamond, flanked by stepped triangles, drawn with thin dotted lines on a plain ground",
+      "despues": "a rectangular frame enclosing a diamond, flanked by stepped triangles, drawn with thin lines on a plain ground",
+      "origen": "decisión de Claude K2 (revisión visual de las 116 fotos de sese_weor)"
+    }
+  ]
+}

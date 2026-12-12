@@ -1,0 +1,7 @@
+criterio,C_v3,E22,cumple,detalle
+K1 ε-MSE val (orientativo),0.16507482528686523,0.1651344746351242,True,"dif. rel. +0.036 % · IC por pieza [-0.00004, +0.00014]"
+K2 kNN-HOG talin+turan_rua,25.0,35.0,True,corr. geo-geo 0.582 → 0.527
+K3 % acierto por imagen,58.666666666666664,60.0,True,
+K4 diversidad HOG geo y cuota de pieza dominante,0.5827368348836899,0.6244400143623352,False,talin PZ0133: 20 % → 30 %; turan_rua PZ0163: 10 % → 10 %
+K5 SSCD (originalidad),0.5039591491222382,0.47045688331127167,True,"sobre τ: C_v3 0, E22 0 · mediana val real 0.578"
+K6 kNN-HOG clases de control,38.0,30.0,True,

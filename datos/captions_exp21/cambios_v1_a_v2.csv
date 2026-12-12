@@ -1,0 +1,23 @@
+﻿tipo;pieza_id;id_corto;antes;despues;motivo
+modificada;PZ0094;;LW_COLUMNAS [BAJO_CONTRASTE] conf=baja;LW_GENERAL [BAJO_CONTRASTE] conf=baja;v1 afirmaba medallones apilados que no se ven con seguridad
+modificada;PZ0103;;LW_COLUMNAS [CON_ROMBO_CENTRAL] conf=media;LW_GENERAL [] conf=media;v1 afirmaba rombos centrales en medallones apilados
+modificada;PZ0120;;LW_COLUMNAS [] conf=baja;LW_GENERAL [] conf=media;motivo visible pero el subtipo de v1 no coincide claramente
+modificada;PZ0089;;LW_ROMBOS_GRANDES [BAJO_CONTRASTE] conf=baja;LW_ROMBOS_GRANDES [BAJO_CONTRASTE] conf=media;a mayor tamaño los medallones romboidales sí son visibles
+modificada;PZ0122;;LW_OVALOS [BAJO_CONTRASTE] conf=baja;LW_OVALOS [BAJO_CONTRASTE] conf=media;a mayor tamaño los óvalos son visibles aunque oscuros
+modificada;PZ0174;;TR_ROMBO_CENTRAL [BAJO_CONTRASTE] conf=baja;TR_ROMBO_CENTRAL [BAJO_CONTRASTE] conf=media;el rombo central con ornamento es visible
+modificada;PZ0187;;TR_ROMBO_CENTRAL [BAJO_CONTRASTE] conf=baja;TR_GENERAL [BAJO_CONTRASTE] conf=baja;v1 afirmaba contorno escalonado y roseta no legibles
+modificada;PZ0192;;TR_ROMBO_CENTRAL [BAJO_CONTRASTE] conf=baja;TR_GENERAL [BAJO_CONTRASTE] conf=baja;v1 afirmaba detalles no visibles
+modificada;PZ0268;;SW_FIGURAS_PEQUENAS [LENTES|BORDES_TRIANGULOS] conf=baja;SW_FIGURA_RADIAL [LENTES|BORDES_TRIANGULOS] conf=media;a mayor tamaño se ve una gran figura en aspa con lentes, no figuras pequeñas dispersas
+modificada;PZ0285;;SW_FIGURA_RADIAL [DESENFOCADO] conf=baja;SW_GENERAL [DESENFOCADO] conf=baja;v1 afirmaba brazos con ganchos no visibles
+modificada;PZ0182;e840de;TR_VARIOS_ROMBOS [] conf=baja;TR_VARIOS_ROMBOS [] conf=media;a mayor tamaño los rombos en fila son claros
+modificada;PZ0183;cb1db8;TR_ROMBO_CENTRAL [DESENFOCADO] conf=baja;TR_GENERAL [DESENFOCADO] conf=baja;v1 afirmaba detalles no visibles
+excepción nueva;PZ0094;16e6f4;= pieza;LW_DETALLE_CERCA [RECORTE|BAJO_CONTRASTE] conf=media;encuadre distinto del resto de la pieza
+excepción nueva;PZ0133;e41be3;= pieza;TL_RETICULA [VISTA_AMPLIA] conf=media;cambio de escala
+excepción nueva;PZ0152;ae4242;= pieza;TL_RETICULA_ROSETAS [PRIMER_PLANO|BAJO_CONTRASTE] conf=media;encuadre y escala distintos
+excepción nueva;PZ0168;92c7d0;= pieza;TR_VARIOS_ROMBOS [] conf=media;muestra varios rombos en vez de uno central
+excepción nueva;PZ0193;d117ed;= pieza;TR_ROMBO_CENTRAL [PRIMER_PLANO|RECORTE] conf=media;cambio de escala
+excepción nueva;PZ0247;224ea5;= pieza;SW_FIGURA_RADIAL [GANCHOS_S|BORDE_SUP|RECORTE] conf=media;zona distinta con ganchos en S
+excepción nueva;PZ0254;3c6447;= pieza;SW_DOS_FIGURAS [GANCHOS_S|BORDE_INF] conf=media;muestra dos figuras
+excepción nueva;PZ0266;bdee6d;= pieza;SW_FIGURA_RADIAL [GANCHOS_S|BORDE_LATERAL] conf=media;banda lateral visible
+excepción nueva;PZ0280;00bab2;= pieza;SW_DOS_FIGURAS [TRIANG_ESCALON|BORDE_INF] conf=media;muestra varias figuras
+excepción nueva;PZ0282;f9c95f;= pieza;SW_DOS_FIGURAS [BORDE_INF] conf=media;muestra dos figuras

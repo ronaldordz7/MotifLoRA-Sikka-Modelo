@@ -1,0 +1,144 @@
+{
+  "congelado": "2026-11-29T15:10:40",
+  "run_id": "20261129_143300",
+  "modelos": {
+    "A": {
+      "etiqueta": "A · upstream DPO",
+      "adaptador": null,
+      "embeddings": null,
+      "prompts": {
+        "burung": "a traditional Sikka ikat textile motif, large stylized birds with long tails perched among leafy branches and flowers, flat graphic design",
+        "manu_ata_bian": "a traditional Sikka ikat textile motif, rows of tall standing stylized human figures with raised arms, flat graphic design",
+        "medeng_laa_waler": "a traditional Sikka ikat textile motif, vertical columns of large oval medallions filled with small geometric ornaments, flat graphic design",
+        "medeng_talin": "a traditional Sikka ikat textile motif, dense diamond lattice of thin lines enclosing small cross-shaped flowers, flat graphic design",
+        "medeng_turan_rua": "a traditional Sikka ikat textile motif, one large central diamond medallion filled with hooked floral ornaments, symmetric, flat graphic design",
+        "ruha": "a traditional Sikka ikat textile motif, stylized deer with branching antlers standing among flowers and leafy branches, flat graphic design",
+        "sese_weor": "a traditional Sikka ikat textile motif, large angular figures with radiating star shapes, hooks and S-shaped spirals, flat graphic design"
+      }
+    },
+    "B": {
+      "etiqueta": "B · LoRA nombres (300)",
+      "adaptador": "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_145414/mejor",
+      "embeddings": null,
+      "prompts": {
+        "burung": "a traditional Sikka ikat textile motif, large stylized birds with long tails perched among leafy branches and flowers, flat graphic design",
+        "manu_ata_bian": "a traditional Sikka ikat textile motif, rows of tall standing stylized human figures with raised arms, flat graphic design",
+        "medeng_laa_waler": "a traditional Sikka ikat textile motif, vertical columns of large oval medallions filled with small geometric ornaments, flat graphic design",
+        "medeng_talin": "a traditional Sikka ikat textile motif, dense diamond lattice of thin lines enclosing small cross-shaped flowers, flat graphic design",
+        "medeng_turan_rua": "a traditional Sikka ikat textile motif, one large central diamond medallion filled with hooked floral ornaments, symmetric, flat graphic design",
+        "ruha": "a traditional Sikka ikat textile motif, stylized deer with branching antlers standing among flowers and leafy branches, flat graphic design",
+        "sese_weor": "a traditional Sikka ikat textile motif, large angular figures with radiating star shapes, hooks and S-shaped spirals, flat graphic design"
+      }
+    },
+    "C": {
+      "etiqueta": "C · LoRA descriptivo (600)",
+      "adaptador": "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_144344/mejor",
+      "embeddings": null,
+      "prompts": {
+        "burung": "a traditional Sikka ikat textile motif, large stylized birds with long tails perched among leafy branches and flowers, flat graphic design",
+        "manu_ata_bian": "a traditional Sikka ikat textile motif, rows of tall standing stylized human figures with raised arms, flat graphic design",
+        "medeng_laa_waler": "a traditional Sikka ikat textile motif, vertical columns of large oval medallions filled with small geometric ornaments, flat graphic design",
+        "medeng_talin": "a traditional Sikka ikat textile motif, dense diamond lattice of thin lines enclosing small cross-shaped flowers, flat graphic design",
+        "medeng_turan_rua": "a traditional Sikka ikat textile motif, one large central diamond medallion filled with hooked floral ornaments, symmetric, flat graphic design",
+        "ruha": "a traditional Sikka ikat textile motif, stylized deer with branching antlers standing among flowers and leafy branches, flat graphic design",
+        "sese_weor": "a traditional Sikka ikat textile motif, large angular figures with radiating star shapes, hooks and S-shaped spirals, flat graphic design"
+      }
+    },
+    "D": {
+      "etiqueta": "D · C + tokens (250)",
+      "adaptador": "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_144344/mejor",
+      "embeddings": "/home/ronaldo/modelos/generativos/embeddings/motiflora_tokens_clase/20261127_185636/mejor",
+      "prompts": {
+        "burung": "a traditional Sikka ikat textile motif in <sikka-burung> style, large stylized birds with long tails perched among leafy branches and flowers, flat graphic design",
+        "manu_ata_bian": "a traditional Sikka ikat textile motif in <sikka-manu-ata-bian> style, rows of tall standing stylized human figures with raised arms, flat graphic design",
+        "medeng_laa_waler": "a traditional Sikka ikat textile motif in <sikka-medeng-laa-waler> style, vertical columns of large oval medallions filled with small geometric ornaments, flat graphic design",
+        "medeng_talin": "a traditional Sikka ikat textile motif in <sikka-medeng-talin> style, dense diamond lattice of thin lines enclosing small cross-shaped flowers, flat graphic design",
+        "medeng_turan_rua": "a traditional Sikka ikat textile motif in <sikka-medeng-turan-rua> style, one large central diamond medallion filled with hooked floral ornaments, symmetric, flat graphic design",
+        "ruha": "a traditional Sikka ikat textile motif in <sikka-ruha> style, stylized deer with branching antlers standing among flowers and leafy branches, flat graphic design",
+        "sese_weor": "a traditional Sikka ikat textile motif in <sikka-sese-weor> style, large angular figures with radiating star shapes, hooks and S-shaped spirals, flat graphic design"
+      }
+    }
+  },
+  "sha256_archivos": {
+    "B": "c8eec5226c943d64aae19c3b5fa6785e4ad000c1f17a31cbf8f8ebeedddf9afb",
+    "C": "be3feb345ff91c5dd7b838d65aa0d2b2c267b06adbaf18873004dfe4b23b4c50",
+    "C_diffusers": "59e524c3350879bd38cb0a73fcd06831f95625b3a9133ea2a525f56190983f1c",
+    "D": "20a824ca9850d92f3e2d7398e4f9ee6b5498a6bb3a91e454a52669b7b50d44a2"
+  },
+  "sha256_manifiesto": "6bcb3588253bb95327fa9a9f5528c15faaf8f4b11794151b391f54218766908f",
+  "config": {
+    "experimento": "Evaluación final A/B/C/D (sin entrenamiento)",
+    "unet_repo": "mhdang/dpo-sd1.5-text2image-v1",
+    "unet_revision": "66867e753736784565604ee38829e5039c8b85e7",
+    "base_repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "base_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "resolucion": 512,
+    "semillas": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009
+    ],
+    "lote_generacion": 5,
+    "pasos": 30,
+    "cfg": 7.5,
+    "scheduler": "DPMSolverMultistepScheduler (config SD 1.5)",
+    "val_timesteps": [
+      100,
+      300,
+      500,
+      700,
+      900
+    ],
+    "val_batch": 10,
+    "semilla_ruido_val": 49,
+    "semilla_ruido_test": 249,
+    "sens_timesteps": [
+      200,
+      400,
+      600,
+      800
+    ],
+    "sens_ruidos_por_timestep": 2,
+    "semilla_sens_val": 142,
+    "semilla_sens_test": 342,
+    "knn_k": 5,
+    "bootstrap_n": 2000,
+    "memorizacion": "correlación máxima (gris 64×64 normalizado) de cada imagen generada con las 874 de train; umbral = percentil 99 de la misma medida para fotos reales de val (fuentes independientes de train)",
+    "latencia_repeticiones": 5,
+    "seed": 42
+  },
+  "umbral_memorizacion": 0.6323179006576538,
+  "reproducibilidad": {
+    "val_C_vs_07": 0.0,
+    "sens_A_max_abs": 6.833672523498535e-05,
+    "sens_B_max_abs": 6.872415542602539e-05,
+    "sens_C_max_abs": 6.48200511932373e-05,
+    "sens_D_max_abs": 6.48200511932373e-05,
+    "muestras_C_dif_media_max": 0.0,
+    "muestras_D_dif_media_max": 0.0,
+    "muestras_A_dif_media_max": 0.0,
+    "muestras_B_dif_media_max": 0.0
+  },
+  "resultados_val": {
+    "sens": {
+      "A": 28.421052631578945,
+      "B": 37.89473684210527,
+      "C": 77.89473684210526,
+      "D": 80.0
+    },
+    "eps": {
+      "A": 0.16898272931575775,
+      "B": 0.16569779813289642,
+      "C": 0.165220245718956,
+      "D": 0.16516152024269104
+    }
+  },
+  "regla": "test se evalúa una sola vez con este protocolo; sus resultados no modifican modelos ni umbrales"
+}

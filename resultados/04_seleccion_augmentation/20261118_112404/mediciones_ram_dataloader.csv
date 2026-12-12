@@ -1,0 +1,5 @@
+num_workers,cache_ram,lotes,imagenes,segundos,imagenes_por_s,carga_cache_s,rss_inicial_gib,rss_pico_gib,rss_incremento_gib,ram_disponible_inicial_gib,ram_disponible_min_gib,caida_ram_disponible_gib
+0,False,30,120,1.02,118.2,0.0,0.89,0.93,0.04,0.83,0.79,0.04
+2,False,30,120,0.69,173.0,0.0,0.88,2.14,1.27,0.84,0.74,0.1
+4,False,30,120,0.58,207.7,0.0,0.84,3.42,2.58,0.81,0.54,0.27
+2,True,30,120,0.69,174.8,0.46,0.82,3.04,2.22,0.78,0.38,0.4

@@ -1,0 +1,184 @@
+{
+  "run_id": "20261118_134028",
+  "seleccion": [
+    "burung",
+    "manu_ata_bian",
+    "medeng_laa_waler",
+    "medeng_talin",
+    "medeng_turan_rua",
+    "ruha",
+    "sese_weor"
+  ],
+  "origen_seleccion": "automatica",
+  "idx_piloto": {
+    "burung": 0,
+    "manu_ata_bian": 1,
+    "medeng_laa_waler": 2,
+    "medeng_talin": 3,
+    "medeng_turan_rua": 4,
+    "ruha": 5,
+    "sese_weor": 6
+  },
+  "prompts": {
+    "burung": "a traditional Sikka ikat textile motif, burung pattern, flat graphic design",
+    "manu_ata_bian": "a traditional Sikka ikat textile motif, manu ata bian pattern, flat graphic design",
+    "medeng_laa_waler": "a traditional Sikka ikat textile motif, medeng laa waler pattern, flat graphic design",
+    "medeng_talin": "a traditional Sikka ikat textile motif, medeng talin pattern, flat graphic design",
+    "medeng_turan_rua": "a traditional Sikka ikat textile motif, medeng turan rua pattern, flat graphic design",
+    "ruha": "a traditional Sikka ikat textile motif, ruha pattern, flat graphic design",
+    "sese_weor": "a traditional Sikka ikat textile motif, sese weor pattern, flat graphic design"
+  },
+  "criterios_puntuacion": {
+    "grupos_rf": 1,
+    "ratio_clusters": 1,
+    "diversidad_miniaturas": 1,
+    "condiciones": 1,
+    "pct_duplicados": -1,
+    "pares_entre_splits_por_100": -1
+  },
+  "params": {
+    "umbral_dhash": 4,
+    "n_seleccion": 7,
+    "min_val": 10,
+    "min_test": 10,
+    "min_grupos_eval": 4,
+    "resolucion": 512,
+    "plantilla_prompt": "a traditional Sikka ikat textile motif, {motivo} pattern, flat graphic design",
+    "unet_repo": "mhdang/dpo-sd1.5-text2image-v1",
+    "unet_revision": "66867e753736784565604ee38829e5039c8b85e7",
+    "base_repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "base_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14"
+  },
+  "augmentation": {
+    "rotacion_max_grados": 5.0,
+    "crop_scale": [
+      0.8,
+      1.0
+    ],
+    "crop_ratio": [
+      0.95,
+      1.05
+    ],
+    "brillo": 0.15,
+    "contraste": 0.15,
+    "saturacion": 0.05,
+    "tono": 0.0,
+    "p_color": 0.8,
+    "p_flip_h": 0.5,
+    "resolucion": 512,
+    "umbral_simetria": 0.5,
+    "flip_por_clase": {
+      "burung": false,
+      "manu_ata_bian": false,
+      "medeng_laa_waler": false,
+      "medeng_talin": false,
+      "medeng_turan_rua": false,
+      "ruha": false,
+      "sese_weor": false
+    }
+  },
+  "excluir_fugas_rf_de_eval": true,
+  "tamanos": {
+    "train": 874,
+    "val": 96,
+    "test": 104
+  },
+  "pares_entre_splits_por_tipo": {
+    "C · dHash 1–4": 117,
+    "A · mismo hash Roboflow": 72,
+    "B · dHash 0 sin hash común": 16
+  },
+  "ram_dataloader": [
+    {
+      "num_workers": 0,
+      "cache_ram": false,
+      "lotes": 30,
+      "imagenes": 120,
+      "segundos": 0.75,
+      "imagenes_por_s": 160.4,
+      "carga_cache_s": 0.0,
+      "rss_inicial_gib": 0.93,
+      "rss_pico_gib": 0.97,
+      "rss_incremento_gib": 0.04,
+      "ram_disponible_inicial_gib": 2.67,
+      "ram_disponible_min_gib": 2.62,
+      "caida_ram_disponible_gib": 0.05
+    },
+    {
+      "num_workers": 2,
+      "cache_ram": false,
+      "lotes": 30,
+      "imagenes": 120,
+      "segundos": 0.59,
+      "imagenes_por_s": 204.8,
+      "carga_cache_s": 0.0,
+      "rss_inicial_gib": 0.93,
+      "rss_pico_gib": 2.28,
+      "rss_incremento_gib": 1.35,
+      "ram_disponible_inicial_gib": 2.66,
+      "ram_disponible_min_gib": 2.54,
+      "caida_ram_disponible_gib": 0.12
+    }
+  ],
+  "vram_vae": [
+    {
+      "dtype": "float32",
+      "batch": 1,
+      "pesos_vae_gib": 0.321,
+      "pico_asignada_gib": 0.95,
+      "pico_reservada_gib": 1.125,
+      "ms_por_imagen": 106.9,
+      "forma_latente": "(1, 4, 64, 64)",
+      "latente_std": 0.971,
+      "rss_kernel_gib": 1.99,
+      "ram_disponible_gib": 1.77
+    },
+    {
+      "dtype": "float32",
+      "batch": 4,
+      "pesos_vae_gib": 0.321,
+      "pico_asignada_gib": 2.834,
+      "pico_reservada_gib": 4.639,
+      "ms_por_imagen": 110.1,
+      "forma_latente": "(4, 4, 64, 64)",
+      "latente_std": 1.068,
+      "rss_kernel_gib": 1.99,
+      "ram_disponible_gib": 1.74
+    },
+    {
+      "dtype": "float16",
+      "batch": 1,
+      "pesos_vae_gib": 0.184,
+      "pico_asignada_gib": 0.55,
+      "pico_reservada_gib": 0.711,
+      "ms_por_imagen": 61.8,
+      "forma_latente": "(1, 4, 64, 64)",
+      "latente_std": 0.964,
+      "rss_kernel_gib": 2.02,
+      "ram_disponible_gib": 1.74
+    },
+    {
+      "dtype": "float16",
+      "batch": 4,
+      "pesos_vae_gib": 0.184,
+      "pico_asignada_gib": 1.679,
+      "pico_reservada_gib": 2.779,
+      "ms_por_imagen": 63.2,
+      "forma_latente": "(4, 4, 64, 64)",
+      "latente_std": 0.995,
+      "rss_kernel_gib": 2.08,
+      "ram_disponible_gib": 1.69
+    }
+  ],
+  "dif_rel_latentes_fp16_fp32": 0.001870270585641265,
+  "estimacion_vram_entrenamiento_512_gib": 2.88,
+  "archivos": [
+    "manifiesto_piloto.csv",
+    "mediciones_ram_dataloader.csv",
+    "mediciones_vram_vae.csv",
+    "mosaico_seleccion.png",
+    "puntuacion_categorias.png",
+    "revision_pares_entre_splits.csv",
+    "tabla_categorias.csv"
+  ]
+}

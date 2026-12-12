@@ -1,0 +1,71 @@
+{
+  "run_id": "20261212_140712",
+  "estado": "completado",
+  "e26_run": "20261212_100726",
+  "c_v3_run": "20261129_201632",
+  "prueba": false,
+  "pasos": {
+    "A_DPO": 0,
+    "C_v3": 600,
+    "A_SDXL": 0,
+    "E26": 600
+  },
+  "resolucion_e26": 768,
+  "resolucion_comparacion": 512,
+  "veredicto_preliminar": "mejora parcial de E26 no demostrada (preliminar)",
+  "metricas_principales": {
+    "val_reduccion_vs_base_%_C_v3": 2.59,
+    "val_reduccion_vs_base_%_E26": 2.14,
+    "knn_hog_geo_A_DPO": 22.5,
+    "knn_hog_geo_C_v3": 25.0,
+    "knn_hog_geo_A_SDXL": 27.5,
+    "knn_hog_geo_E26": 27.5,
+    "knn_hog_fig_A_DPO": 23.3,
+    "knn_hog_fig_C_v3": 46.7,
+    "knn_hog_fig_A_SDXL": 23.3,
+    "knn_hog_fig_E26": 36.7,
+    "geometricas_sobre_banda": [
+      "sese_weor"
+    ],
+    "geometricas_bajo_banda": [
+      "medeng_laa_waler",
+      "medeng_talin"
+    ],
+    "corr_geo_geo_A_DPO": 0.379,
+    "corr_geo_geo_C_v3": 0.582,
+    "corr_geo_geo_A_SDXL": 0.303,
+    "corr_geo_geo_E26": 0.428,
+    "purpura_%_A_DPO": 17.7,
+    "purpura_%_C_v3": 29.3,
+    "purpura_%_A_SDXL": 3.8,
+    "purpura_%_E26": 72.8,
+    "purpura_%_real_train": 4.4,
+    "acierto_sens_A_DPO": 34.7,
+    "acierto_sens_C_v3": 58.7,
+    "acierto_sens_A_SDXL": 26.7,
+    "acierto_sens_E26": 80.0,
+    "sscd_mediana_A_DPO": 0.271,
+    "sscd_mediana_C_v3": 0.504,
+    "sscd_mediana_A_SDXL": 0.246,
+    "sscd_mediana_E26": 0.472,
+    "memorizacion_E26_sobre_umbral": 0,
+    "sscd_E26_sobre_tau": 0,
+    "evaluacion_humana": "pendiente (plantilla ciega vacía en evaluacion_ciega/)"
+  },
+  "tablas": [
+    "chi2_por_clase.csv",
+    "color_por_imagen.csv",
+    "dependencia_de_pieza.csv",
+    "knn_emparejado_por_semilla.csv",
+    "memorizacion.csv",
+    "metricas_por_clase.csv",
+    "purpura_por_clase.csv",
+    "sensibilidad_global.csv",
+    "sensibilidad_por_clase.csv",
+    "similitud_entre_categorias.csv",
+    "sscd_por_muestra.csv",
+    "sscd_resumen.csv",
+    "tablero_automatico.csv",
+    "val_por_modelo.csv"
+  ]
+}

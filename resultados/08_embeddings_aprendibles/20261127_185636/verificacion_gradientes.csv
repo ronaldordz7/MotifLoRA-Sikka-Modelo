@@ -1,0 +1,8 @@
+clase,idx,condicion_con_grafo,attn2_recibe_condicion,llamadas_attn2,norma_grad_fila_propia,norma_grad_max_otras_filas,clip_sin_grad,unet_lora_sin_grad,perdida,perdida_tras_paso_-g,disminuye
+burung,0,True,True,2,0.0068821958266198635,0.0,True,True,0.139268159866333,0.13919398188591003,True
+manu_ata_bian,1,True,True,2,0.004275673069059849,0.0,True,True,0.10816383361816406,0.108120396733284,True
+medeng_laa_waler,2,True,True,2,0.004566487390547991,0.0,True,True,0.12522830069065094,0.12518781423568726,True
+medeng_talin,3,True,True,2,0.0031581432558596134,0.0,True,True,0.09165102988481522,0.09162366390228271,True
+medeng_turan_rua,4,True,True,2,0.004835627041757107,0.0,True,True,0.11322587728500366,0.1131695881485939,True
+ruha,5,True,True,2,0.004571371711790562,0.0,True,True,0.11344331502914429,0.11339670419692993,True
+sese_weor,6,True,True,2,0.00857503805309534,0.0,True,True,0.12949785590171814,0.12941575050354004,True

@@ -1,0 +1,25 @@
+{
+  "estado": "completado",
+  "motivo": null,
+  "checkpoints": [
+    "/home/ronaldo/modelos/generativos/lora/exp26_sdxl_base/20261212_100726/checkpoint-000100",
+    "/home/ronaldo/modelos/generativos/lora/exp26_sdxl_base/20261212_100726/checkpoint-000200",
+    "/home/ronaldo/modelos/generativos/lora/exp26_sdxl_base/20261212_100726/checkpoint-000300",
+    "/home/ronaldo/modelos/generativos/lora/exp26_sdxl_base/20261212_100726/checkpoint-000400",
+    "/home/ronaldo/modelos/generativos/lora/exp26_sdxl_base/20261212_100726/checkpoint-000500",
+    "/home/ronaldo/modelos/generativos/lora/exp26_sdxl_base/20261212_100726/checkpoint-000600"
+  ],
+  "paso_inicial": 0,
+  "micro_pasos_verificados": 2400,
+  "tiempo_s": 7720.2,
+  "paso_final": 600,
+  "estado_final": {
+    "paso": 600,
+    "epoca": 2,
+    "mejor_val": 0.15618933737277985,
+    "mejor_paso": 600,
+    "mejor_sens": 72.00036519494653,
+    "mejor_sens_paso": 400,
+    "val_upstream": 0.15961270034313202
+  }
+}

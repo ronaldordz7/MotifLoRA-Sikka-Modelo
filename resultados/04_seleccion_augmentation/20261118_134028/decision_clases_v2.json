@@ -1,0 +1,96 @@
+{
+  "manifiesto_base": "manifiesto_piloto.csv (v1, sin modificar)",
+  "manifiesto_corregido": "manifiesto_piloto_v2.csv",
+  "exclusiones_adicionales": [
+    "/home/ronaldo/proyectos/ModelosGenerativos/Motif-Sikka_v2/baseline-180 seimbang/manu_ata_bian/ManuAtaBian_outdoor_morning_001_png.rf.36d938c6f3c643ee9d033dfac6853766.jpg",
+    "/home/ronaldo/proyectos/ModelosGenerativos/Motif-Sikka_v2/baseline-180 seimbang/medeng_laa_waler/medeng_laa_waler_indoor_morning_034_png.rf.2c4f60d67ab5f60fbd11096c08058c94.jpg",
+    "/home/ronaldo/proyectos/ModelosGenerativos/Motif-Sikka_v2/baseline-180 seimbang/medeng_laa_waler/medeng_laa_waler_indoor_night_103_png.rf.7280f8e1aaa47151a34f1b13bf6dbae5.jpg",
+    "/home/ronaldo/proyectos/ModelosGenerativos/Motif-Sikka_v2/baseline-180 seimbang/medeng_turan_rua/medeng_turan_rua_outdoor_morning_014_png.rf.409d7431df108a8c52accb1225d53ad2.jpg",
+    "/home/ronaldo/proyectos/ModelosGenerativos/Motif-Sikka_v2/baseline-180 seimbang/sese_weor/SeseWeor_indoor_morning_001_png.rf.fec2dcdf350994acf6226e54b973c37e.jpg"
+  ],
+  "criterio": "pares dHash 2-4 entre train y val/test revisados visualmente: misma fotografia o misma pieza con encuadre casi identico (revision_visual_pares_pendientes_seleccion.csv)",
+  "decision_manu_ata_bian": "mantener",
+  "justificacion": [
+    "Tras todas las exclusiones conserva 8 imagenes de val en 5 grupos_rf independientes: igual que ruha y koja_wulet, y mas que medeng_turan_rua (4).",
+    "La alternativa mejor puntuada (koja_wulet, 8.a) solo aporta 3 imagenes de val mas con los mismos 5 grupos.",
+    "Visualmente koja_wulet es geometrico, fondo oscuro y tonos naranja/rojo, muy cercano al trio medeng_*: aumentaria la confusion entre clases.",
+    "manu_ata_bian es la unica clase con figura humana; sus 8 imagenes de val cubren telas negras, azules y verdes.",
+    "La validacion se usa agregada (perdida media sobre todas las clases) para monitorizar y elegir checkpoint; las perdidas por clase se reportan como orientativas."
+  ],
+  "seleccion_definitiva": [
+    "burung",
+    "manu_ata_bian",
+    "medeng_laa_waler",
+    "medeng_talin",
+    "medeng_turan_rua",
+    "ruha",
+    "sese_weor"
+  ],
+  "conteos_utilizables": {
+    "burung": {
+      "train": 119,
+      "val": 16,
+      "test": 14,
+      "grupos_train": 48,
+      "grupos_val": 6,
+      "grupos_test": 7
+    },
+    "manu_ata_bian": {
+      "train": 130,
+      "val": 8,
+      "test": 10,
+      "grupos_train": 50,
+      "grupos_val": 5,
+      "grupos_test": 5
+    },
+    "medeng_laa_waler": {
+      "train": 119,
+      "val": 15,
+      "test": 16,
+      "grupos_train": 47,
+      "grupos_val": 6,
+      "grupos_test": 7
+    },
+    "medeng_talin": {
+      "train": 128,
+      "val": 18,
+      "test": 14,
+      "grupos_train": 49,
+      "grupos_val": 6,
+      "grupos_test": 6
+    },
+    "medeng_turan_rua": {
+      "train": 128,
+      "val": 11,
+      "test": 17,
+      "grupos_train": 48,
+      "grupos_val": 4,
+      "grupos_test": 7
+    },
+    "ruha": {
+      "train": 128,
+      "val": 13,
+      "test": 16,
+      "grupos_train": 47,
+      "grupos_val": 5,
+      "grupos_test": 6
+    },
+    "sese_weor": {
+      "train": 122,
+      "val": 14,
+      "test": 13,
+      "grupos_train": 47,
+      "grupos_val": 6,
+      "grupos_test": 6
+    },
+    "TOTAL": {
+      "train": 874,
+      "val": 95,
+      "test": 100,
+      "grupos_train": 336,
+      "grupos_val": 38,
+      "grupos_test": 44
+    }
+  },
+  "sha256_manifiesto_v2": "6bcb3588253bb95327fa9a9f5528c15faaf8f4b11794151b391f54218766908f"
+}

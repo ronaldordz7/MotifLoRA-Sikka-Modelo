@@ -1,0 +1,224 @@
+{
+  "config": {
+    "experimento": "E23: C_v3 con 1200 actualizaciones (desde cero); única variable: duración",
+    "modo": "entrenamiento",
+    "unet_repo": "mhdang/dpo-sd1.5-text2image-v1",
+    "unet_revision": "66867e753736784565604ee38829e5039c8b85e7",
+    "base_repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "base_revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "manifiesto": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_1/20261129_195108/manifiesto_piloto_v3_1.csv",
+    "plantilla_descriptiva": "a traditional Sikka ikat textile motif, {descripcion}, flat graphic design",
+    "plantilla_original": "a traditional Sikka ikat textile motif, {motivo} pattern, flat graphic design",
+    "resolucion": 512,
+    "lora_rank": 8,
+    "lora_alpha": 8,
+    "lora_init": "gaussian",
+    "lora_target_modules": [
+      "to_q",
+      "to_k",
+      "to_v",
+      "to_out.0"
+    ],
+    "inicio": "LoRA nuevo desde el upstream DPO (no continúa el adaptador del piloto)",
+    "batch_size": 1,
+    "gradient_accumulation": 4,
+    "actualizaciones_optimizador": 1200,
+    "learning_rate": 0.0001,
+    "lr_schedule": "constante",
+    "adam_weight_decay": 0.01,
+    "max_grad_norm": 1.0,
+    "precision": "fp16 mixta: U-Net base fp16 congelada, LoRA fp32, autocast + GradScaler",
+    "gradient_checkpointing": true,
+    "vae": "fp16 congelado; train: latent_dist.sample() en línea sobre imágenes aumentadas; val: latent_dist.mean",
+    "clip": "fp16 congelado; embeddings precalculados y CLIP liberado",
+    "num_workers": 0,
+    "cache_ram": false,
+    "eval_cada": 50,
+    "checkpoint_cada": 100,
+    "paso_igual_presupuesto": 600,
+    "val_timesteps": [
+      100,
+      300,
+      500,
+      700,
+      900
+    ],
+    "val_batch": 10,
+    "train_det_n": 95,
+    "sens_timesteps": [
+      200,
+      400,
+      600,
+      800
+    ],
+    "sens_ruidos_por_timestep": 2,
+    "sens_semilla_ruido": 142,
+    "sens_max_por_clase": null,
+    "muestras_semillas": [
+      1000,
+      1001,
+      1002,
+      1003,
+      1004,
+      1005,
+      1006,
+      1007,
+      1008,
+      1009
+    ],
+    "semillas_prompt_original": [
+      1000,
+      1001,
+      1002
+    ],
+    "muestras_pasos": 30,
+    "muestras_cfg": 7.5,
+    "muestras_scheduler": "DPMSolverMultistepScheduler (config de SD 1.5)",
+    "semilla_tira": 1000,
+    "ram_min_carga_gib": 1.5,
+    "ram_min_entrenamiento_gib": 0.8,
+    "max_overflow_consecutivos": 10,
+    "seed": 42
+  },
+  "entorno": {
+    "python": "3.12.3",
+    "torch": "2.10.0+cu128",
+    "cuda": "12.8",
+    "diffusers": "0.43.0",
+    "transformers": "5.23.0",
+    "peft": "0.21.3",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "vram_total_gib": 7.96,
+    "ram_total_gib": 7.62
+  },
+  "parametros": {
+    "unet_total": 861115332,
+    "lora_entrenables": 1594368,
+    "tensores_lora": 256,
+    "porcentaje_entrenable": 0.1852
+  },
+  "seleccion": [
+    "burung",
+    "manu_ata_bian",
+    "medeng_laa_waler",
+    "medeng_talin",
+    "medeng_turan_rua",
+    "ruha",
+    "sese_weor"
+  ],
+  "idx_piloto": {
+    "burung": 0,
+    "manu_ata_bian": 1,
+    "medeng_laa_waler": 2,
+    "medeng_talin": 3,
+    "medeng_turan_rua": 4,
+    "ruha": 5,
+    "sese_weor": 6
+  },
+  "prompts_descriptivos": {
+    "burung": "a traditional Sikka ikat textile motif, large stylized birds with long tails perched among leafy branches and flowers, flat graphic design",
+    "manu_ata_bian": "a traditional Sikka ikat textile motif, rows of tall standing stylized human figures with raised arms, flat graphic design",
+    "medeng_laa_waler": "a traditional Sikka ikat textile motif, vertical columns of large oval medallions filled with small geometric ornaments, flat graphic design",
+    "medeng_talin": "a traditional Sikka ikat textile motif, dense diamond lattice of thin lines enclosing small cross-shaped flowers, flat graphic design",
+    "medeng_turan_rua": "a traditional Sikka ikat textile motif, one large central diamond medallion filled with hooked floral ornaments, symmetric, flat graphic design",
+    "ruha": "a traditional Sikka ikat textile motif, stylized deer with branching antlers standing among flowers and leafy branches, flat graphic design",
+    "sese_weor": "a traditional Sikka ikat textile motif, large angular figures with radiating star shapes, hooks and S-shaped spirals, flat graphic design"
+  },
+  "prompts_originales": {
+    "burung": "a traditional Sikka ikat textile motif, burung pattern, flat graphic design",
+    "manu_ata_bian": "a traditional Sikka ikat textile motif, manu ata bian pattern, flat graphic design",
+    "medeng_laa_waler": "a traditional Sikka ikat textile motif, medeng laa waler pattern, flat graphic design",
+    "medeng_talin": "a traditional Sikka ikat textile motif, medeng talin pattern, flat graphic design",
+    "medeng_turan_rua": "a traditional Sikka ikat textile motif, medeng turan rua pattern, flat graphic design",
+    "ruha": "a traditional Sikka ikat textile motif, ruha pattern, flat graphic design",
+    "sese_weor": "a traditional Sikka ikat textile motif, sese weor pattern, flat graphic design"
+  },
+  "propuestas_usuario": {
+    "burung": "stylized birds surrounded by leaves and floral ornaments",
+    "manu_ata_bian": "repeated standing human figures in traditional woven textile patterns",
+    "medeng_laa_waler": "repeating vertical oval ornaments and geometric woven patterns",
+    "medeng_talin": "dense floral lattice with orange and red geometric details",
+    "medeng_turan_rua": "large central diamond surrounded by geometric ornaments",
+    "ruha": "stylized deer surrounded by floral elements",
+    "sese_weor": "symmetrical geometric bands and repeated ornamental shapes"
+  },
+  "descripciones": {
+    "burung": "large stylized birds with long tails perched among leafy branches and flowers",
+    "manu_ata_bian": "rows of tall standing stylized human figures with raised arms",
+    "medeng_laa_waler": "vertical columns of large oval medallions filled with small geometric ornaments",
+    "medeng_talin": "dense diamond lattice of thin lines enclosing small cross-shaped flowers",
+    "medeng_turan_rua": "one large central diamond medallion filled with hooked floral ornaments, symmetric",
+    "ruha": "stylized deer with branching antlers standing among flowers and leafy branches",
+    "sese_weor": "large angular figures with radiating star shapes, hooks and S-shaped spirals"
+  },
+  "justificacion": {
+    "burung": "Coherente; se añaden rasgos observados: aves grandes, cola larga, posadas en ramas.",
+    "manu_ata_bian": "Coherente; las figuras son altas, frontales y con brazos levantados en V. Se quita 'traditional woven textile patterns' (ya en la plantilla).",
+    "medeng_laa_waler": "Coherente; los óvalos forman columnas verticales de medallones rellenos de ornamentos pequeños.",
+    "medeng_talin": "Corregida: retícula de rombos de líneas finas con pequeñas flores cruciformes; el color dominante es crema/granate sobre azul oscuro, no naranja/rojo.",
+    "medeng_turan_rua": "Coherente; el rombo central es un medallón relleno de ornamentos florales con ganchos.",
+    "ruha": "Coherente; ciervos con astas ramificadas entre flores y ramas.",
+    "sese_weor": "Corregida: no son bandas simétricas sino figuras angulares grandes (blancas sobre fondo oscuro) con estrellas radiales, ganchos y espirales en S."
+  },
+  "longitud_tokens": {
+    "burung": 28,
+    "manu_ata_bian": 26,
+    "medeng_laa_waler": 27,
+    "medeng_talin": 29,
+    "medeng_turan_rua": 28,
+    "ruha": 28,
+    "sese_weor": 31
+  },
+  "similitud_embeddings": {
+    "original": {
+      "coseno_77x768_medio": 0.864534854888916,
+      "coseno_EOS_medio": 0.9146696925163269,
+      "coseno_EOS_max": 0.9538583755493164
+    },
+    "descriptivo": {
+      "coseno_77x768_medio": 0.7133310437202454,
+      "coseno_EOS_medio": 0.7963442206382751,
+      "coseno_EOS_max": 0.9061200618743896
+    }
+  },
+  "augmentation": {
+    "rotacion_max_grados": 5.0,
+    "crop_scale": [
+      0.8,
+      1.0
+    ],
+    "crop_ratio": [
+      0.95,
+      1.05
+    ],
+    "brillo": 0.15,
+    "contraste": 0.15,
+    "saturacion": 0.05,
+    "tono": 0.0,
+    "p_color": 0.8,
+    "p_flip_h": 0.5,
+    "resolucion": 512,
+    "umbral_simetria": 0.5,
+    "flip_por_clase": {
+      "burung": false,
+      "manu_ata_bian": false,
+      "medeng_laa_waler": false,
+      "medeng_talin": false,
+      "medeng_turan_rua": false,
+      "ruha": false,
+      "sese_weor": false
+    }
+  },
+  "tamanos": {
+    "train": 804,
+    "val": 75,
+    "train_det": 95
+  },
+  "sha256_manifiesto": "1f17e02aef78e74dea8af22a3a0f991965fc822092c0766634558d2dc66db9d6",
+  "rutas": {
+    "unet_dpo": "/home/ronaldo/modelos/generativos/huggingface/hub/models--mhdang--dpo-sd1.5-text2image-v1/snapshots/66867e753736784565604ee38829e5039c8b85e7",
+    "base": "/home/ronaldo/modelos/generativos/huggingface/hub/models--stable-diffusion-v1-5--stable-diffusion-v1-5/snapshots/451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+    "lora": "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_155938",
+    "lora_B": "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_144344/mejor"
+  }
+}

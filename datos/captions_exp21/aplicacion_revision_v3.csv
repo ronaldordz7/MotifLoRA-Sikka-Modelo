@@ -1,0 +1,15 @@
+﻿id_revision;pieza_id;id_corto;alcance_aplicado;subtipo_v3;modificadores_v3;motivo_alcance;estado
+R018;PZ0174;be3c26;imagen;TR_ROMBO_CENTRO_FLORAL;;ALCANCE=imagen explícito (la pieza solo tiene esta foto en train);propuesta_ia_pendiente
+R025|R026|R027;PZ0268;;pieza;SW_ASPAS_REPETIDAS;;"nivel pieza; las 3 filas proponen el mismo texto y sugieren ALCANCE=pieza (3 de 3 fotos revisadas)";propuesta_ia_pendiente
+R040;PZ0133;e41be3;imagen;TL_RETICULA;;"ALCANCE=imagen explícito; equivale a retirar VISTA_AMPLIA";propuesta_ia_pendiente
+R044;PZ0152;ae4242;imagen;TL_RETICULA_ROSETAS;;"ALCANCE=imagen explícito; equivale a retirar PRIMER_PLANO (BAJO_CONTRASTE ya retirado por regla)";propuesta_ia_pendiente
+R048|R049;PZ0164;;pieza;TR_ROMBOS_ESCALONADOS_REPETIDOS;;nivel pieza sin ALCANCE explícito → pieza (2 de 5 fotos revisadas, mismo texto);propuesta_ia_pendiente
+R060;PZ0256;;pieza;SW_FIGURA_ANGULAR_ADORNOS;;nivel pieza sin ALCANCE explícito → pieza (1 de 3 fotos revisadas);propuesta_ia_pendiente
+R061;PZ0266;bdee6d;imagen;SW_FIGURA_ANGULAR_ADORNOS_B;;nivel imagen;propuesta_ia_pendiente
+R067;PZ0095;9b04cc;imagen;LW_ORNAMENTOS_GANCHOS_CERCA;;nivel imagen;propuesta_ia_pendiente
+R087;PZ0198;df461f;imagen;TR_ROMBO_CON_VECINOS;;nivel imagen;propuesta_ia_pendiente
+R089;PZ0255;e00456;imagen;SW_PATRON_DENSO;;nivel imagen;propuesta_ia_pendiente
+R100;PZ0188;;pieza;TR_ROMBO_SIMETRICO_FLORAL;;nivel pieza sin ALCANCE explícito → pieza (1 de 5 fotos revisadas);propuesta_ia_pendiente
+R020;PZ0183;cb1db8;imagen;TR_NO_LEGIBLE;;"nivel imagen; no identificable";dudoso_pendiente
+R023;PZ0192;8bba56;imagen;TR_NO_LEGIBLE;;nivel pieza, pero se aplica solo a la imagen: la otra foto de la pieza (a255f2, R024) se propone aceptar con el caption de pieza;dudoso_pendiente
+R028|R029;PZ0285;;pieza;SW_NO_LEGIBLE;;"nivel pieza; las 2 fotos de la pieza son dudosas (2 de 2)";dudoso_pendiente

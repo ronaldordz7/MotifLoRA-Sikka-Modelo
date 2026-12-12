@@ -1,0 +1,105 @@
+{
+  "run_id": "20261129_162032",
+  "estado": "completado",
+  "generadas": 70,
+  "train": 874,
+  "comparaciones_por_detector": 61180,
+  "detectores": [
+    "phash",
+    "dhash",
+    "ssim",
+    "gris",
+    "hog",
+    "vae",
+    "parche",
+    "parche_coherente"
+  ],
+  "umbrales": {
+    "phash": 0.96875,
+    "dhash": 1.0,
+    "ssim": 0.7143725156784058,
+    "gris": 0.9300792217254639,
+    "hog": 0.9385114908218384,
+    "vae": 0.7871357798576355,
+    "parche": 0.2448979616165161,
+    "parche_coherente": 0.2448979616165161
+  },
+  "umbral_parche": 0.9423828125,
+  "fpr_negativos_%": {
+    "phash": {
+      "train_misma_clase_otra_fuente": 1.8306636155606408,
+      "train_otra_clase": 0.0,
+      "val_independiente": 0.0
+    },
+    "dhash": {
+      "train_misma_clase_otra_fuente": 1.1441647597254003,
+      "train_otra_clase": 0.0,
+      "val_independiente": 0.0
+    },
+    "ssim": {
+      "train_misma_clase_otra_fuente": 1.1441647597254003,
+      "train_otra_clase": 0.0,
+      "val_independiente": 0.0
+    },
+    "gris": {
+      "train_misma_clase_otra_fuente": 1.1441647597254003,
+      "train_otra_clase": 0.0,
+      "val_independiente": 0.0
+    },
+    "hog": {
+      "train_misma_clase_otra_fuente": 1.1441647597254003,
+      "train_otra_clase": 0.0,
+      "val_independiente": 0.0
+    },
+    "vae": {
+      "train_misma_clase_otra_fuente": 1.1441647597254003,
+      "train_otra_clase": 0.0,
+      "val_independiente": 0.0
+    },
+    "parche": {
+      "train_misma_clase_otra_fuente": 1.1441647597254003,
+      "train_otra_clase": 0.0,
+      "val_independiente": 0.0
+    },
+    "parche_coherente": {
+      "train_misma_clase_otra_fuente": 1.1441647597254003,
+      "train_otra_clase": 0.0,
+      "val_independiente": 0.0
+    }
+  },
+  "tpr_transformaciones_clave_%": {
+    "phash": 19.5,
+    "dhash": 12.7,
+    "ssim": 20.0,
+    "gris": 20.0,
+    "hog": 19.5,
+    "vae": 20.0,
+    "parche": 20.0,
+    "parche_coherente": 20.0
+  },
+  "detector_principal": "ssim",
+  "detectores_fiables_>=80%": [],
+  "generadas_marcadas_cualquier_detector": [],
+  "generadas_marcadas_detectores_fiables": [],
+  "composiciones_repetidas_entre_generadas": {
+    "gris": 0,
+    "hog": 0,
+    "vae": 0,
+    "phash": 0
+  },
+  "test_usado": false,
+  "entrenamiento": false,
+  "no_disponibles": {
+    "LPIPS": "paquete lpips + pesos AlexNet (≈233 MB)",
+    "SSCD": "pesos TorchScript (≈100 MB, sin dependencias nuevas)",
+    "DINOv2/CLIP imagen": "pesos HF (≈90 MB–1,7 GB)"
+  },
+  "metricas_principales": {
+    "generadas_analizadas": 70,
+    "comparaciones": 489440,
+    "detector_principal": "ssim",
+    "TPR_principal_%": 20.0,
+    "marcadas_fiables": 0,
+    "marcadas_cualquiera": 0
+  }
+}

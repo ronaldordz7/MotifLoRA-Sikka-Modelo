@@ -1,0 +1,60 @@
+{
+  "modo": "entrenamiento",
+  "calendario": "E22_a05",
+  "micro_pasos_registrados": 2400,
+  "reproduccion_aug_fiel": true,
+  "color_aplicado_%": 80.2,
+  "rng_vs_equivalencia_cv3": {
+    "referencia": "equivalencia_cv3",
+    "micro_pasos_comparados": 220,
+    "estados_rng_identicos": 220,
+    "parametros_aug_identicos": true,
+    "micro_pasos_con_la_misma_foto": 3,
+    "diferencias_por_columna": {
+      "angulo": 0,
+      "lado_tras_giro": 0,
+      "crop_i": 0,
+      "crop_j": 0,
+      "crop_h": 0,
+      "crop_w": 0,
+      "color_aplicado": 0,
+      "orden_color": 0,
+      "brillo": 0,
+      "contraste": 0,
+      "saturacion": 0,
+      "rng_antes_sha": 0
+    },
+    "cumple": true
+  },
+  "rng_vs_equivalencia_e22": {
+    "referencia": "equivalencia_e22",
+    "micro_pasos_comparados": 220,
+    "estados_rng_identicos": 220,
+    "parametros_aug_identicos": true,
+    "micro_pasos_con_la_misma_foto": 220,
+    "diferencias_por_columna": {
+      "angulo": 0,
+      "lado_tras_giro": 0,
+      "crop_i": 0,
+      "crop_j": 0,
+      "crop_h": 0,
+      "crop_w": 0,
+      "color_aplicado": 0,
+      "orden_color": 0,
+      "brillo": 0,
+      "contraste": 0,
+      "saturacion": 0,
+      "rng_antes_sha": 0
+    },
+    "cumple": true
+  },
+  "perdidas_vs_equivalencia_e22": {
+    "referencia": "equivalencia_e22",
+    "micro_pasos": 220,
+    "max_abs_act1": 0.0,
+    "max_rel_resto_%": 0.03288391976322588,
+    "mediana_rel_resto_%": 0.0013110841758012528,
+    "cumple": true
+  },
+  "cumple_todo": true
+}

@@ -1,0 +1,3 @@
+{"manifiesto": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_1/20261129_195108/manifiesto_piloto_v3_1.csv", "sha256": "1f17e02aef78e74dea8af22a3a0f991965fc822092c0766634558d2dc66db9d6", "congelada": "2026-11-29T19:55:27-05:00", "train": 804, "val": 75,
+ "regla": "Partición congelada para los experimentos comparativos de MotifLoRA-Sikka v2 (línea base C_v3 y mejoras). No reasignar piezas sin una versión nueva explícita.",
+ "test_historico": "reservado; no usar para selección ni evaluación"}

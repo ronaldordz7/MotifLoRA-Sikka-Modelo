@@ -1,0 +1,33 @@
+﻿origen;estado;id_revision;pieza_id;id_corto;ambito;antes;despues;motivo
+regla acordada (decisión 3);regla_acordada;;PZ0089;;pieza;LW_ROMBOS_GRANDES [BAJO_CONTRASTE];LW_ROMBOS_GRANDES [];retirado BAJO_CONTRASTE
+regla acordada (decisión 3);regla_acordada;;PZ0094;;pieza;LW_GENERAL [BAJO_CONTRASTE];LW_GENERAL [];retirado BAJO_CONTRASTE
+regla acordada (decisión 3);regla_acordada;;PZ0094;16e6f4;imagen;LW_DETALLE_CERCA [RECORTE|BAJO_CONTRASTE];LW_DETALLE_CERCA [RECORTE];retirado BAJO_CONTRASTE
+regla acordada (decisión 3);regla_acordada;;PZ0108;;pieza;LW_OVALOS [CONTORNO_FINO|CON_ESTRELLA|BAJO_CONTRASTE];LW_OVALOS [CONTORNO_FINO|CON_ESTRELLA];retirado BAJO_CONTRASTE
+regla acordada (decisión 3);regla_acordada;;PZ0116;;pieza;LW_OVALOS [CONTORNO_FINO|CON_ESTRELLA|BAJO_CONTRASTE];LW_OVALOS [CONTORNO_FINO|CON_ESTRELLA];retirado BAJO_CONTRASTE
+regla acordada (decisión 3);regla_acordada;;PZ0121;;pieza;LW_OVALOS [BAJO_CONTRASTE];LW_OVALOS [];retirado BAJO_CONTRASTE
+regla acordada (decisión 3);regla_acordada;;PZ0122;;pieza;LW_OVALOS [BAJO_CONTRASTE];LW_OVALOS [];retirado BAJO_CONTRASTE
+regla acordada (decisión 3);regla_acordada;;PZ0123;;pieza;LW_OVALOS [RECORTE|DESENFOCADO];LW_OVALOS [RECORTE];retirado DESENFOCADO
+regla acordada (decisión 3);regla_acordada;;PZ0152;ae4242;imagen;TL_RETICULA_ROSETAS [PRIMER_PLANO|BAJO_CONTRASTE];TL_RETICULA_ROSETAS [PRIMER_PLANO];retirado BAJO_CONTRASTE
+regla acordada (decisión 3);regla_acordada;;PZ0161;;pieza;TL_ROSETA_CERCA [BAJO_CONTRASTE];TL_ROSETA_CERCA [];retirado BAJO_CONTRASTE
+regla acordada (decisión 3);regla_acordada;;PZ0174;;pieza;TR_ROMBO_CENTRAL [BAJO_CONTRASTE];TR_ROMBO_CENTRAL [];retirado BAJO_CONTRASTE
+regla acordada (decisión 3);regla_acordada;;PZ0183;cb1db8;imagen;TR_GENERAL [DESENFOCADO];TR_GENERAL [];retirado DESENFOCADO
+regla acordada (decisión 3);regla_acordada;;PZ0187;;pieza;TR_GENERAL [BAJO_CONTRASTE];TR_GENERAL [];retirado BAJO_CONTRASTE
+regla acordada (decisión 3);regla_acordada;;PZ0192;;pieza;TR_GENERAL [BAJO_CONTRASTE];TR_GENERAL [];retirado BAJO_CONTRASTE
+regla acordada (decisión 3);regla_acordada;;PZ0256;;pieza;SW_FIGURA_RADIAL [BAJO_CONTRASTE];SW_FIGURA_RADIAL [];retirado BAJO_CONTRASTE
+regla acordada (decisión 3);regla_acordada;;PZ0266;;pieza;SW_FIGURA_RADIAL [GANCHOS_S|DESENFOCADO];SW_FIGURA_RADIAL [GANCHOS_S];retirado DESENFOCADO
+regla acordada (decisión 3);regla_acordada;;PZ0285;;pieza;SW_GENERAL [DESENFOCADO];SW_GENERAL [];retirado DESENFOCADO
+regla acordada (decisión 3);regla_acordada;;PZ0286;;pieza;SW_FIGURA_RADIAL [BAJO_CONTRASTE];SW_FIGURA_RADIAL [];retirado BAJO_CONTRASTE
+propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d);propuesta_ia_pendiente;R018;PZ0174;be3c26;imagen;= pieza (TR_ROMBO_CENTRAL []);TR_ROMBO_CENTRO_FLORAL [];ALCANCE=imagen explícito (la pieza solo tiene esta foto en train)
+propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d);propuesta_ia_pendiente;R025|R026|R027;PZ0268;;pieza;SW_FIGURA_RADIAL [LENTES|BORDES_TRIANGULOS];SW_ASPAS_REPETIDAS [];"nivel pieza; las 3 filas proponen el mismo texto y sugieren ALCANCE=pieza (3 de 3 fotos revisadas)"
+propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d);propuesta_ia_pendiente;R040;PZ0133;e41be3;imagen;TL_RETICULA [VISTA_AMPLIA];TL_RETICULA [];"ALCANCE=imagen explícito; equivale a retirar VISTA_AMPLIA"
+propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d);propuesta_ia_pendiente;R044;PZ0152;ae4242;imagen;TL_RETICULA_ROSETAS [PRIMER_PLANO];TL_RETICULA_ROSETAS [];"ALCANCE=imagen explícito; equivale a retirar PRIMER_PLANO (BAJO_CONTRASTE ya retirado por regla)"
+propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d);propuesta_ia_pendiente;R048|R049;PZ0164;;pieza;TR_ROMBO_CENTRAL [];TR_ROMBOS_ESCALONADOS_REPETIDOS [];nivel pieza sin ALCANCE explícito → pieza (2 de 5 fotos revisadas, mismo texto)
+propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d);propuesta_ia_pendiente;R060;PZ0256;;pieza;SW_FIGURA_RADIAL [];SW_FIGURA_ANGULAR_ADORNOS [];nivel pieza sin ALCANCE explícito → pieza (1 de 3 fotos revisadas)
+propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d);propuesta_ia_pendiente;R061;PZ0266;bdee6d;imagen;SW_FIGURA_RADIAL [GANCHOS_S|BORDE_LATERAL];SW_FIGURA_ANGULAR_ADORNOS_B [];nivel imagen
+propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d);propuesta_ia_pendiente;R067;PZ0095;9b04cc;imagen;LW_MEDALLON_CERCA [];LW_ORNAMENTOS_GANCHOS_CERCA [];nivel imagen
+propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d);propuesta_ia_pendiente;R087;PZ0198;df461f;imagen;TR_DOS_ROMBOS [];TR_ROMBO_CON_VECINOS [];nivel imagen
+propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d);propuesta_ia_pendiente;R089;PZ0255;e00456;imagen;SW_FIGURAS_PEQUENAS [VISTA_AMPLIA];SW_PATRON_DENSO [];nivel imagen
+propuesta IA (ChatGPT, revisión asistida de los mosaicos del 21d);propuesta_ia_pendiente;R100;PZ0188;;pieza;TR_ROMBO_CENTRAL [];TR_ROMBO_SIMETRICO_FLORAL [];nivel pieza sin ALCANCE explícito → pieza (1 de 5 fotos revisadas)
+regla acordada (decisión 2) + caso dudoso IA;dudoso_pendiente;R020;PZ0183;cb1db8;imagen;TR_GENERAL [];TR_NO_LEGIBLE [];"nivel imagen; no identificable"
+regla acordada (decisión 2) + caso dudoso IA;dudoso_pendiente;R023;PZ0192;8bba56;imagen;= pieza (TR_GENERAL []);TR_NO_LEGIBLE [];nivel pieza, pero se aplica solo a la imagen: la otra foto de la pieza (a255f2, R024) se propone aceptar con el caption de pieza
+regla acordada (decisión 2) + caso dudoso IA;dudoso_pendiente;R028|R029;PZ0285;;pieza;SW_GENERAL [];SW_NO_LEGIBLE [];"nivel pieza; las 2 fotos de la pieza son dudosas (2 de 2)"

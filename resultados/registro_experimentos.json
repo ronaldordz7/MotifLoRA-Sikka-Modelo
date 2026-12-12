@@ -1,0 +1,3569 @@
+{
+  "entradas": [
+    {
+      "experimento": "00",
+      "run_id": "20261114_en_proyecto",
+      "tipo": "exploracion",
+      "estado": "incompleto",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/00_Exploracion_Motif_Sikka_ROI.ipynb",
+      "notebook_original": "/home/ronaldo/proyectos/ModelosGenerativos/00_Exploracion_Motif_Sikka_ROI.ipynb",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/00_Exploracion_Motif_Sikka_ROI__20261114_en_proyecto__INCOMPLETO.ipynb",
+      "resultados": "/home/ronaldo/proyectos/ModelosGenerativos/resultados_exploracion_sikka",
+      "checkpoints": [],
+      "verificacion": {
+        "celdas_codigo": 9,
+        "ejecutadas": 2,
+        "con_salida": 3,
+        "errores": 2,
+        "imagenes_incrustadas": 0,
+        "figuras_anexadas": 0,
+        "tablas_html": 0,
+        "valido": false
+      },
+      "metricas": {},
+      "notas": "Ejecutado dentro del notebook del proyecto (sin RUN_ID). Contiene 2 salidas de error y celdas sin ejecutar.",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "00_prueba",
+      "run_id": "20261129_prueba_apagado",
+      "tipo": "prueba_sistema",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/herramientas/prueba_sistema_registro.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/prueba_sistema_registro/20261129_prueba_apagado",
+      "checkpoints": [],
+      "notas": "apagado simulado · INTERRUMPIDA (proceso inexistente); notebook parcial conservado",
+      "inicio": "2026-11-29T15:47:23",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/00_Prueba_Sistema_Registro__20261129_prueba_apagado.log",
+      "pid": 3925,
+      "estado": "incompleto",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/en_curso/00_Prueba_Sistema_Registro__20261129_prueba_apagado__EN_CURSO.ipynb",
+      "actualizado": "2026-11-29T15:47:26",
+      "verificacion": {
+        "celdas_codigo": 5,
+        "ejecutadas": 3,
+        "con_salida": 3,
+        "errores": 0,
+        "imagenes_incrustadas": 1,
+        "figuras_anexadas": 0,
+        "tablas_html": 1,
+        "valido": false
+      },
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T15:47:23"
+        }
+      ]
+    },
+    {
+      "experimento": "00_prueba",
+      "run_id": "20261129_prueba_fallo",
+      "tipo": "prueba_sistema",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/herramientas/prueba_sistema_registro.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/prueba_sistema_registro/20261129_prueba_fallo",
+      "checkpoints": [],
+      "notas": "fallo provocado · ERROR: \u001b[31mRuntimeError\u001b[39m: Fallo deliberado para comprobar el registro de ejecuciones fallidas",
+      "inicio": "2026-11-29T15:46:32",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/00_Prueba_Sistema_Registro__20261129_prueba_fallo.log",
+      "estado": "fallido",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/00_Prueba_Sistema_Registro__20261129_prueba_fallo__FALLIDO.ipynb",
+      "actualizado": "2026-11-29T15:46:33",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/prueba_sistema_registro/20261129_prueba_fallo/prueba_sistema_registro__20261129_prueba_fallo__FALLIDO.ipynb",
+      "verificacion": {
+        "celdas_codigo": 5,
+        "ejecutadas": 4,
+        "con_salida": 4,
+        "errores": 1,
+        "imagenes_incrustadas": 1,
+        "figuras_anexadas": 0,
+        "tablas_html": 1,
+        "valido": false
+      },
+      "metricas": {},
+      "fin": "2026-11-29T15:46:33",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T15:46:32"
+        }
+      ]
+    },
+    {
+      "experimento": "00_prueba",
+      "run_id": "20261129_prueba_ok",
+      "tipo": "prueba_sistema",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/herramientas/prueba_sistema_registro.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/prueba_sistema_registro/20261129_prueba_ok",
+      "checkpoints": [],
+      "notas": "prueba de éxito",
+      "inicio": "2026-11-29T15:46:29",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/00_Prueba_Sistema_Registro__20261129_prueba_ok.log",
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/00_Prueba_Sistema_Registro__20261129_prueba_ok.ipynb",
+      "actualizado": "2026-11-29T15:46:31",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/prueba_sistema_registro/20261129_prueba_ok/prueba_sistema_registro_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 5,
+        "ejecutadas": 5,
+        "con_salida": 5,
+        "errores": 0,
+        "imagenes_incrustadas": 1,
+        "figuras_anexadas": 0,
+        "tablas_html": 1,
+        "valido": true
+      },
+      "metricas": {
+        "suma_y": 30
+      },
+      "fin": "2026-11-29T15:46:31",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T15:46:29"
+        }
+      ]
+    },
+    {
+      "experimento": "01",
+      "run_id": "20261114_en_proyecto",
+      "tipo": "preparacion_datos",
+      "estado": "completado",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/01_Preparacion_Dataset.ipynb",
+      "notebook_original": "/home/ronaldo/proyectos/ModelosGenerativos/01_Preparacion_Dataset.ipynb",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/01_Preparacion_Dataset__20261114_en_proyecto.ipynb",
+      "resultados": "/home/ronaldo/proyectos/ModelosGenerativos/resultados_preparacion_sikka",
+      "checkpoints": [],
+      "verificacion": {
+        "celdas_codigo": 13,
+        "ejecutadas": 13,
+        "con_salida": 13,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 5,
+        "valido": true
+      },
+      "metricas": {},
+      "notas": "Ejecutado dentro del notebook del proyecto (sin RUN_ID).",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "02",
+      "run_id": "20261118_100854",
+      "tipo": "prueba_entrenamiento",
+      "estado": "completado",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/02_Prueba_Entrenamiento_LoRA.ipynb",
+      "notebook_original": "/home/ronaldo/proyectos/ModelosGenerativos/02_Prueba_Entrenamiento_LoRA.ipynb",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/02_Prueba_Entrenamiento_LoRA__20261118_100854.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/smoke_test/20261118_100854",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/smoke_test/20261118_100854"
+      ],
+      "verificacion": {
+        "celdas_codigo": 13,
+        "ejecutadas": 13,
+        "con_salida": 13,
+        "errores": 0,
+        "imagenes_incrustadas": 1,
+        "figuras_anexadas": 0,
+        "tablas_html": 0,
+        "valido": true
+      },
+      "metricas": {
+        "actualizaciones": 20,
+        "parametros_LoRA": 1594368
+      },
+      "notas": "Smoke test. Ejecutado dentro del notebook del proyecto; RUN_ID tomado de la carpeta de resultados.",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "03",
+      "run_id": "20261118_105218",
+      "tipo": "comparacion",
+      "estado": "completado_sin_notebook",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/03_Comparacion_Resoluciones_LoRA.ipynb",
+      "notebook_original": null,
+      "notebook_copia": null,
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/comparacion_resoluciones/20261118_105218",
+      "checkpoints": [],
+      "verificacion": null,
+      "metricas": {
+        "256 × 256": "completado, 1.606 s/act, VRAM 1.748 GiB",
+        "512 × 512": "completado, 1.274 s/act, VRAM 1.933 GiB"
+      },
+      "notas": "El notebook del proyecto no conserva salidas; resultados completos en la carpeta (comparacion_final.json).",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "04",
+      "run_id": "20261118_134028",
+      "tipo": "seleccion_datos",
+      "estado": "completado_sin_notebook",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/04_Seleccion_Clases_y_Augmentation.ipynb",
+      "notebook_original": null,
+      "notebook_copia": null,
+      "resultados": "/home/ronaldo/proyectos/ModelosGenerativos/resultados_seleccion_augmentation/20261118_134028",
+      "checkpoints": [],
+      "verificacion": null,
+      "metricas": {
+        "clases": 7,
+        "train/val/test": "874/95/100"
+      },
+      "notas": "Versión definitiva (manifiesto v2). Iteraciones previas: 20261118_112404, 20261118_121030. El notebook del proyecto no conserva salidas.",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "05",
+      "run_id": "20261118_140517_validacion",
+      "tipo": "validacion",
+      "estado": "completado_sin_notebook",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/05_Entrenamiento_Piloto_LoRA_Condicionado.ipynb",
+      "notebook_original": null,
+      "notebook_copia": null,
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/piloto_lora_condicionado/20261118_140517_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_140517_validacion"
+      ],
+      "verificacion": null,
+      "metricas": {
+        "actualizaciones": 4,
+        "val_upstream": 0.16515,
+        "val_mejor": 0.16465
+      },
+      "notas": "Prueba de integración.",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "05",
+      "run_id": "20261118_140748_validacion",
+      "tipo": "validacion",
+      "estado": "incompleto",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/05_Entrenamiento_Piloto_LoRA_Condicionado.ipynb",
+      "notebook_original": null,
+      "notebook_copia": null,
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/piloto_lora_condicionado/20261118_140748_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_140748_validacion"
+      ],
+      "verificacion": null,
+      "metricas": {},
+      "notas": "Entrenamiento de prueba terminado (resultado_entrenamiento.json) pero sin resumen.json ni notebook ejecutado: ejecución interrumpida después del bucle.",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "05",
+      "run_id": "20261118_140930_validacion",
+      "tipo": "validacion",
+      "estado": "completado",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/05_Entrenamiento_Piloto_LoRA_Condicionado.ipynb",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/piloto_lora_condicionado/20261118_140930_validacion/05_validacion_ejecutado.ipynb",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/05_Piloto_LoRA_Condicionado__20261118_140930_validacion.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/piloto_lora_condicionado/20261118_140930_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_140930_validacion"
+      ],
+      "verificacion": {
+        "celdas_codigo": 17,
+        "ejecutadas": 17,
+        "con_salida": 17,
+        "errores": 0,
+        "imagenes_incrustadas": 2,
+        "figuras_anexadas": 0,
+        "tablas_html": 2,
+        "valido": true
+      },
+      "metricas": {
+        "actualizaciones": 4,
+        "val_upstream": 0.16515,
+        "val_mejor": 0.16466
+      },
+      "notas": "Prueba de integración.",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "05",
+      "run_id": "20261118_142521_validacion",
+      "tipo": "validacion",
+      "estado": "completado",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/05_Entrenamiento_Piloto_LoRA_Condicionado.ipynb",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/piloto_lora_condicionado/20261118_142521_validacion/05_integracion_ejecutado.ipynb",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/05_Piloto_LoRA_Condicionado__20261118_142521_validacion.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/piloto_lora_condicionado/20261118_142521_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_142521_validacion"
+      ],
+      "verificacion": {
+        "celdas_codigo": 17,
+        "ejecutadas": 17,
+        "con_salida": 17,
+        "errores": 0,
+        "imagenes_incrustadas": 2,
+        "figuras_anexadas": 0,
+        "tablas_html": 2,
+        "valido": true
+      },
+      "metricas": {
+        "actualizaciones": 4,
+        "val_upstream": 0.16898,
+        "val_mejor": 0.16854
+      },
+      "notas": "Prueba de integración.",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "05",
+      "run_id": "20261118_145414",
+      "tipo": "entrenamiento",
+      "estado": "completado",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/05_Entrenamiento_Piloto_LoRA_Condicionado.ipynb",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/piloto_lora_condicionado/20261118_145414/05_piloto_ejecutado.ipynb",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/05_Piloto_LoRA_Condicionado__20261118_145414.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/piloto_lora_condicionado/20261118_145414",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_145414"
+      ],
+      "verificacion": {
+        "celdas_codigo": 17,
+        "ejecutadas": 17,
+        "con_salida": 17,
+        "errores": 0,
+        "imagenes_incrustadas": 2,
+        "figuras_anexadas": 0,
+        "tablas_html": 2,
+        "valido": true
+      },
+      "metricas": {
+        "actualizaciones": 300,
+        "val_upstream": 0.16898,
+        "val_mejor": 0.16569
+      },
+      "notas": "Modelo B (300 act.).",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "06",
+      "run_id": "20261118_152223",
+      "tipo": "diagnostico",
+      "estado": "completado",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/06_Diagnostico_Condicionamiento.ipynb",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/diagnostico_condicionamiento/20261118_152223/06_diagnostico_ejecutado.ipynb",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/06_Diagnostico_Condicionamiento__20261118_152223.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/diagnostico_condicionamiento/20261118_152223",
+      "checkpoints": [],
+      "verificacion": {
+        "celdas_codigo": 11,
+        "ejecutadas": 11,
+        "con_salida": 11,
+        "errores": 0,
+        "imagenes_incrustadas": 3,
+        "figuras_anexadas": 0,
+        "tablas_html": 7,
+        "valido": true
+      },
+      "metricas": {
+        "sens_upstream_%": 16.8,
+        "sens_lora_%": 27.4
+      },
+      "notas": "Resumen en resumen_diagnostico.json. Detectó que los nombres de categoría no condicionan a CLIP.",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "07",
+      "run_id": "20261127_143133_validacion",
+      "tipo": "validacion",
+      "estado": "incompleto",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/07_Entrenamiento_LoRA_Prompts_Descriptivos.ipynb",
+      "notebook_original": null,
+      "notebook_copia": null,
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/piloto_prompts_descriptivos/20261127_143133_validacion",
+      "checkpoints": [],
+      "verificacion": null,
+      "metricas": {},
+      "notas": "Fallo temprano: solo config.json y prompts; carpeta de LoRA vacía.",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "07",
+      "run_id": "20261127_143217_validacion",
+      "tipo": "validacion",
+      "estado": "completado",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/07_Entrenamiento_LoRA_Prompts_Descriptivos.ipynb",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/piloto_prompts_descriptivos/20261127_143217_validacion/07_validacion_ejecutado.ipynb",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/07_LoRA_Prompts_Descriptivos__20261127_143217_validacion.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/piloto_prompts_descriptivos/20261127_143217_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_143217_validacion"
+      ],
+      "verificacion": {
+        "celdas_codigo": 22,
+        "ejecutadas": 22,
+        "con_salida": 22,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 10,
+        "valido": true
+      },
+      "metricas": {},
+      "notas": "Prueba de integración (4 act.).",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "07",
+      "run_id": "20261127_144344",
+      "tipo": "entrenamiento",
+      "estado": "completado",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/07_Entrenamiento_LoRA_Prompts_Descriptivos.ipynb",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/piloto_prompts_descriptivos/20261127_144344/07_entrenamiento_ejecutado.ipynb",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/07_LoRA_Prompts_Descriptivos__20261127_144344.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/piloto_prompts_descriptivos/20261127_144344",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_144344"
+      ],
+      "verificacion": {
+        "celdas_codigo": 22,
+        "ejecutadas": 22,
+        "con_salida": 22,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 10,
+        "valido": true
+      },
+      "metricas": {
+        "actualizaciones": 600,
+        "mejor_paso": 600,
+        "val_mejor": 0.16522,
+        "sens_val_A_upstream_%": 16.8,
+        "sens_val_B_nombres_300_%": 27.4,
+        "sens_val_C300_descriptivo_%": 62.1,
+        "sens_val_C_descriptivo_%": 77.9
+      },
+      "notas": "**Modelo C** (elegido). Adaptador: mejor/.",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "08",
+      "run_id": "20261127_182535_validacion",
+      "tipo": "validacion",
+      "estado": "incompleto",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/08_Embeddings_Aprendibles_MotifLoRA_Sikka.ipynb",
+      "notebook_original": null,
+      "notebook_copia": null,
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/motiflora_tokens_clase/20261127_182535_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/embeddings/motiflora_tokens_clase/20261127_182535_validacion"
+      ],
+      "verificacion": null,
+      "metricas": {},
+      "notas": "Prueba de integración fallida: el bucle terminó (resultado_entrenamiento.json) pero sin resumen.json ni notebook ejecutado.",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "08",
+      "run_id": "20261127_182601_validacion",
+      "tipo": "validacion",
+      "estado": "incompleto",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/08_Embeddings_Aprendibles_MotifLoRA_Sikka.ipynb",
+      "notebook_original": null,
+      "notebook_copia": null,
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/motiflora_tokens_clase/20261127_182601_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/embeddings/motiflora_tokens_clase/20261127_182601_validacion"
+      ],
+      "verificacion": null,
+      "metricas": {},
+      "notas": "Prueba de integración fallida: el bucle terminó (resultado_entrenamiento.json) pero sin resumen.json ni notebook ejecutado.",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "08",
+      "run_id": "20261127_183749_validacion",
+      "tipo": "validacion",
+      "estado": "incompleto",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/08_Embeddings_Aprendibles_MotifLoRA_Sikka.ipynb",
+      "notebook_original": null,
+      "notebook_copia": null,
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/motiflora_tokens_clase/20261127_183749_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/embeddings/motiflora_tokens_clase/20261127_183749_validacion"
+      ],
+      "verificacion": null,
+      "metricas": {},
+      "notas": "Prueba de integración fallida: el bucle terminó (resultado_entrenamiento.json) pero sin resumen.json ni notebook ejecutado.",
+      "actualizado": "2026-11-29T15:48:37"
+    },
+    {
+      "experimento": "08",
+      "run_id": "20261127_184726_validacion",
+      "tipo": "validacion",
+      "estado": "completado",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/08_Embeddings_Aprendibles_MotifLoRA_Sikka.ipynb",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/motiflora_tokens_clase/20261127_184726_validacion/08_validacion_ejecutado.ipynb",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/08_Embeddings_Aprendibles__20261127_184726_validacion.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/motiflora_tokens_clase/20261127_184726_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/embeddings/motiflora_tokens_clase/20261127_184726_validacion"
+      ],
+      "verificacion": {
+        "celdas_codigo": 22,
+        "ejecutadas": 22,
+        "con_salida": 22,
+        "errores": 0,
+        "imagenes_incrustadas": 0,
+        "figuras_anexadas": 3,
+        "tablas_html": 10,
+        "valido": true
+      },
+      "metricas": {},
+      "notas": "Prueba de integración válida.",
+      "actualizado": "2026-11-29T15:48:38"
+    },
+    {
+      "experimento": "08",
+      "run_id": "20261127_185636",
+      "tipo": "entrenamiento",
+      "estado": "completado",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/08_Embeddings_Aprendibles_MotifLoRA_Sikka.ipynb",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/motiflora_tokens_clase/20261127_185636/08_entrenamiento_ejecutado.ipynb",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/08_Embeddings_Aprendibles__20261127_185636.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/motiflora_tokens_clase/20261127_185636",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/embeddings/motiflora_tokens_clase/20261127_185636"
+      ],
+      "verificacion": {
+        "celdas_codigo": 22,
+        "ejecutadas": 22,
+        "con_salida": 22,
+        "errores": 0,
+        "imagenes_incrustadas": 0,
+        "figuras_anexadas": 16,
+        "tablas_html": 10,
+        "valido": true
+      },
+      "metricas": {
+        "actualizaciones": 300,
+        "mejor_paso": 250,
+        "sens_val_A_upstream_%": 28.4,
+        "sens_val_B_nombres_300_%": 37.9,
+        "sens_val_C_descriptivo_%": 77.9,
+        "sens_val_D0_tokens_ini_%": 70.5,
+        "sens_val_D_tokens_%": 80.0
+      },
+      "notas": "Modelo D (C + tokens). No sustituye a C.",
+      "actualizado": "2026-11-29T15:48:38"
+    },
+    {
+      "experimento": "09",
+      "run_id": "20261129_141450",
+      "tipo": "diagnostico",
+      "estado": "completado",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/09_Diagnostico_Augmentation_Estructural.ipynb",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/diagnostico_augmentation/20261129_141450/09_diagnostico_ejecutado.ipynb",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/09_Diagnostico_Augmentation__20261129_141450.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/diagnostico_augmentation/20261129_141450",
+      "checkpoints": [],
+      "verificacion": {
+        "celdas_codigo": 18,
+        "ejecutadas": 18,
+        "con_salida": 18,
+        "errores": 0,
+        "imagenes_incrustadas": 0,
+        "figuras_anexadas": 15,
+        "tablas_html": 11,
+        "valido": true
+      },
+      "metricas": {
+        "region_central_garantizada": 0.643,
+        "estructura_objetivo_menos_controles": -0.005,
+        "decision": "no ejecutar 10; conservar C"
+      },
+      "notas": "Un primer intento en la misma carpeta falló al arrancar (FileExistsError creado por nbconvert, carpeta vacía, sin salidas que conservar); se reutilizó la carpeta vacía. La sección «Revisión visual (Claude)» de resumen_tecnico.md corrige el falso positivo de la regla automática.",
+      "actualizado": "2026-11-29T15:48:39"
+    },
+    {
+      "experimento": "11",
+      "run_id": "20261129_143300",
+      "tipo": "evaluacion",
+      "estado": "completado",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/11_Evaluacion_Modelo_Generativo.ipynb",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/evaluacion_final/20261129_143300/11_evaluacion_ejecutado.ipynb",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/11_Evaluacion_Final__20261129_143300.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/evaluacion_final/20261129_143300",
+      "checkpoints": [],
+      "verificacion": {
+        "celdas_codigo": 19,
+        "ejecutadas": 19,
+        "con_salida": 19,
+        "errores": 0,
+        "imagenes_incrustadas": 0,
+        "figuras_anexadas": 23,
+        "tablas_html": 9,
+        "valido": true
+      },
+      "metricas": {
+        "sens_test_A_%": 31.0,
+        "sens_test_B_%": 43.0,
+        "sens_test_C_%": 70.0,
+        "sens_test_D_%": 72.0,
+        "knn_C_%": 31.4,
+        "memorizacion": "0/280"
+      },
+      "notas": "Test usado UNA vez (protocolo congelado; ver protocolo_congelado.json). Figuras guardadas como PNG y anexadas a la copia.",
+      "actualizado": "2026-11-29T15:48:41"
+    },
+    {
+      "experimento": "11b",
+      "run_id": "20261129_160055",
+      "tipo": "validacion_visual",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/11b_Validacion_Visual_Modelo_C.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/validacion_visual/20261129_160055",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_144344/mejor"
+      ],
+      "notas": "Material para evaluación humana; sin generación ni test nuevo",
+      "inicio": "2026-11-29T16:00:55",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/11b_Validacion_Visual_Modelo_C__20261129_160055.log",
+      "pid": 5153,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/11b_Validacion_Visual_Modelo_C__20261129_160055.ipynb",
+      "actualizado": "2026-11-29T16:01:17",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/validacion_visual/20261129_160055/11b_Validacion_Visual_Modelo_C_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 10,
+        "ejecutadas": 10,
+        "con_salida": 10,
+        "errores": 0,
+        "imagenes_incrustadas": 9,
+        "figuras_anexadas": 0,
+        "tablas_html": 6,
+        "valido": true
+      },
+      "metricas": {
+        "imagenes_revisables": 70,
+        "sens_test_C_%": 70.0,
+        "knn_hog_C_%": 31.4,
+        "clipscore": "no disponible (requiere descarga)",
+        "lpips": "no disponible (requiere instalación)",
+        "evaluacion_humana": "pendiente"
+      },
+      "fin": "2026-11-29T16:01:17",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T16:00:55"
+        }
+      ]
+    },
+    {
+      "experimento": "13",
+      "run_id": "20261129_161634",
+      "tipo": "evaluacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/13_Evaluacion_Novedad_Memorizacion.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/evaluacion_novedad/20261129_161634",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_144344/mejor"
+      ],
+      "notas": "Novedad y memorización de C; calibración con controles de train/val; sin test · ERROR: NotImplementedError: can only perform ops with 1-d structures",
+      "inicio": "2026-11-29T16:16:34",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/13_Evaluacion_Novedad_Memorizacion__20261129_161634.log",
+      "pid": 6178,
+      "estado": "fallido",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/13_Evaluacion_Novedad_Memorizacion__20261129_161634__FALLIDO.ipynb",
+      "actualizado": "2026-11-29T16:20:06",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/evaluacion_novedad/20261129_161634/13_Evaluacion_Novedad_Memorizacion__20261129_161634__FALLIDO.ipynb",
+      "verificacion": {
+        "celdas_codigo": 14,
+        "ejecutadas": 6,
+        "con_salida": 6,
+        "errores": 1,
+        "imagenes_incrustadas": 0,
+        "figuras_anexadas": 0,
+        "tablas_html": 1,
+        "valido": false
+      },
+      "metricas": {},
+      "fin": "2026-11-29T16:20:06",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T16:16:34"
+        }
+      ]
+    },
+    {
+      "experimento": "13",
+      "run_id": "20261129_162032",
+      "tipo": "evaluacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/13_Evaluacion_Novedad_Memorizacion.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/evaluacion_novedad/20261129_162032",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_144344/mejor"
+      ],
+      "notas": "Novedad y memorización de C; reejecución tras corregir incompatibilidad pandas 3 (ver 20261129_161634 FALLIDO) · Sus umbrales no detectan copias recortadas/giradas; ver 13b 20261129_163358.",
+      "inicio": "2026-11-29T16:20:32",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/13_Evaluacion_Novedad_Memorizacion__20261129_162032.log",
+      "pid": 6302,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/13_Evaluacion_Novedad_Memorizacion__20261129_162032.ipynb",
+      "actualizado": "2026-11-29T16:39:10",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/evaluacion_novedad/20261129_162032/13_Evaluacion_Novedad_Memorizacion_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 14,
+        "ejecutadas": 14,
+        "con_salida": 14,
+        "errores": 0,
+        "imagenes_incrustadas": 8,
+        "figuras_anexadas": 0,
+        "tablas_html": 8,
+        "valido": true
+      },
+      "metricas": {
+        "generadas_analizadas": 70,
+        "comparaciones": 489440,
+        "detector_principal": "ssim",
+        "TPR_principal_%": 20.0,
+        "marcadas_fiables": 0,
+        "marcadas_cualquiera": 0
+      },
+      "fin": "2026-11-29T16:24:43",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T16:20:32"
+        },
+        {
+          "estado": "completado",
+          "fecha": "2026-11-29T16:24:43"
+        }
+      ]
+    },
+    {
+      "experimento": "13b",
+      "run_id": "20261129_162833",
+      "tipo": "evaluacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/13b_Deteccion_Copias_Alineacion.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/evaluacion_novedad_alineada/20261129_162833",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_144344/mejor"
+      ],
+      "notas": "Complemento del 13: NCC con búsqueda de alineación, puntuación z, auditoría de duplicados de train; sin test · Primera versión; sustituida en el informe por 20261129_163358 (añade comparación sin umbral).",
+      "inicio": "2026-11-29T16:28:33",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/13b_Deteccion_Copias_Alineacion__20261129_162833.log",
+      "pid": 6491,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/13b_Deteccion_Copias_Alineacion__20261129_162833.ipynb",
+      "actualizado": "2026-11-29T16:39:10",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/evaluacion_novedad_alineada/20261129_162833/13b_Deteccion_Copias_Alineacion_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 9,
+        "ejecutadas": 9,
+        "con_salida": 9,
+        "errores": 0,
+        "imagenes_incrustadas": 6,
+        "figuras_anexadas": 0,
+        "tablas_html": 4,
+        "valido": true
+      },
+      "metricas": {
+        "pares_duplicados_train": 8,
+        "detector_principal": "ncc_alineada_z",
+        "TPR_principal_%": 5.8,
+        "detectores_fiables": 0,
+        "marcadas_fiables": 0,
+        "marcadas_cualquiera": 0
+      },
+      "fin": "2026-11-29T16:32:56",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T16:28:33"
+        },
+        {
+          "estado": "completado",
+          "fecha": "2026-11-29T16:32:56"
+        }
+      ]
+    },
+    {
+      "experimento": "13b",
+      "run_id": "20261129_163358",
+      "tipo": "evaluacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/13b_Deteccion_Copias_Alineacion.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/evaluacion_novedad_alineada/20261129_163358",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_144344/mejor"
+      ],
+      "notas": "Versión ampliada con comparación sin umbral y revisión de negativos (sustituye en el informe a 20261129_162833, que se conserva) · EJECUCIÓN DE REFERENCIA para la conclusión de memorización; revisión visual añadida a resumen_tecnico.md.",
+      "inicio": "2026-11-29T16:33:58",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/13b_Deteccion_Copias_Alineacion__20261129_163358.log",
+      "pid": 6630,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/13b_Deteccion_Copias_Alineacion__20261129_163358.ipynb",
+      "actualizado": "2026-11-29T16:39:10",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/evaluacion_novedad_alineada/20261129_163358/13b_Deteccion_Copias_Alineacion_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 11,
+        "ejecutadas": 11,
+        "con_salida": 11,
+        "errores": 0,
+        "imagenes_incrustadas": 8,
+        "figuras_anexadas": 0,
+        "tablas_html": 6,
+        "valido": true
+      },
+      "metricas": {
+        "pares_duplicados_train": 8,
+        "detector_principal": "ncc_alineada_z",
+        "TPR_principal_%": 5.8,
+        "detectores_fiables": 0,
+        "marcadas_fiables": 0,
+        "marcadas_cualquiera": 0,
+        "ncc_gen_max": 0.56,
+        "ncc_val_mediana": 0.607,
+        "AUC_copias_tf_train+vae_vs_gen_ncc": 1.0,
+        "%copias_tf_train+vae_sobre_gen_max_ncc": 100.0
+      },
+      "fin": "2026-11-29T16:38:22",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T16:33:58"
+        },
+        {
+          "estado": "completado",
+          "fecha": "2026-11-29T16:38:22"
+        }
+      ]
+    },
+    {
+      "experimento": "14",
+      "run_id": "20261129_164733",
+      "tipo": "auditoria",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/14_Auditoria_Independencia_SSCD.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/auditoria_independencia/20261129_164733",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/sscd/sscd_disc_mixup.torchscript.pt"
+      ],
+      "notas": "SSCD (originalidad) + candidatos a misma pieza; decisión visual en archivo aparte; sin test",
+      "inicio": "2026-11-29T16:47:33",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/14_Auditoria_Independencia_SSCD__20261129_164733.log",
+      "pid": 7048,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/14_Auditoria_Independencia_SSCD__20261129_164733.ipynb",
+      "actualizado": "2026-11-29T16:53:20",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/auditoria_independencia/20261129_164733/14_Auditoria_Independencia_SSCD_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 9,
+        "ejecutadas": 9,
+        "con_salida": 9,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 6,
+        "valido": true
+      },
+      "metricas": {
+        "sscd_gen_max": 0.612,
+        "sscd_val_mediana": 0.759,
+        "sscd_%copias_tf_train+vae_sobre_gen_max": 100.0,
+        "pares_val_train": 93,
+        "val_con_candidato": 28,
+        "pares_train_train": 473,
+        "revision_visual": "pendiente (decisiones en archivo aparte)"
+      },
+      "fin": "2026-11-29T16:53:20",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T16:47:33"
+        }
+      ]
+    },
+    {
+      "experimento": "14b",
+      "run_id": "20261129_165700",
+      "tipo": "analisis_sensibilidad",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/14b_Sensibilidad_Validacion_Auditada.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/validacion_auditada/20261129_165700",
+      "checkpoints": [],
+      "notas": "Manifiesto auditado (archivo nuevo) + métricas de val por subconjunto; NO es validación independiente nueva; sin test",
+      "inicio": "2026-11-29T16:57:00",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/14b_Sensibilidad_Validacion_Auditada__20261129_165700.log",
+      "pid": 7704,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/14b_Sensibilidad_Validacion_Auditada__20261129_165700.ipynb",
+      "actualizado": "2026-11-29T16:57:12",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/validacion_auditada/20261129_165700/14b_Sensibilidad_Validacion_Auditada_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 5,
+        "ejecutadas": 5,
+        "con_salida": 5,
+        "errores": 0,
+        "imagenes_incrustadas": 1,
+        "figuras_anexadas": 0,
+        "tablas_html": 6,
+        "valido": true
+      },
+      "metricas": {
+        "val_misma_pieza": 15,
+        "val_dudoso": 11,
+        "val_indep_estricto_n": 69,
+        "sens_C_completo_%": 77.9,
+        "sens_C_estricto_%": 75.4,
+        "sens_A_estricto_%": 23.2
+      },
+      "fin": "2026-11-29T16:57:12",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T16:57:00"
+        }
+      ]
+    },
+    {
+      "experimento": "15",
+      "run_id": "20261129_170342",
+      "tipo": "auditoria",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/15_Evidencias_Por_Pieza.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/reagrupacion_pieza/20261129_170342",
+      "checkpoints": [],
+      "notas": "Evidencias de misma pieza entre 1069 imágenes (incl. test histórico solo para documentar); revisión visual en archivos aparte",
+      "inicio": "2026-11-29T17:03:42",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/15_Evidencias_Por_Pieza__20261129_170342.log",
+      "pid": 7829,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/15_Evidencias_Por_Pieza__20261129_170342.ipynb",
+      "actualizado": "2026-11-29T17:04:57",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/reagrupacion_pieza/20261129_170342/15_Evidencias_Por_Pieza_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 7,
+        "ejecutadas": 7,
+        "con_salida": 7,
+        "errores": 0,
+        "imagenes_incrustadas": 0,
+        "figuras_anexadas": 0,
+        "tablas_html": 3,
+        "valido": true
+      },
+      "metricas": {
+        "pares_E3_revision": 168,
+        "componentes_auto": 378,
+        "mayor_componente_auto": 12,
+        "mayor_componente_con_E3": 38
+      },
+      "fin": "2026-11-29T17:04:57",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T17:03:42"
+        }
+      ]
+    },
+    {
+      "experimento": "15b",
+      "run_id": "20261129_170901",
+      "tipo": "datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/15b_Manifiesto_v3_Por_Pieza.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3/20261129_170901",
+      "checkpoints": [],
+      "notas": "Manifiesto v3 por pieza física; v2 intacto; test histórico reservado · PENDIENTE: decidir regla de reserva (A conservadora deja talin con 63 imágenes; B solo piezas confirmadas).",
+      "inicio": "2026-11-29T17:09:01",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/15b_Manifiesto_v3_Por_Pieza__20261129_170901.log",
+      "pid": 9025,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/15b_Manifiesto_v3_Por_Pieza__20261129_170901.ipynb",
+      "actualizado": "2026-11-29T17:09:46",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3/20261129_170901/15b_Manifiesto_v3_Por_Pieza_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 8,
+        "ejecutadas": 8,
+        "con_salida": 8,
+        "errores": 0,
+        "imagenes_incrustadas": 6,
+        "figuras_anexadas": 0,
+        "tablas_html": 7,
+        "valido": true
+      },
+      "metricas": {
+        "piezas": 296,
+        "bloques": 274,
+        "train_v3": 657,
+        "val_v3": 129,
+        "reservado": 283,
+        "test_hist_misma_pieza_train": 46,
+        "val_v3_en_train_de_C": 114
+      },
+      "fin": "2026-11-29T17:09:07",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T17:09:01"
+        },
+        {
+          "estado": "completado",
+          "fecha": "2026-11-29T17:09:07"
+        }
+      ]
+    },
+    {
+      "experimento": "16",
+      "run_id": "20261129_172136",
+      "tipo": "datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/16_Manifiesto_v3_Definitivo.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_definitivo/20261129_172136",
+      "checkpoints": [],
+      "notas": "Manifiesto v3 definitivo, regla B controlada; PZ0118 en cuarentena; integridad verificada · NO APTO: la revisión por pieza encontró 11 piezas de val que son la misma tela que train (bajo los umbrales) y 14 dudosas; solo 16 piezas de val limpias.",
+      "inicio": "2026-11-29T17:21:36",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/16_Manifiesto_v3_Definitivo__20261129_172136.log",
+      "pid": 9242,
+      "estado": "incompleto",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/16_Manifiesto_v3_Definitivo__20261129_172136.ipynb",
+      "actualizado": "2026-11-29T17:23:23",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_definitivo/20261129_172136/16_Manifiesto_v3_Definitivo_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 10,
+        "ejecutadas": 10,
+        "con_salida": 10,
+        "errores": 0,
+        "imagenes_incrustadas": 3,
+        "figuras_anexadas": 0,
+        "tablas_html": 5,
+        "valido": true
+      },
+      "metricas": {
+        "train_img": 730,
+        "val_img": 149,
+        "train_piezas": 211,
+        "val_piezas": 41,
+        "reservadas": 185,
+        "cuarentena": 5,
+        "integridad_ok": true
+      },
+      "fin": "2026-11-29T17:21:40",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T17:21:36"
+        },
+        {
+          "estado": "completado",
+          "fecha": "2026-11-29T17:21:40"
+        }
+      ]
+    },
+    {
+      "experimento": "17",
+      "run_id": "20261129_172756",
+      "tipo": "datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/17_Depuracion_Validacion_Revision.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/depuracion_validacion/20261129_172756",
+      "checkpoints": [],
+      "notas": "Material de revisión (opción A): transferencias, val limpias k=8, candidatas",
+      "inicio": "2026-11-29T17:27:56",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/17_Depuracion_Validacion_Revision__20261129_172756.log",
+      "pid": 9824,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/17_Depuracion_Validacion_Revision__20261129_172756.ipynb",
+      "actualizado": "2026-11-29T17:28:10",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/depuracion_validacion/20261129_172756/17_Depuracion_Validacion_Revision_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 3,
+        "ejecutadas": 3,
+        "con_salida": 3,
+        "errores": 0,
+        "imagenes_incrustadas": 0,
+        "figuras_anexadas": 0,
+        "tablas_html": 1,
+        "valido": true
+      },
+      "metricas": {
+        "transferidas": 25,
+        "val_limpias_a_revisar": 16,
+        "candidatas": 40
+      },
+      "fin": "2026-11-29T17:28:10",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T17:27:56"
+        }
+      ]
+    },
+    {
+      "experimento": "17",
+      "run_id": "20261129_172927",
+      "tipo": "datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/17_Depuracion_Validacion_Revision.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/depuracion_validacion/20261129_172927",
+      "checkpoints": [],
+      "notas": "Ronda 2 de candidatas (excluye las 40 de la ronda 1)",
+      "inicio": "2026-11-29T17:29:27",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/17_Depuracion_Validacion_Ronda2__20261129_172927.log",
+      "pid": 10245,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/17_Depuracion_Validacion_Ronda2__20261129_172927.ipynb",
+      "actualizado": "2026-11-29T17:29:39",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/depuracion_validacion/20261129_172927/17_Depuracion_Validacion_Revision_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 3,
+        "ejecutadas": 3,
+        "con_salida": 3,
+        "errores": 0,
+        "imagenes_incrustadas": 0,
+        "figuras_anexadas": 0,
+        "tablas_html": 1,
+        "valido": true
+      },
+      "metricas": {
+        "transferidas": 25,
+        "val_limpias_a_revisar": 16,
+        "candidatas": 27
+      },
+      "fin": "2026-11-29T17:29:39",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T17:29:27"
+        }
+      ]
+    },
+    {
+      "experimento": "18",
+      "run_id": "20261129_173215",
+      "tipo": "datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/18_Manifiesto_v3_1_Validacion_Depurada.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_1/20261129_173215",
+      "checkpoints": [],
+      "notas": "Validación depurada (opción A); pendiente revisión del usuario · ERROR: AssertionError: {'bloques_en_train_y_val': 0, 'piezas_en_train_y_val': 0, 'pares_E0_E2_cruzando': 0, 'pares_E3_cruzando (cualquier decisión)': 0, 'relaciones_misma_o_dudoso_revision_por_pieza_cruzando': 1, 'imagenes_test_hist_en_train_val': 0, 'piezas_test_hist_en_train_val': 0, 'pieza_conflicto_etiqueta_en_train_val': 0, 'piezas_con_mas_de_una_clase_en_train_val': 0}",
+      "inicio": "2026-11-29T17:32:15",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/18_Manifiesto_v3_1__20261129_173215.log",
+      "pid": 10539,
+      "estado": "fallido",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/18_Manifiesto_v3_1__20261129_173215__FALLIDO.ipynb",
+      "actualizado": "2026-11-29T17:32:16",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_1/20261129_173215/18_Manifiesto_v3_1_Validacion_Depurada__20261129_173215__FALLIDO.ipynb",
+      "verificacion": {
+        "celdas_codigo": 7,
+        "ejecutadas": 3,
+        "con_salida": 3,
+        "errores": 1,
+        "imagenes_incrustadas": 0,
+        "figuras_anexadas": 0,
+        "tablas_html": 1,
+        "valido": false
+      },
+      "metricas": {},
+      "fin": "2026-11-29T17:32:16",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T17:32:15"
+        }
+      ]
+    },
+    {
+      "experimento": "18",
+      "run_id": "20261129_194241",
+      "tipo": "datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/18_Manifiesto_v3_1_Validacion_Depurada.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_1/20261129_194241",
+      "checkpoints": [],
+      "notas": "Validación depurada (opción A) con corrección PZ0210; pendiente revisión del usuario · ERROR: AssertionError: {'bloques_en_train_y_val': 0, 'piezas_en_train_y_val': 0, 'pares_E0_E2_cruzando': 0, 'pares_E3_cruzando (cualquier decisión)': 0, 'relaciones_misma_o_dudoso_revision_por_pieza_cruzando': 1, 'imagenes_test_hist_en_train_val': 0, 'piezas_test_hist_en_train_val': 0, 'pieza_conflicto_etiqueta_en_train_val': 0, 'piezas_con_mas_de_una_clase_en_train_val': 0}",
+      "inicio": "2026-11-29T19:42:41",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/18_Manifiesto_v3_1__20261129_194241.log",
+      "pid": 11167,
+      "estado": "fallido",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/18_Manifiesto_v3_1__20261129_194241__FALLIDO.ipynb",
+      "actualizado": "2026-11-29T19:42:45",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_1/20261129_194241/18_Manifiesto_v3_1_Validacion_Depurada__20261129_194241__FALLIDO.ipynb",
+      "verificacion": {
+        "celdas_codigo": 7,
+        "ejecutadas": 3,
+        "con_salida": 3,
+        "errores": 1,
+        "imagenes_incrustadas": 0,
+        "figuras_anexadas": 0,
+        "tablas_html": 1,
+        "valido": false
+      },
+      "metricas": {},
+      "fin": "2026-11-29T19:42:45",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T19:42:41"
+        }
+      ]
+    },
+    {
+      "experimento": "18",
+      "run_id": "20261129_194301",
+      "tipo": "datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/18_Manifiesto_v3_1_Validacion_Depurada.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_1/20261129_194301",
+      "checkpoints": [],
+      "notas": "Validación depurada (opción A) con corrección PZ0210; pendiente revisión del usuario · ERROR: AssertionError: {'bloques_en_train_y_val': 0, 'piezas_en_train_y_val': 0, 'pares_E0_E2_cruzando': 0, 'pares_E3_cruzando (cualquier decisión)': 0, 'relaciones_misma_o_dudoso_revision_por_pieza_cruzando': 1, 'imagenes_test_hist_en_train_val': 0, 'piezas_test_hist_en_train_val': 0, 'pieza_conflicto_etiqueta_en_train_val': 0, 'piezas_con_mas_de_una_clase_en_train_val': 0}",
+      "inicio": "2026-11-29T19:43:01",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/18_Manifiesto_v3_1__20261129_194301.log",
+      "pid": 11251,
+      "estado": "fallido",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/18_Manifiesto_v3_1__20261129_194301__FALLIDO.ipynb",
+      "actualizado": "2026-11-29T19:43:03",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_1/20261129_194301/18_Manifiesto_v3_1_Validacion_Depurada__20261129_194301__FALLIDO.ipynb",
+      "verificacion": {
+        "celdas_codigo": 7,
+        "ejecutadas": 3,
+        "con_salida": 3,
+        "errores": 1,
+        "imagenes_incrustadas": 0,
+        "figuras_anexadas": 0,
+        "tablas_html": 1,
+        "valido": false
+      },
+      "metricas": {},
+      "fin": "2026-11-29T19:43:03",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T19:43:01"
+        }
+      ]
+    },
+    {
+      "experimento": "18",
+      "run_id": "20261129_194341",
+      "tipo": "datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/18_Manifiesto_v3_1_Validacion_Depurada.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_1/20261129_194341",
+      "checkpoints": [],
+      "notas": "Validación depurada (opción A) con corrección PZ0210; pendiente revisión del usuario · Integridad automática 0/0. PENDIENTE: el usuario debe verificar PZ0026, PZ0167, PZ0079 y PZ0240 y los 41 dudosos. Ejecuciones fallidas previas conservadas (PZ0210; CSV mal delimitado). · SUSTITUIDO por 20261129_195108 tras la revisión del usuario y la 18b.",
+      "inicio": "2026-11-29T19:43:41",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/18_Manifiesto_v3_1__20261129_194341.log",
+      "pid": 11400,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/18_Manifiesto_v3_1__20261129_194341.ipynb",
+      "actualizado": "2026-11-29T19:51:38",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_1/20261129_194341/18_Manifiesto_v3_1_Validacion_Depurada_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 7,
+        "ejecutadas": 7,
+        "con_salida": 7,
+        "errores": 0,
+        "imagenes_incrustadas": 3,
+        "figuras_anexadas": 0,
+        "tablas_html": 3,
+        "valido": true
+      },
+      "metricas": {
+        "train_img": 779,
+        "val_img": 100,
+        "val_piezas": 28,
+        "transferidas": 26,
+        "nuevas_val": 13,
+        "talin_val_piezas": 1,
+        "revision_usuario": "pendiente"
+      },
+      "fin": "2026-11-29T19:43:59",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T19:43:41"
+        },
+        {
+          "estado": "completado",
+          "fecha": "2026-11-29T19:43:59"
+        },
+        {
+          "estado": "completado",
+          "fecha": "2026-11-29T19:44:22"
+        }
+      ]
+    },
+    {
+      "experimento": "18",
+      "run_id": "20261129_195108",
+      "tipo": "datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/18_Manifiesto_v3_1_Validacion_Depurada.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_1/20261129_195108",
+      "checkpoints": [],
+      "notas": "v3.1 con decisiones del usuario (PZ0026, PZ0167, PZ0079, PZ0240) y de Claude 18b (PZ0273, PZ0063) → train · VERSIÓN VIGENTE: val 22 piezas/75 imágenes verificadas; apta solo para línea base exploratoria.",
+      "inicio": "2026-11-29T19:51:08",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/18_Manifiesto_v3_1__20261129_195108.log",
+      "pid": 12337,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/18_Manifiesto_v3_1__20261129_195108.ipynb",
+      "actualizado": "2026-11-29T19:51:38",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/manifiesto_v3_1/20261129_195108/18_Manifiesto_v3_1_Validacion_Depurada_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 7,
+        "ejecutadas": 7,
+        "con_salida": 7,
+        "errores": 0,
+        "imagenes_incrustadas": 3,
+        "figuras_anexadas": 0,
+        "tablas_html": 3,
+        "valido": true
+      },
+      "metricas": {
+        "train_img": 804,
+        "val_img": 75,
+        "val_piezas": 22,
+        "transferidas": 30,
+        "nuevas_val": 11,
+        "talin_val_piezas": 1,
+        "revision_usuario": "pendiente"
+      },
+      "fin": "2026-11-29T19:51:25",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T19:51:08"
+        },
+        {
+          "estado": "completado",
+          "fecha": "2026-11-29T19:51:25"
+        }
+      ]
+    },
+    {
+      "experimento": "18b",
+      "run_id": "20261129_194943",
+      "tipo": "revision",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/18b_Revision_Resolucion_Original.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/revision_resolucion_original/20261129_194943",
+      "checkpoints": [],
+      "notas": "Revisión a 244 px de 6 piezas de val",
+      "inicio": "2026-11-29T19:49:43",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/18b_Revision_Resolucion_Original__20261129_194943.log",
+      "pid": 11795,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/18b_Revision_Resolucion_Original__20261129_194943.ipynb",
+      "actualizado": "2026-11-29T19:50:15",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/revision_resolucion_original/20261129_194943/18b_Revision_Resolucion_Original_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 1,
+        "ejecutadas": 1,
+        "con_salida": 1,
+        "errores": 0,
+        "imagenes_incrustadas": 6,
+        "figuras_anexadas": 0,
+        "tablas_html": 0,
+        "valido": true
+      },
+      "metricas": {
+        "piezas_revisadas": 6
+      },
+      "fin": "2026-11-29T19:50:15",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T19:49:43"
+        }
+      ]
+    },
+    {
+      "experimento": "19",
+      "run_id": "20261129_195634_validacion",
+      "tipo": "validacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/19_Linea_Base_C_v3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/linea_base_c_v3/20261129_195634_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/linea_base_c_v3/20261129_195634_validacion"
+      ],
+      "notas": "Prueba de integración (4 act.) · ERROR: IndexError: tensors used as indices must be long, int, byte or bool tensors",
+      "inicio": "2026-11-29T19:56:35",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/19_Linea_Base_C_v3__20261129_195634_validacion.log",
+      "pid": 12499,
+      "estado": "fallido",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/19_Linea_Base_C_v3__20261129_195634_validacion__FALLIDO.ipynb",
+      "actualizado": "2026-11-29T19:57:04",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/linea_base_c_v3/20261129_195634_validacion/19_Linea_Base_C_v3__20261129_195634_validacion__FALLIDO.ipynb",
+      "verificacion": {
+        "celdas_codigo": 23,
+        "ejecutadas": 11,
+        "con_salida": 11,
+        "errores": 1,
+        "imagenes_incrustadas": 1,
+        "figuras_anexadas": 0,
+        "tablas_html": 2,
+        "valido": false
+      },
+      "metricas": {},
+      "fin": "2026-11-29T19:57:04",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T19:56:35"
+        }
+      ]
+    },
+    {
+      "experimento": "19",
+      "run_id": "20261129_195718_validacion",
+      "tipo": "validacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/19_Linea_Base_C_v3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/linea_base_c_v3/20261129_195718_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/linea_base_c_v3/20261129_195718_validacion"
+      ],
+      "notas": "Prueba de integración (4 act.), tras corregir idx_piloto float · ERROR: MergeError: Not allowed to merge between different levels. (2 levels on the left, 1 on the right)",
+      "inicio": "2026-11-29T19:57:19",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/19_Linea_Base_C_v3__20261129_195718_validacion.log",
+      "pid": 12630,
+      "estado": "fallido",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/19_Linea_Base_C_v3__20261129_195718_validacion__FALLIDO.ipynb",
+      "actualizado": "2026-11-29T20:06:26",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/linea_base_c_v3/20261129_195718_validacion/19_Linea_Base_C_v3__20261129_195718_validacion__FALLIDO.ipynb",
+      "verificacion": {
+        "celdas_codigo": 23,
+        "ejecutadas": 20,
+        "con_salida": 20,
+        "errores": 1,
+        "imagenes_incrustadas": 3,
+        "figuras_anexadas": 0,
+        "tablas_html": 8,
+        "valido": false
+      },
+      "metricas": {},
+      "fin": "2026-11-29T20:06:26",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T19:57:19"
+        }
+      ]
+    },
+    {
+      "experimento": "19",
+      "run_id": "20261129_200652_validacion",
+      "tipo": "validacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/19_Linea_Base_C_v3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/linea_base_c_v3/20261129_200652_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/linea_base_c_v3/20261129_200652_validacion"
+      ],
+      "notas": "Prueba de integración (4 act.)",
+      "inicio": "2026-11-29T20:06:53",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/19_Linea_Base_C_v3__20261129_200652_validacion.log",
+      "pid": 12769,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/19_Linea_Base_C_v3__20261129_200652_validacion.ipynb",
+      "actualizado": "2026-11-29T20:16:01",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/linea_base_c_v3/20261129_200652_validacion/19_Linea_Base_C_v3_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 23,
+        "ejecutadas": 23,
+        "con_salida": 23,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 11,
+        "valido": true
+      },
+      "metricas": {
+        "val_mejor": 0.1689738780260086,
+        "paso_mejor": 4
+      },
+      "fin": "2026-11-29T20:16:01",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T20:06:53"
+        }
+      ]
+    },
+    {
+      "experimento": "19",
+      "run_id": "20261129_201632",
+      "tipo": "entrenamiento",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/19_Linea_Base_C_v3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/linea_base_c_v3/20261129_201632",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/linea_base_c_v3/20261129_201632"
+      ],
+      "notas": "Línea base exploratoria C_v3 (600 act., hiperparámetros del 07, partición v3.1 congelada) · LÍNEA BASE C_v3 VIGENTE. Adaptador: lora/linea_base_c_v3/20261129_201632/mejor.",
+      "inicio": "2026-11-29T20:16:33",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/19_Linea_Base_C_v3__20261129_201632.log",
+      "pid": 12939,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/19_Linea_Base_C_v3__20261129_201632.ipynb",
+      "actualizado": "2026-11-29T21:36:45",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/linea_base_c_v3/20261129_201632/19_Linea_Base_C_v3_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 23,
+        "ejecutadas": 23,
+        "con_salida": 23,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 11,
+        "valido": true
+      },
+      "metricas": {
+        "val_eps_mejor": 0.16507,
+        "paso_mejor": 600,
+        "sens_val_%": 58.7,
+        "knn_hog_%": 34.3,
+        "diversidad_hog": 0.646
+      },
+      "fin": "2026-11-29T21:35:39",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-11-29T20:16:33"
+        },
+        {
+          "estado": "completado",
+          "fecha": "2026-11-29T21:35:39"
+        }
+      ]
+    },
+    {
+      "experimento": "20",
+      "run_id": "20261202_115043_validacion",
+      "tipo": "diagnostico",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/20_Diagnostico_Prompts_Estructurales_Cv3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/diagnostico_prompts_estructurales/20261202_115043_validacion",
+      "checkpoints": [],
+      "notas": "Prueba de integración (3 clases × 3 variantes × 2 semillas) · ERROR: AssertionError: C/sese_weor menciona un color: a few large angular figures spread far apart, each with radiating arms ending in hooks, zigzag and stepped outlines, small hooked ornaments scattered in the plain background between them",
+      "inicio": "2026-12-02T11:50:45",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/20_Diagnostico_Prompts_Estructurales_Cv3__20261202_115043_validacion.log",
+      "pid": 5753,
+      "estado": "fallido",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/20_Diagnostico_Prompts_Estructurales_Cv3__20261202_115043_validacion__FALLIDO.ipynb",
+      "actualizado": "2026-12-02T11:50:46",
+      "notebook_original": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/fallidos/20_Diagnostico_Prompts_Estructurales_Cv3__20261202_115043_validacion__FALLIDO.ipynb",
+      "verificacion": {
+        "celdas_codigo": 15,
+        "ejecutadas": 1,
+        "con_salida": 1,
+        "errores": 1,
+        "imagenes_incrustadas": 0,
+        "figuras_anexadas": 0,
+        "tablas_html": 0,
+        "valido": false
+      },
+      "metricas": {},
+      "fin": "2026-12-02T11:50:46",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T11:50:45"
+        }
+      ]
+    },
+    {
+      "experimento": "20",
+      "run_id": "20261202_115058_validacion",
+      "tipo": "diagnostico",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/20_Diagnostico_Prompts_Estructurales_Cv3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/diagnostico_prompts_estructurales/20261202_115058_validacion",
+      "checkpoints": [],
+      "notas": "Prueba de integración (3 clases × 3 variantes × 2 semillas), tras corregir la detección de colores por palabra completa · ERROR: TypeError: not enough arguments for format string",
+      "inicio": "2026-12-02T11:51:02",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/20_Diagnostico_Prompts_Estructurales_Cv3__20261202_115058_validacion.log",
+      "pid": 5781,
+      "estado": "fallido",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/20_Diagnostico_Prompts_Estructurales_Cv3__20261202_115058_validacion__FALLIDO.ipynb",
+      "actualizado": "2026-12-02T11:53:15",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/diagnostico_prompts_estructurales/20261202_115058_validacion/20_Diagnostico_Prompts_Estructurales_Cv3__20261202_115058_validacion__FALLIDO.ipynb",
+      "verificacion": {
+        "celdas_codigo": 15,
+        "ejecutadas": 14,
+        "con_salida": 14,
+        "errores": 1,
+        "imagenes_incrustadas": 11,
+        "figuras_anexadas": 0,
+        "tablas_html": 10,
+        "valido": false
+      },
+      "metricas": {
+        "knn_hog_geo_%": {
+          "A": 50.0,
+          "B": 50.0,
+          "C": 50.0,
+          "C_v3_nb19": 50.0
+        },
+        "knn_hog_fig_%": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0,
+          "C_v3_nb19": 0.0
+        },
+        "corr_geo_geo": {
+          "A": 0.519,
+          "B": 0.586,
+          "C": 0.608,
+          "C_v3_nb19": 0.515
+        },
+        "purpura_geo_%": {
+          "A": 50.18,
+          "B": 45.5,
+          "C": 42.41,
+          "C_v3_nb19": 50.18
+        },
+        "purpura_geo_real_train_%": 2.85,
+        "diversidad_hog_geo": {
+          "A": 0.46,
+          "B": 0.68,
+          "C": 0.58,
+          "C_v3_nb19": 0.46
+        },
+        "s_por_imagen": 3.44,
+        "repro_A_vs_nb19_dif_media": 2.57,
+        "criterio_auto_B": false,
+        "criterio_auto_C": false,
+        "imagenes": 18,
+        "evaluacion_humana": "pendiente (plantillas vacías)"
+      },
+      "fin": "2026-12-02T11:53:15",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T11:51:02"
+        }
+      ]
+    },
+    {
+      "experimento": "20",
+      "run_id": "20261202_115339_validacion",
+      "tipo": "diagnostico",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/20_Diagnostico_Prompts_Estructurales_Cv3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/diagnostico_prompts_estructurales/20261202_115339_validacion",
+      "checkpoints": [],
+      "notas": "Prueba de integración (3 clases × 3 variantes × 2 semillas), tras corregir el formato del resumen",
+      "inicio": "2026-12-02T11:53:41",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/20_Diagnostico_Prompts_Estructurales_Cv3__20261202_115339_validacion.log",
+      "pid": 5913,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/20_Diagnostico_Prompts_Estructurales_Cv3__20261202_115339_validacion.ipynb",
+      "actualizado": "2026-12-02T11:55:38",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/diagnostico_prompts_estructurales/20261202_115339_validacion/20_Diagnostico_Prompts_Estructurales_Cv3_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 15,
+        "ejecutadas": 15,
+        "con_salida": 15,
+        "errores": 0,
+        "imagenes_incrustadas": 11,
+        "figuras_anexadas": 0,
+        "tablas_html": 10,
+        "valido": true
+      },
+      "metricas": {
+        "knn_hog_geo_%": {
+          "A": 50.0,
+          "B": 50.0,
+          "C": 50.0,
+          "C_v3_nb19": 50.0
+        },
+        "knn_hog_fig_%": {
+          "A": 0.0,
+          "B": 0.0,
+          "C": 0.0,
+          "C_v3_nb19": 0.0
+        },
+        "corr_geo_geo": {
+          "A": 0.519,
+          "B": 0.586,
+          "C": 0.608,
+          "C_v3_nb19": 0.515
+        },
+        "purpura_geo_%": {
+          "A": 50.18,
+          "B": 45.5,
+          "C": 42.41,
+          "C_v3_nb19": 50.18
+        },
+        "purpura_geo_real_train_%": 2.85,
+        "diversidad_hog_geo": {
+          "A": 0.46,
+          "B": 0.68,
+          "C": 0.58,
+          "C_v3_nb19": 0.46
+        },
+        "s_por_imagen": 3.42,
+        "repro_A_vs_nb19_dif_media": 2.57,
+        "criterio_auto_B": false,
+        "criterio_auto_C": false,
+        "imagenes": 18,
+        "evaluacion_humana": "pendiente (plantillas vacías)"
+      },
+      "fin": "2026-12-02T11:55:38",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T11:53:41"
+        }
+      ]
+    },
+    {
+      "experimento": "20",
+      "run_id": "20261202_115539",
+      "tipo": "diagnostico",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/20_Diagnostico_Prompts_Estructurales_Cv3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/diagnostico_prompts_estructurales/20261202_115539",
+      "checkpoints": [],
+      "notas": "Diagnóstico de prompts estructurales A/B/C sobre C_v3 (105 imágenes, solo inferencia; evaluación humana pendiente)",
+      "inicio": "2026-12-02T11:55:39",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/20_Diagnostico_Prompts_Estructurales_Cv3__20261202_115539.log",
+      "pid": 6021,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/20_Diagnostico_Prompts_Estructurales_Cv3__20261202_115539.ipynb",
+      "actualizado": "2026-12-02T12:03:53",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/diagnostico_prompts_estructurales/20261202_115539/20_Diagnostico_Prompts_Estructurales_Cv3_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 15,
+        "ejecutadas": 15,
+        "con_salida": 15,
+        "errores": 0,
+        "imagenes_incrustadas": 19,
+        "figuras_anexadas": 0,
+        "tablas_html": 10,
+        "valido": true
+      },
+      "metricas": {
+        "knn_hog_geo_%": {
+          "A": 25.0,
+          "B": 30.0,
+          "C": 25.0,
+          "C_v3_nb19": 25.0
+        },
+        "knn_hog_fig_%": {
+          "A": 40.0,
+          "B": 26.67,
+          "C": 33.33,
+          "C_v3_nb19": 40.0
+        },
+        "corr_geo_geo": {
+          "A": 0.591,
+          "B": 0.567,
+          "C": 0.638,
+          "C_v3_nb19": 0.591
+        },
+        "purpura_geo_%": {
+          "A": 33.43,
+          "B": 34.82,
+          "C": 28.8,
+          "C_v3_nb19": 33.47
+        },
+        "purpura_geo_real_train_%": 6.06,
+        "diversidad_hog_geo": {
+          "A": 0.57,
+          "B": 0.64,
+          "C": 0.6,
+          "C_v3_nb19": 0.57
+        },
+        "s_por_imagen": 3.56,
+        "repro_A_vs_nb19_dif_media": 1.8,
+        "criterio_auto_B": false,
+        "criterio_auto_C": false,
+        "imagenes": 105,
+        "evaluacion_humana": "pendiente (plantillas vacías)"
+      },
+      "fin": "2026-12-02T12:03:53",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T11:55:39"
+        }
+      ]
+    },
+    {
+      "experimento": "21",
+      "run_id": "20261202_193504_validacion",
+      "tipo": "validacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21_Entrenamiento_Captions_Estructurales.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp21_entrenamiento_captions/20261202_193504_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/exp21_captions_estructurales/20261202_193504_validacion"
+      ],
+      "notas": "Prueba de integración (4 act.) del exp. 21 con captions v5 · ERROR: IndexError: list index out of range",
+      "inicio": "2026-12-02T19:35:05",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21_Entrenamiento_Captions_Estructurales__20261202_193504_validacion.log",
+      "pid": 14827,
+      "estado": "fallido",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21_Entrenamiento_Captions_Estructurales__20261202_193504_validacion__FALLIDO.ipynb",
+      "actualizado": "2026-12-02T19:45:41",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp21_entrenamiento_captions/20261202_193504_validacion/21_Entrenamiento_Captions_Estructurales__20261202_193504_validacion__FALLIDO.ipynb",
+      "verificacion": {
+        "celdas_codigo": 26,
+        "ejecutadas": 23,
+        "con_salida": 23,
+        "errores": 1,
+        "imagenes_incrustadas": 11,
+        "figuras_anexadas": 0,
+        "tablas_html": 11,
+        "valido": false
+      },
+      "metricas": {},
+      "fin": "2026-12-02T19:45:41",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T19:35:05"
+        }
+      ]
+    },
+    {
+      "experimento": "21",
+      "run_id": "20261202_194615_validacion",
+      "tipo": "validacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21_Entrenamiento_Captions_Estructurales.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp21_entrenamiento_captions/20261202_194615_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/exp21_captions_estructurales/20261202_194615_validacion"
+      ],
+      "notas": "Prueba de integración (4 act.) del exp. 21 con captions v5",
+      "inicio": "2026-12-02T19:46:16",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21_Entrenamiento_Captions_Estructurales__20261202_194615_validacion.log",
+      "pid": 15091,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21_Entrenamiento_Captions_Estructurales__20261202_194615_validacion.ipynb",
+      "actualizado": "2026-12-02T19:56:46",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp21_entrenamiento_captions/20261202_194615_validacion/21_Entrenamiento_Captions_Estructurales_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 26,
+        "ejecutadas": 26,
+        "con_salida": 26,
+        "errores": 0,
+        "imagenes_incrustadas": 12,
+        "figuras_anexadas": 0,
+        "tablas_html": 12,
+        "valido": true
+      },
+      "metricas": {
+        "val_mejor_P_A": 0.16896933317184448,
+        "paso_mejor": 4,
+        "paso_final": 4,
+        "knn_geo_P_A_C_v3": 25.0,
+        "knn_geo_P_A_E21": 50.0,
+        "knn_geo_P_E21_C_v3": 50.0,
+        "knn_geo_P_E21_E21": 25.0,
+        "corr_geo_P_A_C_v3": 0.571,
+        "corr_geo_P_A_E21": 0.431,
+        "corr_geo_P_E21_C_v3": 0.638,
+        "corr_geo_P_E21_E21": 0.401,
+        "evaluacion_humana": "pendiente"
+      },
+      "fin": "2026-12-02T19:56:46",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T19:46:16"
+        }
+      ]
+    },
+    {
+      "experimento": "21",
+      "run_id": "20261202_195715",
+      "tipo": "entrenamiento",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21_Entrenamiento_Captions_Estructurales.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp21_entrenamiento_captions/20261202_195715",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/exp21_captions_estructurales/20261202_195715"
+      ],
+      "notas": "Exp. 21 exploratorio: C_v3 con captions estructurales v5 (SHA adc48fe3…); 600 act.; única variable: texto de train. Autorizado por el usuario 2026-12-02. · CERRADO 2026-12-02: E21 no mejoró claramente las 4 geométricas; val ε-MSE prácticamente idéntica (0,16511 frente a 0,16507); la sensibilidad no aumentó (54,7 % frente a 58,7 %); persiste el sesgo púrpura; las figurativas se conservan; sin copias detectables. C_v3 sigue como línea base; E21 queda como exploratorio. Evaluación ciega pendiente. Ver exp21_analisis/20261202_213821/CIERRE_EXPERIMENTO_21.md",
+      "inicio": "2026-12-02T19:57:16",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21_Entrenamiento_Captions_Estructurales__20261202_195715.log",
+      "pid": 15338,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21_Entrenamiento_Captions_Estructurales__20261202_195715.ipynb",
+      "actualizado": "2026-12-02T22:13:30",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp21_entrenamiento_captions/20261202_195715/21_Entrenamiento_Captions_Estructurales_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 26,
+        "ejecutadas": 26,
+        "con_salida": 26,
+        "errores": 0,
+        "imagenes_incrustadas": 12,
+        "figuras_anexadas": 0,
+        "tablas_html": 12,
+        "valido": true
+      },
+      "metricas": {
+        "val_mejor_P_A": 0.16510872542858124,
+        "paso_mejor": 600,
+        "paso_final": 600,
+        "knn_geo_P_A_C_v3": 25.0,
+        "knn_geo_P_A_E21": 27.5,
+        "knn_geo_P_E21_C_v3": 35.0,
+        "knn_geo_P_E21_E21": 22.5,
+        "corr_geo_P_A_C_v3": 0.582,
+        "corr_geo_P_A_E21": 0.607,
+        "corr_geo_P_E21_C_v3": 0.58,
+        "corr_geo_P_E21_E21": 0.581,
+        "evaluacion_humana": "pendiente"
+      },
+      "fin": "2026-12-02T21:38:03",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T19:57:16"
+        },
+        {
+          "estado": "completado",
+          "fecha": "2026-12-02T21:38:03"
+        }
+      ]
+    },
+    {
+      "experimento": "21a",
+      "run_id": "20261202_120843",
+      "tipo": "diagnostico",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21a_Auditoria_Estructural_Train.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/auditoria_captions_estructurales/20261202_120843",
+      "checkpoints": [],
+      "notas": "Auditoría estructural de train v3.1 (piezas, paletas, descriptores, hojas de contacto) para captions del exp. 21 · INTERRUMPIDA (proceso inexistente); notebook parcial conservado",
+      "inicio": "2026-12-02T12:08:43",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21a_Auditoria_Estructural_Train__20261202_120843.log",
+      "pid": 6481,
+      "estado": "incompleto",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/en_curso/21a_Auditoria_Estructural_Train__20261202_120843__EN_CURSO.ipynb",
+      "actualizado": "2026-12-02T19:20:30",
+      "verificacion": null,
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T12:08:43"
+        }
+      ]
+    },
+    {
+      "experimento": "21a",
+      "run_id": "20261202_120850_validacion",
+      "tipo": "diagnostico",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21a_Auditoria_Estructural_Train.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/auditoria_captions_estructurales/20261202_120850_validacion",
+      "checkpoints": [],
+      "notas": "Prueba de integración (1 pieza por clase geométrica)",
+      "inicio": "2026-12-02T12:08:52",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21a_Auditoria_Estructural_Train__20261202_120850_validacion.log",
+      "pid": 6495,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21a_Auditoria_Estructural_Train__20261202_120850_validacion.ipynb",
+      "actualizado": "2026-12-02T12:08:59",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/auditoria_captions_estructurales/20261202_120850_validacion/21a_Auditoria_Estructural_Train_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 8,
+        "ejecutadas": 8,
+        "con_salida": 8,
+        "errores": 0,
+        "imagenes_incrustadas": 7,
+        "figuras_anexadas": 0,
+        "tablas_html": 4,
+        "valido": true
+      },
+      "metricas": {
+        "geo_piezas": 4,
+        "geo_imagenes": 29,
+        "piezas_desproporcionadas": 4,
+        "talin_top1_%": 100.0,
+        "purpura_real_train_%": 6.95,
+        "hojas_contacto": 4
+      },
+      "fin": "2026-12-02T12:08:59",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T12:08:52"
+        }
+      ]
+    },
+    {
+      "experimento": "21a",
+      "run_id": "20261202_120906",
+      "tipo": "diagnostico",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21a_Auditoria_Estructural_Train.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/auditoria_captions_estructurales/20261202_120906",
+      "checkpoints": [],
+      "notas": "Auditoría estructural de train v3.1 (piezas, paletas, descriptores, hojas de contacto) para captions del exp. 21",
+      "inicio": "2026-12-02T12:09:06",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21a_Auditoria_Estructural_Train__20261202_120906.log",
+      "pid": 6591,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21a_Auditoria_Estructural_Train__20261202_120906.ipynb",
+      "actualizado": "2026-12-02T12:09:52",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/auditoria_captions_estructurales/20261202_120906/21a_Auditoria_Estructural_Train_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 8,
+        "ejecutadas": 8,
+        "con_salida": 8,
+        "errores": 0,
+        "imagenes_incrustadas": 20,
+        "figuras_anexadas": 0,
+        "tablas_html": 5,
+        "valido": true
+      },
+      "metricas": {
+        "geo_piezas": 129,
+        "geo_imagenes": 456,
+        "piezas_desproporcionadas": 14,
+        "talin_top1_%": 20.2,
+        "purpura_real_train_%": 4.37,
+        "hojas_contacto": 17
+      },
+      "fin": "2026-12-02T12:09:52",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T12:09:06"
+        }
+      ]
+    },
+    {
+      "experimento": "21b",
+      "run_id": "20261202_121750_validacion",
+      "tipo": "preparacion_datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21b_Captions_Estructurales.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales/20261202_121750_validacion",
+      "checkpoints": [],
+      "notas": "Prueba de integración (1 pieza por clase geométrica)",
+      "inicio": "2026-12-02T12:17:53",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21b_Captions_Estructurales__20261202_121750_validacion.log",
+      "pid": 7276,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21b_Captions_Estructurales__20261202_121750_validacion.ipynb",
+      "actualizado": "2026-12-02T12:17:58",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales/20261202_121750_validacion/21b_Captions_Estructurales_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 12,
+        "ejecutadas": 12,
+        "con_salida": 11,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 8,
+        "valido": true
+      },
+      "metricas": {
+        "imagenes_captionadas": 38,
+        "geo_imagenes": 29,
+        "geo_piezas": 4,
+        "excepciones_por_imagen": 0,
+        "captions_distintos": 7,
+        "tokens_max": 51,
+        "conf_baja_imagenes": 0,
+        "fotos_a_revisar": 3,
+        "verificado_humano": "no",
+        "listo_para_entrenar": "pendiente de revisión humana y autorización"
+      },
+      "fin": "2026-12-02T12:17:58",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T12:17:53"
+        }
+      ]
+    },
+    {
+      "experimento": "21b",
+      "run_id": "20261202_121812",
+      "tipo": "preparacion_datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21b_Captions_Estructurales.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales/20261202_121812",
+      "checkpoints": [],
+      "notas": "Captions estructurales v1 del exp. 21 (propuestos por Claude, no verificados), control de calidad, prompts de evaluación congelados y diseño del entrenamiento · ERROR: AssertionError: La anotación tiene errores: corrígelos en captions_exp21/ y vuelve a ejecutar",
+      "inicio": "2026-12-02T12:18:12",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21b_Captions_Estructurales__20261202_121812.log",
+      "pid": 7351,
+      "estado": "fallido",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21b_Captions_Estructurales__20261202_121812__FALLIDO.ipynb",
+      "actualizado": "2026-12-02T12:18:13",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales/20261202_121812/21b_Captions_Estructurales__20261202_121812__FALLIDO.ipynb",
+      "verificacion": {
+        "celdas_codigo": 12,
+        "ejecutadas": 3,
+        "con_salida": 3,
+        "errores": 1,
+        "imagenes_incrustadas": 0,
+        "figuras_anexadas": 0,
+        "tablas_html": 0,
+        "valido": false
+      },
+      "metricas": {},
+      "fin": "2026-12-02T12:18:13",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T12:18:12"
+        }
+      ]
+    },
+    {
+      "experimento": "21b",
+      "run_id": "20261202_121830",
+      "tipo": "preparacion_datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21b_Captions_Estructurales.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales/20261202_121830",
+      "checkpoints": [],
+      "notas": "Captions estructurales v1 del exp. 21 (propuestos por Claude, no verificados), tras corregir 4 ids cortos mal leídos; control de calidad, prompts de evaluación congelados y diseño del entrenamiento",
+      "inicio": "2026-12-02T12:18:30",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21b_Captions_Estructurales__20261202_121830.log",
+      "pid": 7439,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21b_Captions_Estructurales__20261202_121830.ipynb",
+      "actualizado": "2026-12-02T12:19:18",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales/20261202_121830/21b_Captions_Estructurales_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 12,
+        "ejecutadas": 12,
+        "con_salida": 12,
+        "errores": 0,
+        "imagenes_incrustadas": 23,
+        "figuras_anexadas": 0,
+        "tablas_html": 9,
+        "valido": true
+      },
+      "metricas": {
+        "imagenes_captionadas": 804,
+        "geo_imagenes": 456,
+        "geo_piezas": 129,
+        "excepciones_por_imagen": 28,
+        "captions_distintos": 71,
+        "tokens_max": 57,
+        "conf_baja_imagenes": 29,
+        "fotos_a_revisar": 39,
+        "verificado_humano": "no",
+        "listo_para_entrenar": "pendiente de revisión humana y autorización"
+      },
+      "fin": "2026-12-02T12:19:18",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T12:18:30"
+        }
+      ]
+    },
+    {
+      "experimento": "21c",
+      "run_id": "20261202_122223_validacion",
+      "tipo": "preparacion_datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21c_Revision_Dirigida_Captions.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/revision_captions/20261202_122223_validacion",
+      "checkpoints": [],
+      "notas": "Prueba de integración",
+      "inicio": "2026-12-02T12:22:26",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21c_Revision_Dirigida_Captions__20261202_122223_validacion.log",
+      "pid": 7607,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21c_Revision_Dirigida_Captions__20261202_122223_validacion.ipynb",
+      "actualizado": "2026-12-02T12:22:30",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/revision_captions/20261202_122223_validacion/21c_Revision_Dirigida_Captions_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 4,
+        "ejecutadas": 4,
+        "con_salida": 4,
+        "errores": 0,
+        "imagenes_incrustadas": 3,
+        "figuras_anexadas": 0,
+        "tablas_html": 1,
+        "valido": true
+      },
+      "metricas": {
+        "baja_confianza": 0,
+        "marcadas": 2,
+        "hojas": 3,
+        "solapadas_A_y_B": 0
+      },
+      "fin": "2026-12-02T12:22:30",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T12:22:26"
+        }
+      ]
+    },
+    {
+      "experimento": "21c",
+      "run_id": "20261202_122231",
+      "tipo": "preparacion_datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21c_Revision_Dirigida_Captions.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/revision_captions/20261202_122231",
+      "checkpoints": [],
+      "notas": "Hojas de revisión dirigida de captions v1 (baja confianza, marcadas, detalle por pieza, soporte talin)",
+      "inicio": "2026-12-02T12:22:31",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21c_Revision_Dirigida_Captions__20261202_122231.log",
+      "pid": 7649,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21c_Revision_Dirigida_Captions__20261202_122231.ipynb",
+      "actualizado": "2026-12-02T12:23:20",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/revision_captions/20261202_122231/21c_Revision_Dirigida_Captions_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 4,
+        "ejecutadas": 4,
+        "con_salida": 4,
+        "errores": 0,
+        "imagenes_incrustadas": 25,
+        "figuras_anexadas": 0,
+        "tablas_html": 1,
+        "valido": true
+      },
+      "metricas": {
+        "baja_confianza": 29,
+        "marcadas": 39,
+        "hojas": 25,
+        "solapadas_A_y_B": 2
+      },
+      "fin": "2026-12-02T12:23:20",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T12:22:31"
+        }
+      ]
+    },
+    {
+      "experimento": "21d",
+      "run_id": "20261202_123138_validacion",
+      "tipo": "preparacion_datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21d_Captions_v2_Revision_y_Protocolo.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales_v2/20261202_123138_validacion",
+      "checkpoints": [],
+      "notas": "Prueba de integración",
+      "inicio": "2026-12-02T12:31:42",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21d_Captions_v2_Revision_y_Protocolo__20261202_123138_validacion.log",
+      "pid": 8877,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21d_Captions_v2_Revision_y_Protocolo__20261202_123138_validacion.ipynb",
+      "actualizado": "2026-12-02T12:31:48",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales_v2/20261202_123138_validacion/21d_Captions_v2_Revision_y_Protocolo_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 12,
+        "ejecutadas": 12,
+        "con_salida": 12,
+        "errores": 0,
+        "imagenes_incrustadas": 2,
+        "figuras_anexadas": 0,
+        "tablas_html": 6,
+        "valido": true
+      },
+      "metricas": {
+        "imagenes": 40,
+        "captions_distintos": 11,
+        "imagenes_con_caption_cambiado_vs_v1": 29,
+        "filas_anotacion_cambiadas": 22,
+        "excepciones_por_imagen": 2,
+        "ambiguas": 5,
+        "no_identificables": 2,
+        "a_revisar_por_usuario": 11,
+        "tokens_max": 59,
+        "talin_piezas_respaldan": "1/1",
+        "verificado_humano": "no",
+        "listo_para_entrenar": "pendiente de autorización"
+      },
+      "fin": "2026-12-02T12:31:48",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T12:31:42"
+        }
+      ]
+    },
+    {
+      "experimento": "21d",
+      "run_id": "20261202_123156",
+      "tipo": "preparacion_datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21d_Captions_v2_Revision_y_Protocolo.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales_v2/20261202_123156",
+      "checkpoints": [],
+      "notas": "Captions v2 (revisión dirigida de Claude, no verificados), plantilla de revisión humana, prompts de evaluación v2 congelados y protocolo de comparación con C_v3",
+      "inicio": "2026-12-02T12:31:56",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21d_Captions_v2_Revision_y_Protocolo__20261202_123156.log",
+      "pid": 8951,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21d_Captions_v2_Revision_y_Protocolo__20261202_123156.ipynb",
+      "actualizado": "2026-12-02T12:32:10",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales_v2/20261202_123156/21d_Captions_v2_Revision_y_Protocolo_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 12,
+        "ejecutadas": 12,
+        "con_salida": 12,
+        "errores": 0,
+        "imagenes_incrustadas": 2,
+        "figuras_anexadas": 0,
+        "tablas_html": 6,
+        "valido": true
+      },
+      "metricas": {
+        "imagenes": 804,
+        "captions_distintos": 79,
+        "imagenes_con_caption_cambiado_vs_v1": 162,
+        "filas_anotacion_cambiadas": 22,
+        "excepciones_por_imagen": 38,
+        "ambiguas": 18,
+        "no_identificables": 4,
+        "a_revisar_por_usuario": 105,
+        "tokens_max": 59,
+        "talin_piezas_respaldan": "23/24",
+        "verificado_humano": "no",
+        "listo_para_entrenar": "pendiente de autorización"
+      },
+      "fin": "2026-12-02T12:32:10",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T12:31:56"
+        }
+      ]
+    },
+    {
+      "experimento": "21e",
+      "run_id": "20261202_181407",
+      "tipo": "preparacion_datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21e_Captions_v3_Provisionales.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales_v3/20261202_181407",
+      "checkpoints": [],
+      "notas": "Captions v3 PROVISIONALES: v2 + reglas acordadas (sin defectos fotográficos; no identificables conservadoras) + propuestas de IA (ChatGPT) sin confirmar; hoja de confirmación de 18 filas. Sin entrenamiento.",
+      "inicio": "2026-12-02T18:14:07",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21e_Captions_v3_Provisionales__20261202_181407.log",
+      "pid": 12248,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21e_Captions_v3_Provisionales__20261202_181407.ipynb",
+      "actualizado": "2026-12-02T18:14:18",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales_v3/20261202_181407/21e_Captions_v3_Provisionales_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 14,
+        "ejecutadas": 14,
+        "con_salida": 14,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 11,
+        "valido": true
+      },
+      "metricas": {
+        "imagenes": 804,
+        "captions_distintos": 78,
+        "imagenes_cambiadas_vs_v2": 57,
+        "propuestas_aplicadas": "105/105",
+        "conflictos": 0,
+        "pendientes_confirmacion": 18,
+        "extension_por_pieza": 9,
+        "tokens_max": 59,
+        "defectos_fotograficos": 0,
+        "verificado_humano": "no",
+        "listo_para_entrenar": "pendiente de confirmación y autorización"
+      },
+      "fin": "2026-12-02T18:14:18",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T18:14:07"
+        }
+      ]
+    },
+    {
+      "experimento": "21f",
+      "run_id": "20261202_191541",
+      "tipo": "preparacion_datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21f_Captions_v4_Criterios_K1_K5.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales_v4/20261202_191541",
+      "checkpoints": [],
+      "notas": "Captions v4 PROVISIONALES: v3 + criterios K1 (regla) y K2/K3/K5 (decisiones de Claude) del usuario; tabla de 18 decisiones y mosaicos K1-K5. Sin entrenamiento.",
+      "inicio": "2026-12-02T19:15:41",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21f_Captions_v4_Criterios_K1_K5__20261202_191541.log",
+      "pid": 14231,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21f_Captions_v4_Criterios_K1_K5__20261202_191541.ipynb",
+      "actualizado": "2026-12-02T19:15:58",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales_v4/20261202_191541/21f_Captions_v4_Criterios_K1_K5_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 13,
+        "ejecutadas": 13,
+        "con_salida": 13,
+        "errores": 0,
+        "imagenes_incrustadas": 8,
+        "figuras_anexadas": 0,
+        "tablas_html": 6,
+        "valido": true
+      },
+      "metricas": {
+        "imagenes": 804,
+        "captions_distintos": 80,
+        "imagenes_cambiadas_vs_v3": 61,
+        "imagenes_cambiadas_vs_v2": 109,
+        "decisiones_18_iguales_a_ia": 14,
+        "conflictos": 0,
+        "tokens_max": 59,
+        "verificado_humano": "no",
+        "listo_para_entrenar": "pendiente de confirmación y autorización"
+      },
+      "fin": "2026-12-02T19:15:58",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T19:15:41"
+        }
+      ]
+    },
+    {
+      "experimento": "21g",
+      "run_id": "20261202_193432",
+      "tipo": "preparacion_datos",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21g_Captions_v5_Verificacion_Final.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales_v5/20261202_193432",
+      "checkpoints": [],
+      "notas": "Captions v5: v4 sin expresiones de encuadre (a close-up of / distant view); criterios K1–K5 y 18 decisiones aprobados provisionalmente por el usuario; verificación final antes del exp. 21.",
+      "inicio": "2026-12-02T19:34:32",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21g_Captions_v5_Verificacion_Final__20261202_193432.log",
+      "pid": 14661,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21g_Captions_v5_Verificacion_Final__20261202_193432.ipynb",
+      "actualizado": "2026-12-02T19:34:38",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/captions_estructurales_v5/20261202_193432/21g_Captions_v5_Verificacion_Final_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 8,
+        "ejecutadas": 8,
+        "con_salida": 8,
+        "errores": 0,
+        "imagenes_incrustadas": 1,
+        "figuras_anexadas": 0,
+        "tablas_html": 4,
+        "valido": true
+      },
+      "metricas": {
+        "imagenes": 804,
+        "captions_distintos": 80,
+        "imagenes_cambiadas_vs_v4": 24,
+        "tokens_max": 59,
+        "encuadre": 0,
+        "defectos_fotograficos": 0,
+        "colores": 0,
+        "verificado_humano": "no",
+        "listo_para_entrenar": "sí (autorizado; falta la comprobación de hiperparámetros en seco)"
+      },
+      "fin": "2026-12-02T19:34:38",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T19:34:32"
+        }
+      ]
+    },
+    {
+      "experimento": "21h",
+      "run_id": "20261202_213821",
+      "tipo": "evaluacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21h_Analisis_Exp21_vs_Cv3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp21_analisis/20261202_213821",
+      "checkpoints": [],
+      "notas": "Análisis exp. 21 (RUN 20261202_195715) frente a C_v3: comparación visual, galerías, sensibilidad, kNN-HOG, diversidad, similitud geo-geo, púrpura, memorización; plantillas ciegas vacías. · CERRADO 2026-12-02: E21 no mejoró claramente las 4 geométricas; val ε-MSE prácticamente idéntica (0,16511 frente a 0,16507); la sensibilidad no aumentó (54,7 % frente a 58,7 %); persiste el sesgo púrpura; las figurativas se conservan; sin copias detectables. C_v3 sigue como línea base; E21 queda como exploratorio. Evaluación ciega pendiente. Ver exp21_analisis/20261202_213821/CIERRE_EXPERIMENTO_21.md",
+      "inicio": "2026-12-02T21:38:21",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21h_Analisis_Exp21_vs_Cv3__20261202_213821.log",
+      "pid": 15845,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21h_Analisis_Exp21_vs_Cv3__20261202_213821.ipynb",
+      "actualizado": "2026-12-02T22:13:30",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp21_analisis/20261202_213821/21h_Analisis_Exp21_vs_Cv3_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 12,
+        "ejecutadas": 12,
+        "con_salida": 12,
+        "errores": 0,
+        "imagenes_incrustadas": 24,
+        "figuras_anexadas": 0,
+        "tablas_html": 11,
+        "valido": true
+      },
+      "metricas": {
+        "knn_hog_geo_P_A_C_v3": 25.0,
+        "knn_hog_geo_P_A_E21": 27.5,
+        "knn_hog_fig_P_A_C_v3": 46.7,
+        "knn_hog_fig_P_A_E21": 53.3,
+        "corr_geo_geo_P_A_C_v3": 0.582,
+        "corr_geo_geo_P_A_E21": 0.607,
+        "diversidad_hog_geo_C_v3": 0.583,
+        "diversidad_hog_geo_E21": 0.615,
+        "purpura_geo_C_v3_%": 32.5,
+        "purpura_geo_E21_%": 35.3,
+        "purpura_geo_real_%": 6.1,
+        "val_paso_600_C_v3": 0.16507,
+        "val_paso_600_E21": 0.16511,
+        "paso_mejor_E21": 600,
+        "memorizacion_sobre_umbral": 0,
+        "evaluacion_humana": "pendiente (plantillas vacías)"
+      },
+      "fin": "2026-12-02T21:39:32",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T21:38:21"
+        },
+        {
+          "estado": "completado",
+          "fecha": "2026-12-02T21:39:32"
+        }
+      ]
+    },
+    {
+      "experimento": "21i",
+      "run_id": "20261202_222327",
+      "tipo": "evaluacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/21i_Evaluacion_Ciega_Exp21.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp21_evaluacion_ciega/20261202_222327",
+      "checkpoints": [],
+      "notas": "Material de evaluación ciega corregido (ids únicos) de las 140 imágenes C_v3 frente a E21 (P_A); sustituye al del 21h (ids duplicados). Clave no mostrada.",
+      "inicio": "2026-12-02T22:23:27",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/21i_Evaluacion_Ciega_Exp21__20261202_222327.log",
+      "pid": 16778,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/21i_Evaluacion_Ciega_Exp21__20261202_222327.ipynb",
+      "actualizado": "2026-12-02T22:23:52",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp21_evaluacion_ciega/20261202_222327/21i_Evaluacion_Ciega_Exp21_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 3,
+        "ejecutadas": 3,
+        "con_salida": 3,
+        "errores": 0,
+        "imagenes_incrustadas": 7,
+        "figuras_anexadas": 0,
+        "tablas_html": 0,
+        "valido": true
+      },
+      "metricas": {
+        "imagenes_a_evaluar": 140,
+        "por_clase_y_modelo": 10,
+        "clave_mostrada": false,
+        "material_anterior": "sustituido (ids duplicados)"
+      },
+      "fin": "2026-12-02T22:23:52",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T22:23:27"
+        }
+      ]
+    },
+    {
+      "experimento": "22",
+      "run_id": "20261208_204216_validacion",
+      "tipo": "validacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/22_Muestreo_Equilibrado_Por_Pieza.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp22_muestreo_pieza/20261208_204216_validacion",
+      "checkpoints": [],
+      "notas": "E22 fase B: validación de integración (4 actualizaciones)",
+      "inicio": "2026-12-08T20:42:17",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/22_Muestreo_Equilibrado_Por_Pieza__20261208_204216_validacion.log",
+      "pid": 4064,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/22_Muestreo_Equilibrado_Por_Pieza__20261208_204216_validacion.ipynb",
+      "actualizado": "2026-12-08T20:51:43",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp22_muestreo_pieza/20261208_204216_validacion/22_Muestreo_Equilibrado_Por_Pieza_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 24,
+        "ejecutadas": 24,
+        "con_salida": 24,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 12,
+        "valido": true
+      },
+      "metricas": {
+        "val_mejor": 0.16902987658977509,
+        "paso_mejor": 4,
+        "calendario": "E22_a05",
+        "equivalencia_cumple": true
+      },
+      "fin": "2026-12-08T20:51:43",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-08T20:42:17"
+        }
+      ]
+    },
+    {
+      "experimento": "22",
+      "run_id": "20261208_205159_equivalencia_cv3",
+      "tipo": "validacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/22_Muestreo_Equilibrado_Por_Pieza.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp22_muestreo_pieza/20261208_205159_equivalencia_cv3",
+      "checkpoints": [],
+      "notas": "E22 fase C1: equivalencia con C_v3 (calendario C_v3, 55 actualizaciones)",
+      "inicio": "2026-12-08T20:51:59",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/22_Muestreo_Equilibrado_Por_Pieza__20261208_205159_equivalencia_cv3.log",
+      "pid": 4200,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/22_Muestreo_Equilibrado_Por_Pieza__20261208_205159_equivalencia_cv3.ipynb",
+      "actualizado": "2026-12-08T21:01:01",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp22_muestreo_pieza/20261208_205159_equivalencia_cv3/22_Muestreo_Equilibrado_Por_Pieza_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 24,
+        "ejecutadas": 24,
+        "con_salida": 24,
+        "errores": 0,
+        "imagenes_incrustadas": 2,
+        "figuras_anexadas": 0,
+        "tablas_html": 3,
+        "valido": true
+      },
+      "metricas": {
+        "modo": "equivalencia_cv3",
+        "calendario": "C_v3",
+        "micro_pasos_registrados": 220,
+        "reproduccion_aug_fiel": true,
+        "color_aplicado_%": 79.1,
+        "cumple_todo": true,
+        "perdidas_vs_C_v3_cumple": true
+      },
+      "fin": "2026-12-08T21:01:01",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-08T20:51:59"
+        }
+      ]
+    },
+    {
+      "experimento": "22",
+      "run_id": "20261208_205159_equivalencia_e22",
+      "tipo": "validacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/22_Muestreo_Equilibrado_Por_Pieza.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp22_muestreo_pieza/20261208_205159_equivalencia_e22",
+      "checkpoints": [],
+      "notas": "E22 fase C2: equivalencia del RNG con calendario E22 (55 actualizaciones) · ERROR: resumen.json declara estado=equivalencia_no_superada",
+      "inicio": "2026-12-08T21:01:03",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/22_Muestreo_Equilibrado_Por_Pieza__20261208_205159_equivalencia_e22.log",
+      "pid": 4313,
+      "estado": "incompleto",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/22_Muestreo_Equilibrado_Por_Pieza__20261208_205159_equivalencia_e22.ipynb",
+      "actualizado": "2026-12-08T21:09:59",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp22_muestreo_pieza/20261208_205159_equivalencia_e22/22_Muestreo_Equilibrado_Por_Pieza_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 24,
+        "ejecutadas": 24,
+        "con_salida": 24,
+        "errores": 0,
+        "imagenes_incrustadas": 1,
+        "figuras_anexadas": 0,
+        "tablas_html": 3,
+        "valido": true
+      },
+      "metricas": {
+        "modo": "equivalencia_e22",
+        "calendario": "E22_a05",
+        "micro_pasos_registrados": 220,
+        "reproduccion_aug_fiel": true,
+        "color_aplicado_%": 79.1,
+        "cumple_todo": false,
+        "rng_vs_equivalencia_cv3_cumple": false
+      },
+      "fin": "2026-12-08T21:09:59",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-08T21:01:03"
+        }
+      ]
+    },
+    {
+      "experimento": "22",
+      "run_id": "20261208_211045_equivalencia_e22",
+      "tipo": "validacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/22_Muestreo_Equilibrado_Por_Pieza.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp22_muestreo_pieza/20261208_211045_equivalencia_e22",
+      "checkpoints": [],
+      "notas": "E22 fase C2 (repetición tras corregir la lectura de orden_color) · ERROR: resumen.json declara estado=equivalencia_no_superada",
+      "inicio": "2026-12-08T21:10:46",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/22_Muestreo_Equilibrado_Por_Pieza__20261208_211045_equivalencia_e22.log",
+      "pid": 4508,
+      "estado": "incompleto",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/22_Muestreo_Equilibrado_Por_Pieza__20261208_211045_equivalencia_e22.ipynb",
+      "actualizado": "2026-12-08T21:19:37",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp22_muestreo_pieza/20261208_211045_equivalencia_e22/22_Muestreo_Equilibrado_Por_Pieza_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 24,
+        "ejecutadas": 24,
+        "con_salida": 24,
+        "errores": 0,
+        "imagenes_incrustadas": 1,
+        "figuras_anexadas": 0,
+        "tablas_html": 3,
+        "valido": true
+      },
+      "metricas": {
+        "modo": "equivalencia_e22",
+        "calendario": "E22_a05",
+        "micro_pasos_registrados": 220,
+        "reproduccion_aug_fiel": true,
+        "color_aplicado_%": 79.1,
+        "cumple_todo": false,
+        "rng_vs_equivalencia_cv3_cumple": false
+      },
+      "fin": "2026-12-08T21:19:37",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-08T21:10:46"
+        }
+      ]
+    },
+    {
+      "experimento": "22",
+      "run_id": "20261208_212034_equivalencia_e22",
+      "tipo": "validacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/22_Muestreo_Equilibrado_Por_Pieza.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp22_muestreo_pieza/20261208_212034_equivalencia_e22",
+      "checkpoints": [],
+      "notas": "E22 fase C2 (tercera; comparación de parámetros por texto CSV exacto)",
+      "inicio": "2026-12-08T21:20:35",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/22_Muestreo_Equilibrado_Por_Pieza__20261208_212034_equivalencia_e22.log",
+      "pid": 6767,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/22_Muestreo_Equilibrado_Por_Pieza__20261208_212034_equivalencia_e22.ipynb",
+      "actualizado": "2026-12-08T21:29:33",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp22_muestreo_pieza/20261208_212034_equivalencia_e22/22_Muestreo_Equilibrado_Por_Pieza_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 24,
+        "ejecutadas": 24,
+        "con_salida": 24,
+        "errores": 0,
+        "imagenes_incrustadas": 1,
+        "figuras_anexadas": 0,
+        "tablas_html": 3,
+        "valido": true
+      },
+      "metricas": {
+        "modo": "equivalencia_e22",
+        "calendario": "E22_a05",
+        "micro_pasos_registrados": 220,
+        "reproduccion_aug_fiel": true,
+        "color_aplicado_%": 79.1,
+        "cumple_todo": true,
+        "rng_vs_equivalencia_cv3_cumple": true
+      },
+      "fin": "2026-12-08T21:29:33",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-08T21:20:35"
+        }
+      ]
+    },
+    {
+      "experimento": "22",
+      "run_id": "20261208_212933",
+      "tipo": "entrenamiento",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/22_Muestreo_Equilibrado_Por_Pieza.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp22_muestreo_pieza/20261208_212933",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/exp22_muestreo_pieza/20261208_212933"
+      ],
+      "notas": "E22 completo: C_v3 con muestreo por pieza alpha=0.5, 600 actualizaciones",
+      "inicio": "2026-12-08T21:29:35",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/22_Muestreo_Equilibrado_Por_Pieza__20261208_212933.log",
+      "pid": 6889,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/22_Muestreo_Equilibrado_Por_Pieza__20261208_212933.ipynb",
+      "actualizado": "2026-12-08T22:51:06",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp22_muestreo_pieza/20261208_212933/22_Muestreo_Equilibrado_Por_Pieza_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 24,
+        "ejecutadas": 24,
+        "con_salida": 24,
+        "errores": 0,
+        "imagenes_incrustadas": 5,
+        "figuras_anexadas": 0,
+        "tablas_html": 12,
+        "valido": true
+      },
+      "metricas": {
+        "val_mejor": 0.1651344746351242,
+        "paso_mejor": 600,
+        "calendario": "E22_a05",
+        "equivalencia_cumple": true
+      },
+      "fin": "2026-12-08T22:51:06",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-08T21:29:35"
+        }
+      ]
+    },
+    {
+      "experimento": "22a",
+      "run_id": "20261202_221621",
+      "tipo": "diagnostico",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/22a_Diagnostico_Muestreo_Por_Pieza.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/diagnostico_muestreo_pieza/20261202_221621",
+      "checkpoints": [],
+      "notas": "Diagnóstico del desequilibrio por pieza (train v3.1), reconstrucción exacta del calendario de C_v3 y simulación de 600 act. con muestreo por pieza (alfa 1, 0,5, 0). Sin entrenamiento. · E22 PREPARADO Y APLAZADO (decisión del usuario, 2026-12-02): no se crea ni entrena ningún adaptador E22; calendarios, tablas, gráficas y propuesta conservados. Motivo: el desequilibrio por pieza no explica el fallo de las 4 geométricas.",
+      "inicio": "2026-12-02T22:16:21",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/22a_Diagnostico_Muestreo_Por_Pieza__20261202_221621.log",
+      "pid": 16455,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/22a_Diagnostico_Muestreo_Por_Pieza__20261202_221621.ipynb",
+      "actualizado": "2026-12-02T22:24:20",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/diagnostico_muestreo_pieza/20261202_221621/22a_Diagnostico_Muestreo_Por_Pieza_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 12,
+        "ejecutadas": 12,
+        "con_salida": 12,
+        "errores": 0,
+        "imagenes_incrustadas": 5,
+        "figuras_anexadas": 0,
+        "tablas_html": 13,
+        "valido": true
+      },
+      "metricas": {
+        "C_v3": {
+          "piezas_efectivas_total": 153.8,
+          "fotos_vistas_%": 100.0,
+          "max_exposicion_foto": 3,
+          "acepta": null
+        },
+        "E22_a1": {
+          "piezas_efectivas_total": 154.9,
+          "fotos_vistas_%": 100.0,
+          "max_exposicion_foto": 3,
+          "acepta": false
+        },
+        "E22_a05": {
+          "piezas_efectivas_total": 200.5,
+          "fotos_vistas_%": 100.0,
+          "max_exposicion_foto": 8,
+          "acepta": true
+        },
+        "E22_a0": {
+          "piezas_efectivas_total": 218.5,
+          "fotos_vistas_%": 98.8,
+          "max_exposicion_foto": 17,
+          "acepta": false
+        }
+      },
+      "fin": "2026-12-02T22:16:26",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T22:16:21"
+        },
+        {
+          "estado": "completado",
+          "fecha": "2026-12-02T22:16:26"
+        }
+      ]
+    },
+    {
+      "experimento": "22h",
+      "run_id": "20261208_225116",
+      "tipo": "analisis",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/22h_Analisis_E22_vs_Cv3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp22_analisis/20261208_225116",
+      "checkpoints": [],
+      "notas": "Análisis E22 frente a C_v3 (criterios K1–K6 fijados antes)",
+      "inicio": "2026-12-08T22:51:16",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/22h_Analisis_E22_vs_Cv3__20261208_225116.log",
+      "pid": 7221,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/22h_Analisis_E22_vs_Cv3__20261208_225116.ipynb",
+      "actualizado": "2026-12-08T22:52:46",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp22_analisis/20261208_225116/22h_Analisis_E22_vs_Cv3_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 15,
+        "ejecutadas": 15,
+        "con_salida": 15,
+        "errores": 0,
+        "imagenes_incrustadas": 23,
+        "figuras_anexadas": 0,
+        "tablas_html": 17,
+        "valido": true
+      },
+      "metricas": {
+        "val_paso_600_C_v3": 0.16507,
+        "val_paso_600_E22": 0.16513,
+        "val_dif_rel_%": 0.036,
+        "knn_hog_objetivo_C_v3": 25.0,
+        "knn_hog_objetivo_E22": 35.0,
+        "knn_hog_control_C_v3": 38.0,
+        "knn_hog_control_E22": 30.0,
+        "corr_geo_geo_C_v3": 0.582,
+        "corr_geo_geo_E22": 0.527,
+        "diversidad_hog_geo_C_v3": 0.583,
+        "diversidad_hog_geo_E22": 0.624,
+        "acierto_por_imagen_C_v3": 58.7,
+        "acierto_por_imagen_E22": 60.0,
+        "sscd_mediana_C_v3": 0.504,
+        "sscd_mediana_E22": 0.47,
+        "criterios_cumplidos": {
+          "K1 ε-MSE val (orientativo)": true,
+          "K2 kNN-HOG talin+turan_rua": true,
+          "K3 % acierto por imagen": true,
+          "K4 diversidad HOG geo y cuota de pieza dominante": false,
+          "K5 SSCD (originalidad)": true,
+          "K6 kNN-HOG clases de control": true
+        },
+        "reproducibilidad_generacion_identicas_%": 100.0,
+        "evaluacion_humana": "pendiente (plantillas vacías)"
+      },
+      "fin": "2026-12-08T22:52:46",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-08T22:51:16"
+        }
+      ]
+    },
+    {
+      "experimento": "23",
+      "run_id": "20261209_142000_validacion",
+      "tipo": "validacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/23_Duracion_1200_Actualizaciones.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp23_duracion_1200/20261209_142000_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_142000_validacion"
+      ],
+      "notas": "Prueba de integración del nb 23 (4 actualizaciones); no es un resultado",
+      "inicio": "2026-12-09T14:06:34",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/23_Duracion_1200_Actualizaciones__20261209_142000_validacion.log",
+      "pid": 2505,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/23_Duracion_1200_Actualizaciones__20261209_142000_validacion.ipynb",
+      "actualizado": "2026-12-09T14:16:12",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp23_duracion_1200/20261209_142000_validacion/23_Duracion_1200_Actualizaciones_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 23,
+        "ejecutadas": 23,
+        "con_salida": 23,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 11,
+        "valido": true
+      },
+      "metricas": {
+        "val_mejor": 0.168973907828331,
+        "paso_mejor": 4,
+        "val_paso_600": 0.16923,
+        "val_final": 0.16897
+      },
+      "fin": "2026-12-09T14:16:12",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-09T14:06:34"
+        }
+      ]
+    },
+    {
+      "experimento": "23",
+      "run_id": "20261209_150000_validacion",
+      "tipo": "validacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/23_Duracion_1200_Actualizaciones.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp23_duracion_1200/20261209_150000_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_150000_validacion"
+      ],
+      "notas": "Prueba de integración del nb 23 v2 (4 actualizaciones); no es un resultado",
+      "inicio": "2026-12-09T14:18:02",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/23_Duracion_1200_Actualizaciones__20261209_150000_validacion.log",
+      "pid": 2930,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/23_Duracion_1200_Actualizaciones__20261209_150000_validacion.ipynb",
+      "actualizado": "2026-12-09T14:27:23",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp23_duracion_1200/20261209_150000_validacion/23_Duracion_1200_Actualizaciones_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 23,
+        "ejecutadas": 23,
+        "con_salida": 23,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 11,
+        "valido": true
+      },
+      "metricas": {
+        "val_mejor": 0.16897380352020264,
+        "paso_mejor": 4,
+        "val_paso_600": 0.16923,
+        "val_final": 0.16897
+      },
+      "fin": "2026-12-09T14:27:23",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-09T14:18:02"
+        }
+      ]
+    },
+    {
+      "experimento": "23",
+      "run_id": "20261209_155938",
+      "tipo": "entrenamiento",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/23_Duracion_1200_Actualizaciones.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp23_duracion_1200/20261209_155938",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/exp23_duracion_1200/20261209_155938"
+      ],
+      "notas": "E23: C_v3 con 1200 actualizaciones desde cero (única variable: duración); autorizado por el usuario 09/12/2026",
+      "inicio": "2026-12-09T15:59:39",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/23_Duracion_1200_Actualizaciones__20261209_155938.log",
+      "pid": 3358,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/23_Duracion_1200_Actualizaciones__20261209_155938.ipynb",
+      "actualizado": "2026-12-09T21:15:40",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp23_duracion_1200/20261209_155938/23_Duracion_1200_Actualizaciones_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 23,
+        "ejecutadas": 23,
+        "con_salida": 23,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 11,
+        "valido": true
+      },
+      "metricas": {
+        "val_mejor": 0.1644791215658188,
+        "paso_mejor": 1200,
+        "val_paso_600": 0.16507,
+        "val_final": 0.16448
+      },
+      "fin": "2026-12-09T21:15:40",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-09T15:59:39"
+        }
+      ]
+    },
+    {
+      "experimento": "23h",
+      "run_id": "20261209_150000_prueba",
+      "tipo": "validacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/23h_Analisis_E23_vs_Cv3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp23_analisis/20261209_150000_prueba",
+      "checkpoints": [],
+      "notas": "Ensayo del 23h con la ejecución de validación del 23 (1 semilla); no es un resultado",
+      "inicio": "2026-12-09T14:27:24",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/23h_Analisis_E23_vs_Cv3__20261209_150000_prueba.log",
+      "pid": 3071,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/23h_Analisis_E23_vs_Cv3__20261209_150000_prueba.ipynb",
+      "actualizado": "2026-12-09T14:28:00",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp23_analisis/20261209_150000_prueba/23h_Analisis_E23_vs_Cv3_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 14,
+        "ejecutadas": 14,
+        "con_salida": 14,
+        "errores": 0,
+        "imagenes_incrustadas": 24,
+        "figuras_anexadas": 0,
+        "tablas_html": 17,
+        "valido": true
+      },
+      "metricas": {
+        "val_C_v3": 0.16507,
+        "val_E23_600": 0.16923,
+        "val_E23_1200": 0.16897,
+        "val_dif_rel_%_principal": 2.362,
+        "val_dif_rel_%_ruido": 2.519,
+        "knn_hog_geo_C_v3": 25.0,
+        "knn_hog_geo_E23_600": 50.0,
+        "knn_hog_geo_E23_1200": 50.0,
+        "knn_hog_fig_C_v3": 33.3,
+        "knn_hog_fig_E23_600": 0.0,
+        "knn_hog_fig_E23_1200": 33.3,
+        "geometricas_sobre_banda": [],
+        "corr_geo_geo_C_v3": 0.518,
+        "corr_geo_geo_E23_600": 0.397,
+        "corr_geo_geo_E23_1200": 0.403,
+        "purpura_%_C_v3": 33.0,
+        "purpura_%_E23_600": 3.7,
+        "purpura_%_E23_1200": 3.1,
+        "acierto_sens_C_v3": 58.7,
+        "acierto_sens_E23_600": 50.0,
+        "acierto_sens_E23_1200": 50.0,
+        "sscd_mediana_C_v3": 0.454,
+        "sscd_mediana_E23_600": 0.227,
+        "sscd_mediana_E23_1200": 0.21,
+        "memorizacion_E23_1200_sobre_umbral": 0,
+        "sscd_E23_1200_sobre_tau": 0,
+        "reproducibilidad_generacion_identicas_%": 0.0,
+        "evaluacion_humana": "pendiente (plantilla ciega vacía en evaluacion_ciega/)"
+      },
+      "fin": "2026-12-09T14:28:00",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-09T14:27:24"
+        }
+      ]
+    },
+    {
+      "experimento": "23h",
+      "run_id": "20261209_211542",
+      "tipo": "analisis",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/23h_Analisis_E23_vs_Cv3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp23_analisis/20261209_211542",
+      "checkpoints": [],
+      "notas": "Análisis de E23 (20261209_155938) frente a C_v3",
+      "inicio": "2026-12-09T21:15:42",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/23h_Analisis_E23_vs_Cv3__20261209_211542.log",
+      "pid": 3693,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/23h_Analisis_E23_vs_Cv3__20261209_211542.ipynb",
+      "actualizado": "2026-12-09T21:17:16",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp23_analisis/20261209_211542/23h_Analisis_E23_vs_Cv3_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 14,
+        "ejecutadas": 14,
+        "con_salida": 14,
+        "errores": 0,
+        "imagenes_incrustadas": 24,
+        "figuras_anexadas": 0,
+        "tablas_html": 17,
+        "valido": true
+      },
+      "metricas": {
+        "val_C_v3": 0.16507,
+        "val_E23_600": 0.16507,
+        "val_E23_1200": 0.16448,
+        "val_dif_rel_%_principal": -0.361,
+        "val_dif_rel_%_ruido": -0.0,
+        "knn_hog_geo_C_v3": 25.0,
+        "knn_hog_geo_E23_600": 22.5,
+        "knn_hog_geo_E23_1200": 42.5,
+        "knn_hog_fig_C_v3": 46.7,
+        "knn_hog_fig_E23_600": 46.7,
+        "knn_hog_fig_E23_1200": 63.3,
+        "geometricas_sobre_banda": [
+          "medeng_talin",
+          "medeng_turan_rua"
+        ],
+        "corr_geo_geo_C_v3": 0.582,
+        "corr_geo_geo_E23_600": 0.581,
+        "corr_geo_geo_E23_1200": 0.496,
+        "purpura_%_C_v3": 29.3,
+        "purpura_%_E23_600": 29.2,
+        "purpura_%_E23_1200": 20.9,
+        "acierto_sens_C_v3": 58.7,
+        "acierto_sens_E23_600": 58.7,
+        "acierto_sens_E23_1200": 69.3,
+        "sscd_mediana_C_v3": 0.504,
+        "sscd_mediana_E23_600": 0.504,
+        "sscd_mediana_E23_1200": 0.565,
+        "memorizacion_E23_1200_sobre_umbral": 0,
+        "sscd_E23_1200_sobre_tau": 0,
+        "reproducibilidad_generacion_identicas_%": 100.0,
+        "evaluacion_humana": "pendiente (plantilla ciega vacía en evaluacion_ciega/)"
+      },
+      "fin": "2026-12-09T21:17:16",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-09T21:15:42"
+        }
+      ]
+    },
+    {
+      "experimento": "24",
+      "run_id": "20261202_225046",
+      "tipo": "diagnostico",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/24_Factibilidad_Img2Img_Plantillas_Cv3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/img2img_plantillas/20261202_225046",
+      "checkpoints": [],
+      "notas": "Factibilidad img2img (generación guiada complementaria) con 8 plantillas sintéticas originales sobre C_v3; strength 0,25/0,45/0,65 (+0,80/0,90 de ampliación); semillas 1000-1002; control base sin LoRA y referencia libre. Solo inferencia.",
+      "inicio": "2026-12-02T22:50:46",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/24_Factibilidad_Img2Img_Plantillas_Cv3__20261202_225046.log",
+      "pid": 17258,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/24_Factibilidad_Img2Img_Plantillas_Cv3__20261202_225046.ipynb",
+      "actualizado": "2026-12-02T23:00:00",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/img2img_plantillas/20261202_225046/24_Factibilidad_Img2Img_Plantillas_Cv3_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 13,
+        "ejecutadas": 13,
+        "con_salida": 12,
+        "errores": 0,
+        "imagenes_incrustadas": 12,
+        "figuras_anexadas": 0,
+        "tablas_html": 7,
+        "valido": true
+      },
+      "metricas": {
+        "C_v3_st25": {
+          "corr_gris_plantilla": 0.993,
+          "casi_copias": 24,
+          "purpura_pct": 0.0,
+          "diversidad": 0.01,
+          "knn_acierto_pct": 37.5
+        },
+        "C_v3_st45": {
+          "corr_gris_plantilla": 0.977,
+          "casi_copias": 24,
+          "purpura_pct": 0.0,
+          "diversidad": 0.037,
+          "knn_acierto_pct": 33.3
+        },
+        "C_v3_st65": {
+          "corr_gris_plantilla": 0.886,
+          "casi_copias": 8,
+          "purpura_pct": 0.2,
+          "diversidad": 0.191,
+          "knn_acierto_pct": 41.7
+        },
+        "C_v3_st80": {
+          "corr_gris_plantilla": 0.587,
+          "casi_copias": 0,
+          "purpura_pct": 3.3,
+          "diversidad": 0.593,
+          "knn_acierto_pct": 41.7
+        },
+        "C_v3_st90": {
+          "corr_gris_plantilla": 0.318,
+          "casi_copias": 0,
+          "purpura_pct": 7.5,
+          "diversidad": 0.859,
+          "knn_acierto_pct": 41.7
+        },
+        "libre_C_v3": {
+          "purpura_pct": 38.398,
+          "chi2_vs_train": 0.642,
+          "knn_acierto_pct": 25.0,
+          "diversidad_semillas": 0.987,
+          "imagenes": 12.0
+        },
+        "purpura_real_geo_pct": 6.1,
+        "evaluacion_humana": "pendiente (plantilla vacía)"
+      },
+      "fin": "2026-12-02T23:00:00",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-02T22:50:46"
+        }
+      ]
+    },
+    {
+      "experimento": "25a",
+      "run_id": "20261208_200556",
+      "tipo": "auditoria",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/25a_Auditoria_Transformaciones_Roboflow.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/auditoria_transformaciones_roboflow/20261208_200556",
+      "checkpoints": [],
+      "notas": "Auditoria de solo lectura de transformaciones Roboflow entre variantes de un mismo grupo_rf; sin entrenamiento; test no leido",
+      "inicio": "2026-12-08T20:05:56",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/25a_Auditoria_Transformaciones_Roboflow__20261208_200556.log",
+      "pid": 2033,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/25a_Auditoria_Transformaciones_Roboflow__20261208_200556.ipynb",
+      "actualizado": "2026-12-08T20:18:30",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/auditoria_transformaciones_roboflow/20261208_200556/25a_Auditoria_Transformaciones_Roboflow_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 20,
+        "ejecutadas": 20,
+        "con_salida": 20,
+        "errores": 0,
+        "imagenes_incrustadas": 12,
+        "figuras_anexadas": 0,
+        "tablas_html": 23,
+        "valido": true
+      },
+      "metricas": {
+        "pares_train": 723,
+        "pares_val": 62,
+        "estados_train": {
+          "no_concluyente": 391,
+          "confirmada": 181,
+          "ambigua": 151
+        },
+        "estados_val": {
+          "no_concluyente": 33,
+          "ambigua": 17,
+          "confirmada": 12
+        },
+        "train_confirmados_90_o_transpos": 0,
+        "train_confirmados_vertical_o_180": 4,
+        "train_confirmados_volteo_h": 7,
+        "train_confirmados_identidad": 170,
+        "val_confirmados_no_identidad": 1,
+        "tau": 0.576635557413101,
+        "tau_reg": 0.576,
+        "delta": 0.02,
+        "precision_semirreal_COMP": 1.0,
+        "fpr_negativos_COMP_%": 0.48,
+        "metodo_fiable": true,
+        "cota_inf_exposiciones_%_max_geometrica_explicita": 0.0,
+        "piezas_contradiccion_explicita": 0,
+        "archivos_candidatos_revision": 0,
+        "recomienda_revision_dataset": false
+      },
+      "fin": "2026-12-08T20:18:30",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-08T20:05:56"
+        }
+      ]
+    },
+    {
+      "experimento": "26",
+      "run_id": "20261212_092428_validacion",
+      "tipo": "validacion",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/26_LoRA_SDXL_Base.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp26_sdxl_base/20261212_092428_validacion",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/exp26_sdxl_base/20261212_092428_validacion"
+      ],
+      "notas": "Prueba de integración y de memoria del nb 26 (SDXL, 768 px, 4 actualizaciones); no es un resultado",
+      "inicio": "2026-12-12T09:24:29",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/26_LoRA_SDXL_Base__20261212_092428_validacion.log",
+      "pid": 8786,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/26_LoRA_SDXL_Base__20261212_092428_validacion.ipynb",
+      "actualizado": "2026-12-12T09:52:33",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp26_sdxl_base/20261212_092428_validacion/26_LoRA_SDXL_Base_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 23,
+        "ejecutadas": 23,
+        "con_salida": 23,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 11,
+        "valido": true
+      },
+      "metricas": {
+        "val_mejor": 0.1590309888124466,
+        "paso_mejor": 4,
+        "modelo_base": "stabilityai/stable-diffusion-xl-base-1.0",
+        "resolucion": 768,
+        "knn_hog_medio_E26": 14.285714285714286,
+        "knn_hog_medio_C_v3": null
+      },
+      "fin": "2026-12-12T09:52:33",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-12T09:24:29"
+        }
+      ]
+    },
+    {
+      "experimento": "26",
+      "run_id": "20261212_100726",
+      "tipo": "entrenamiento",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/26_LoRA_SDXL_Base.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp26_sdxl_base/20261212_100726",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/exp26_sdxl_base/20261212_100726"
+      ],
+      "notas": "E26: LoRA C_v3 sobre SDXL base 1.0 (768 px, 600 actualizaciones); autorizado por el usuario el 12/12/2026",
+      "inicio": "2026-12-12T10:07:27",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/26_LoRA_SDXL_Base__20261212_100726.log",
+      "pid": 9197,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/26_LoRA_SDXL_Base__20261212_100726.ipynb",
+      "actualizado": "2026-12-12T14:07:11",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp26_sdxl_base/20261212_100726/26_LoRA_SDXL_Base_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 23,
+        "ejecutadas": 23,
+        "con_salida": 23,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 11,
+        "valido": true
+      },
+      "metricas": {
+        "val_mejor": 0.15618933737277985,
+        "paso_mejor": 600,
+        "modelo_base": "stabilityai/stable-diffusion-xl-base-1.0",
+        "resolucion": 768,
+        "knn_hog_medio_E26": 30.0,
+        "knn_hog_medio_C_v3": 37.142857142857146
+      },
+      "fin": "2026-12-12T14:07:11",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-12T10:07:27"
+        }
+      ]
+    },
+    {
+      "experimento": "26h",
+      "run_id": "20261212_100652_prueba",
+      "tipo": "analisis",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/26h_Analisis_SDXL_vs_Cv3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp26_analisis/20261212_100652_prueba",
+      "checkpoints": [],
+      "notas": "Prueba del 26h con la validación del 26 (1 semilla); no es un resultado",
+      "inicio": "2026-12-12T10:06:53",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/26h_Analisis_SDXL_vs_Cv3__20261212_100652_prueba.log",
+      "pid": 9007,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/26h_Analisis_SDXL_vs_Cv3__20261212_100652_prueba.ipynb",
+      "actualizado": "2026-12-12T10:07:26",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp26_analisis/20261212_100652_prueba/26h_Analisis_SDXL_vs_Cv3_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 14,
+        "ejecutadas": 14,
+        "con_salida": 14,
+        "errores": 0,
+        "imagenes_incrustadas": 27,
+        "figuras_anexadas": 0,
+        "tablas_html": 15,
+        "valido": true
+      },
+      "metricas": {
+        "val_reduccion_vs_base_%_C_v3": 2.59,
+        "val_reduccion_vs_base_%_E26": 0.36,
+        "knn_hog_geo_A_DPO": 50.0,
+        "knn_hog_geo_C_v3": 25.0,
+        "knn_hog_geo_A_SDXL": 25.0,
+        "knn_hog_geo_E26": 25.0,
+        "knn_hog_fig_A_DPO": 0.0,
+        "knn_hog_fig_C_v3": 33.3,
+        "knn_hog_fig_A_SDXL": 33.3,
+        "knn_hog_fig_E26": 0.0,
+        "geometricas_sobre_banda": [],
+        "geometricas_bajo_banda": [],
+        "corr_geo_geo_A_DPO": 0.331,
+        "corr_geo_geo_C_v3": 0.518,
+        "corr_geo_geo_A_SDXL": 0.373,
+        "corr_geo_geo_E26": 0.304,
+        "purpura_%_A_DPO": 5.4,
+        "purpura_%_C_v3": 33.0,
+        "purpura_%_A_SDXL": 2.0,
+        "purpura_%_E26": 2.1,
+        "purpura_%_real_train": 4.4,
+        "acierto_sens_A_DPO": 34.7,
+        "acierto_sens_C_v3": 58.7,
+        "acierto_sens_A_SDXL": 35.7,
+        "acierto_sens_E26": 50.0,
+        "sscd_mediana_A_DPO": 0.266,
+        "sscd_mediana_C_v3": 0.454,
+        "sscd_mediana_A_SDXL": 0.28,
+        "sscd_mediana_E26": 0.276,
+        "memorizacion_E26_sobre_umbral": 0,
+        "sscd_E26_sobre_tau": 0,
+        "evaluacion_humana": "pendiente (plantilla ciega vacía en evaluacion_ciega/)"
+      },
+      "fin": "2026-12-12T10:07:26",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-12T10:06:53"
+        }
+      ]
+    },
+    {
+      "experimento": "26h",
+      "run_id": "20261212_140712",
+      "tipo": "analisis",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/26h_Analisis_SDXL_vs_Cv3.ipynb",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/exp26_analisis/20261212_140712",
+      "checkpoints": [],
+      "notas": "Análisis E26 (SDXL) frente a C_v3",
+      "inicio": "2026-12-12T14:07:13",
+      "log": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/logs/26h_Analisis_SDXL_vs_Cv3__20261212_140712.log",
+      "pid": 10817,
+      "estado": "completado",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/26h_Analisis_SDXL_vs_Cv3__20261212_140712.ipynb",
+      "actualizado": "2026-12-12T14:08:49",
+      "notebook_original": "/home/ronaldo/modelos/generativos/resultados/exp26_analisis/20261212_140712/26h_Analisis_SDXL_vs_Cv3_ejecutado.ipynb",
+      "verificacion": {
+        "celdas_codigo": 14,
+        "ejecutadas": 14,
+        "con_salida": 14,
+        "errores": 0,
+        "imagenes_incrustadas": 27,
+        "figuras_anexadas": 0,
+        "tablas_html": 15,
+        "valido": true
+      },
+      "metricas": {
+        "val_reduccion_vs_base_%_C_v3": 2.59,
+        "val_reduccion_vs_base_%_E26": 2.14,
+        "knn_hog_geo_A_DPO": 22.5,
+        "knn_hog_geo_C_v3": 25.0,
+        "knn_hog_geo_A_SDXL": 27.5,
+        "knn_hog_geo_E26": 27.5,
+        "knn_hog_fig_A_DPO": 23.3,
+        "knn_hog_fig_C_v3": 46.7,
+        "knn_hog_fig_A_SDXL": 23.3,
+        "knn_hog_fig_E26": 36.7,
+        "geometricas_sobre_banda": [
+          "sese_weor"
+        ],
+        "geometricas_bajo_banda": [
+          "medeng_laa_waler",
+          "medeng_talin"
+        ],
+        "corr_geo_geo_A_DPO": 0.379,
+        "corr_geo_geo_C_v3": 0.582,
+        "corr_geo_geo_A_SDXL": 0.303,
+        "corr_geo_geo_E26": 0.428,
+        "purpura_%_A_DPO": 17.7,
+        "purpura_%_C_v3": 29.3,
+        "purpura_%_A_SDXL": 3.8,
+        "purpura_%_E26": 72.8,
+        "purpura_%_real_train": 4.4,
+        "acierto_sens_A_DPO": 34.7,
+        "acierto_sens_C_v3": 58.7,
+        "acierto_sens_A_SDXL": 26.7,
+        "acierto_sens_E26": 80.0,
+        "sscd_mediana_A_DPO": 0.271,
+        "sscd_mediana_C_v3": 0.504,
+        "sscd_mediana_A_SDXL": 0.246,
+        "sscd_mediana_E26": 0.472,
+        "memorizacion_E26_sobre_umbral": 0,
+        "sscd_E26_sobre_tau": 0,
+        "evaluacion_humana": "pendiente (plantilla ciega vacía en evaluacion_ciega/)"
+      },
+      "fin": "2026-12-12T14:08:49",
+      "historial": [
+        {
+          "estado": "en_curso",
+          "fecha": "2026-12-12T14:07:13"
+        }
+      ]
+    },
+    {
+      "experimento": "app_demo",
+      "run_id": "20261129",
+      "tipo": "aplicacion",
+      "estado": "completado_sin_notebook",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/app/motiflora_app.py",
+      "resultados": "/home/ronaldo/modelos/generativos/resultados/demo_app/20261129",
+      "checkpoints": [
+        "/home/ronaldo/modelos/generativos/lora/piloto_prompts_descriptivos/20261127_144344/mejor"
+      ],
+      "metricas": {
+        "s_por_imagen": 3.5,
+        "autocomprobacion": "OK"
+      },
+      "notas": "Aplicación Gradio local; imágenes guardadas desde la app.",
+      "actualizado": "2026-11-29T15:48:41"
+    },
+    {
+      "experimento": "informe_dataset",
+      "run_id": "20261114_en_proyecto",
+      "tipo": "visualizacion",
+      "estado": "incompleto",
+      "notebook_fuente": "/home/ronaldo/proyectos/ModelosGenerativos/Visualizaciones_Informe_Motif_Sikka_ROI.ipynb",
+      "notebook_original": "/home/ronaldo/proyectos/ModelosGenerativos/Visualizaciones_Informe_Motif_Sikka_ROI.ipynb",
+      "notebook_copia": "/home/ronaldo/proyectos/ModelosGenerativos/notebooks_ejecutados/Visualizaciones_Informe_Motif_Sikka_ROI__20261114_en_proyecto__INCOMPLETO.ipynb",
+      "resultados": "/home/ronaldo/proyectos/ModelosGenerativos/resultados_informe_dataset",
+      "checkpoints": [],
+      "verificacion": {
+        "celdas_codigo": 11,
+        "ejecutadas": 6,
+        "con_salida": 6,
+        "errores": 0,
+        "imagenes_incrustadas": 4,
+        "figuras_anexadas": 0,
+        "tablas_html": 2,
+        "valido": false
+      },
+      "metricas": {},
+      "notas": "Notebook de figuras del informe; 6 de 11 celdas ejecutadas.",
+      "actualizado": "2026-11-29T15:48:37"
+    }
+  ]
+}

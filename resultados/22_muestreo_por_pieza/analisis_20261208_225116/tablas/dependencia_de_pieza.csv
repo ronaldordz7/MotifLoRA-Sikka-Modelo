@@ -1,0 +1,15 @@
+clase,modelo,piezas_distintas_vecinas,pieza_mas_repetida,veces,cuota_pieza_dominante_%,exposicion_entrenamiento_pieza_dominante_%
+medeng_laa_waler,C_v3,6,PZ0108,3,,
+medeng_laa_waler,E22,7,PZ0126,3,,
+medeng_talin,C_v3,5,PZ0132,4,20.0,20.155038759689923
+medeng_talin,E22,6,PZ0132,3,30.0,9.819121447028424
+medeng_turan_rua,C_v3,6,PZ0181,3,10.0,10.81081081081081
+medeng_turan_rua,E22,4,PZ0181,5,10.0,6.756756756756757
+sese_weor,C_v3,5,PZ0288,5,,
+sese_weor,E22,6,PZ0288,3,,
+burung,C_v3,4,PZ0026,5,,
+burung,E22,4,PZ0001,5,,
+manu_ata_bian,C_v3,5,PZ0056,5,,
+manu_ata_bian,E22,3,PZ0056,5,,
+ruha,C_v3,3,PZ0232,7,,
+ruha,E22,3,PZ0232,7,,

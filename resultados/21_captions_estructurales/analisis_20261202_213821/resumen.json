@@ -1,0 +1,35 @@
+{
+  "run_id": "20261202_213821",
+  "estado": "completado",
+  "exp21_run": "20261202_195715",
+  "captions_sha256": "adc48fe30cabeafcd02f77f73dbb5888c7271cde74b7e57ec36a837fd8ef4a84",
+  "metricas_principales": {
+    "knn_hog_geo_P_A_C_v3": 25.0,
+    "knn_hog_geo_P_A_E21": 27.5,
+    "knn_hog_fig_P_A_C_v3": 46.7,
+    "knn_hog_fig_P_A_E21": 53.3,
+    "corr_geo_geo_P_A_C_v3": 0.582,
+    "corr_geo_geo_P_A_E21": 0.607,
+    "diversidad_hog_geo_C_v3": 0.583,
+    "diversidad_hog_geo_E21": 0.615,
+    "purpura_geo_C_v3_%": 32.5,
+    "purpura_geo_E21_%": 35.3,
+    "purpura_geo_real_%": 6.1,
+    "val_paso_600_C_v3": 0.16507,
+    "val_paso_600_E21": 0.16511,
+    "paso_mejor_E21": 600,
+    "memorizacion_sobre_umbral": 0,
+    "evaluacion_humana": "pendiente (plantillas vacías)"
+  },
+  "tablas": [
+    "chi2_por_clase.csv",
+    "color_por_imagen.csv",
+    "evolucion_val.csv",
+    "memorizacion.csv",
+    "metricas_por_clase.csv",
+    "purpura_por_clase.csv",
+    "sensibilidad_global.csv",
+    "sensibilidad_por_clase.csv",
+    "similitud_entre_categorias.csv"
+  ]
+}

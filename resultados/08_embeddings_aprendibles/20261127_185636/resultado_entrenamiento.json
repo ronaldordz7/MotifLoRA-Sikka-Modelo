@@ -1,0 +1,31 @@
+{
+  "estado": "completado",
+  "motivo": null,
+  "checkpoints": [
+    "/home/ronaldo/modelos/generativos/embeddings/motiflora_tokens_clase/20261127_185636/checkpoint-000050",
+    "/home/ronaldo/modelos/generativos/embeddings/motiflora_tokens_clase/20261127_185636/checkpoint-000100",
+    "/home/ronaldo/modelos/generativos/embeddings/motiflora_tokens_clase/20261127_185636/checkpoint-000150",
+    "/home/ronaldo/modelos/generativos/embeddings/motiflora_tokens_clase/20261127_185636/checkpoint-000200",
+    "/home/ronaldo/modelos/generativos/embeddings/motiflora_tokens_clase/20261127_185636/checkpoint-000250",
+    "/home/ronaldo/modelos/generativos/embeddings/motiflora_tokens_clase/20261127_185636/checkpoint-000300"
+  ],
+  "paso_inicial": 0,
+  "micro_pasos_verificados": 1200,
+  "tiempo_s": 1099.2,
+  "paso_final": 300,
+  "estado_final": {
+    "paso": 300,
+    "epoca": 1,
+    "mejor_val": 0.16516152024269104,
+    "mejor_paso": 250,
+    "mejor_sens": 65.26378489000233,
+    "mejor_sens_paso": 300,
+    "val_C": 0.165220245718956,
+    "val_D0": 0.16522572934627533,
+    "repro_val_C": {
+      "val_C_08": 0.165220245718956,
+      "val_C_07_paso600": 0.165220245718956,
+      "dif_abs": 0.0
+    }
+  }
+}

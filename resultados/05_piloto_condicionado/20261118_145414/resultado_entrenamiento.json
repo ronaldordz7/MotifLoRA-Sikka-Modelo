@@ -1,0 +1,19 @@
+{
+  "estado": "completado",
+  "motivo": null,
+  "checkpoints": [
+    "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_145414/checkpoint-000100",
+    "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_145414/checkpoint-000200",
+    "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_145414/checkpoint-000300"
+  ],
+  "paso_inicial": 0,
+  "tiempo_s": 583.1,
+  "paso_final": 300,
+  "estado_final": {
+    "paso": 300,
+    "epoca": 1,
+    "mejor_val": 0.16569390892982483,
+    "mejor_paso": 300,
+    "val_upstream": 0.1689838021993637
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "run_id": "20261118_145414",
+  "modo": "piloto",
+  "estado": "completado",
+  "motivo": null,
+  "actualizaciones": 300,
+  "epocas_completas": 1,
+  "tiempo_entrenamiento_s": 583.1,
+  "prueba_reanudacion": null,
+  "paso_adaptador_muestras": 300,
+  "checkpoints": [
+    "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_145414/checkpoint-000100",
+    "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_145414/checkpoint-000200",
+    "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_145414/checkpoint-000300"
+  ],
+  "lora_final": "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_145414/final",
+  "lora_mejor": "/home/ronaldo/modelos/generativos/lora/piloto_lora_condicionado/20261118_145414/mejor",
+  "ram": {
+    "carga_clip": {
+      "ram_disponible_min_gib": 4.32,
+      "rss_kernel_max_gib": 1.27
+    },
+    "carga_vae_y_latentes_val": {
+      "ram_disponible_min_gib": 3.84,
+      "rss_kernel_max_gib": 1.81
+    },
+    "carga_unet": {
+      "ram_disponible_min_gib": 3.85,
+      "rss_kernel_max_gib": 5.02
+    },
+    "muestreo_upstream": {
+      "ram_disponible_min_gib": 3.58,
+      "rss_kernel_max_gib": 2.21
+    },
+    "entrenamiento": {
+      "ram_disponible_min_gib": 3.13,
+      "rss_kernel_max_gib": 2.62
+    },
+    "muestreo_lora": {
+      "ram_disponible_min_gib": 3.15,
+      "rss_kernel_max_gib": 2.62
+    }
+  },
+  "vae_fallback_fp32": [],
+  "parametros": {
+    "unet_total": 861115332,
+    "lora_entrenables": 1594368,
+    "tensores_lora": 256,
+    "porcentaje_entrenable": 0.1852
+  },
+  "s_por_actualizacion_media": 1.258,
+  "perdida_train_primeras_20": 0.16727,
+  "perdida_train_ultimas_20": 0.21566,
+  "vram_pico_asignada_gib": 2.188,
+  "vram_pico_reservada_gib": 3.098,
+  "ram_disponible_min_gib": 3.15,
+  "rss_kernel_max_gib": 2.62,
+  "grad_norm_mediana": 0.0301,
+  "grad_norm_max": 0.0644,
+  "actualizaciones_recortadas": 0,
+  "pasos_descartados_overflow": 0,
+  "gradiente_lora_A_nulo_solo_en_paso_1": true,
+  "todas_con_gradiente_completo": true,
+  "val_upstream": 0.16898,
+  "val_mejor": 0.16569,
+  "val_final": 0.16569,
+  "val_mejor_cambio_pct": -1.95,
+  "val_final_cambio_pct": -1.95,
+  "val_por_clase_cambio_pct": {
+    "burung": -1.79,
+    "manu_ata_bian": -2.01,
+    "medeng_laa_waler": -2.57,
+    "medeng_talin": -1.48,
+    "medeng_turan_rua": -2.59,
+    "ruha": -1.33,
+    "sese_weor": -2.08
+  },
+  "problemas_detectados": []
+}

@@ -1,0 +1,8 @@
+{
+  "criterio": "m\u00ednima p\u00e9rdida de validaci\u00f3n \u03b5-MSE determinista (val, nunca test)",
+  "paso": 600,
+  "val_total": 0.15618933737277985,
+  "val_upstream": 0.15961270034313202,
+  "paso_mejor_sensibilidad_ligera": 400,
+  "coinciden": false
+}
